@@ -1,0 +1,17 @@
+title: Étude mignonne No. 6
+title.es: Étude mignonne n.º 6
+subtitle: D minor · Andantino · Op. 131
+subtitle.es: Re menor · Andantino · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: A song that starts in the minor, sees the sun in the major and comes back. Colour is the exercise: darker sound at both ends, clearer in the middle. When E keeps returning between other notes, bring out the ones that go down.
+about.es: Una canción que empieza en menor, ve el sol en mayor y regresa. Lo que se trabaja es el color: sonido más oscuro en los extremos y más claro en el centro. Cuando el Mi vuelve una y otra vez entre otras notas, destaca las que bajan.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 76
+beat: 1
+key: D minor
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

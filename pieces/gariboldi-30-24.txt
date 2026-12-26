@@ -1,0 +1,17 @@
+title: Easy study No. 24
+title.es: Estudio fácil n.º 24
+subtitle: B flat major · Allegretto · 30 easy studies
+subtitle.es: Si bemol mayor · Allegretto · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: A gentle arpeggio asks and a flutter of F and G answers. The groups of semiquavers fill half a bar each: six even notes, not two groups of three. Before the last return, one slur joins two E flats an octave apart; think of the high one while you still play the low one.
+about.es: Un arpegio amable pregunta y un aleteo de Fa y Sol contesta. Cada grupo de semicorcheas llena medio compás: seis notas iguales, no dos grupos de tres. Antes de la última vuelta, una ligadura une dos Mi bemoles a distancia de octava; piensa en el agudo mientras todavía tocas el grave.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 56
+beat: 1.5
+key: B♭ major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

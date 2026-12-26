@@ -1,0 +1,17 @@
+title: Easy exercise No. 13
+title.es: Ejercicio fácil n.º 13
+subtitle: B minor · Andantino a guisa di Barcarola · Op. 33, book I
+subtitle.es: Si menor · Andantino a guisa di Barcarola · Op. 33, cuaderno I
+composer: Ernesto Köhler
+collection: Studies
+about: First a boat: two wide swings to a bar, each wave brushing the note next to it. Then the metre changes and the wind rises; each long slur is answered by five notes with accents, and the air is the same for both. The long slur near the end needs a very deep breath: look for it beforehand.
+about.es: Primero, una barca: dos balanceos anchos por compás, y cada ola roza la nota de al lado. Luego cambia el compás y se levanta el viento; a cada ligadura larga le contestan cinco notas con acento, y el aire es el mismo para todas. La ligadura larga del final pide una respiración muy honda: búscala antes.
+rights: Old edition in the public domain: Fifteen easy exercises, book I of The Progress in Flute Playing op. 33, by Ernesto Köhler (Jul. Heinr. Zimmermann, Leipzig), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 126
+beat: 0.5
+key: B minor
+colours: #4a2a1c #d08a4e #fff0cf
+mood: fireflies

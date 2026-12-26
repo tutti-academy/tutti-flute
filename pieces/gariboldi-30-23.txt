@@ -1,0 +1,17 @@
+title: Easy study No. 23
+title.es: Estudio fácil n.º 23
+subtitle: B minor · Allegretto elegante · 30 easy studies
+subtitle.es: Si menor · Allegretto elegante · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Triplets that go up three steps and come down by the same road, with a small swell each time. Elegance is in the last note of each slur: leave it, do not cut it. At the centre a long F sharp drops an octave and fades away: hold the pitch while the sound goes.
+about.es: Tresillos que suben tres peldaños y bajan por el mismo camino, cada vez con un pequeño regulador. La elegancia está en la última nota de cada ligadura: déjala, no la cortes. En el centro, un Fa sostenido largo cae una octava y se apaga: aguanta la afinación mientras el sonido se va.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 92
+beat: 1
+key: B minor
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

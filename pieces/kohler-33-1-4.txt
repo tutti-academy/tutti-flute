@@ -1,0 +1,17 @@
+title: Easy exercise No. 4
+title.es: Ejercicio fácil n.º 4
+subtitle: A minor · Allegretto vivo · Op. 33, book I
+subtitle.es: La menor · Allegretto vivo · Op. 33, cuaderno I
+composer: Ernesto Köhler
+collection: Studies
+about: A turn of three notes leans on its accent and flings itself up to the high E. Loud and soft answer each other from far away: make them two different people. After the fermata comes A major with a wavering of semiquavers; there the bow is long, though the slurs are tiny.
+about.es: Un giro de tres notas se apoya en su acento y se lanza hasta el Mi agudo. Fuerte y suave se contestan desde lejos: que parezcan dos personas distintas. Después del calderón llega La mayor con un vaivén de semicorcheas; ahí la frase es larga, aunque las ligaduras sean diminutas.
+rights: Old edition in the public domain: Fifteen easy exercises, book I of The Progress in Flute Playing op. 33, by Ernesto Köhler (Jul. Heinr. Zimmermann, Leipzig), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 68
+beat: 1.5
+key: A minor
+colours: #4a2a1c #d08a4e #fff0cf
+mood: fireflies

@@ -1,0 +1,17 @@
+title: Étude mignonne No. 15
+title.es: Étude mignonne n.º 15
+subtitle: C major · Moderato · Op. 131
+subtitle.es: Do mayor · Moderato · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: An elegant tune with dotted upbeats: the short note belongs to the one that follows. In the second part, a little quicker, scales of semiquavers join one bar to the next. Practise them backwards too, from the last note, so that they arrive in time and without a push.
+about.es: Una melodía elegante con anacrusas con puntillo: la nota corta pertenece a la que viene después. En la segunda parte, algo más viva, unas escalas de semicorcheas unen un compás con otro. Estúdialas también al revés, desde la última nota, para que lleguen a tiempo y sin empujón.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 84
+beat: 1
+key: C major
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

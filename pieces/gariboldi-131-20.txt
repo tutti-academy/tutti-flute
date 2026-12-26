@@ -1,0 +1,17 @@
+title: Étude mignonne No. 20
+title.es: Étude mignonne n.º 20
+subtitle: F major · Andante cantabile · Op. 131
+subtitle.es: Fa mayor · Andante cantabile · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: The last one gathers what the book has taught: a song with two small notes that decorate it without stopping it, runs that come down in little steps, a middle part in B flat and an ending with echoes. Learn the song first without the small notes, and then put them in without changing its rhythm.
+about.es: El último reúne lo que el libro ha enseñado: un canto con dos notitas que lo adornan sin detenerlo, carreras que bajan a pasitos, una parte central en si bemol y un final con ecos. Aprende primero el canto sin las notitas y ponlas después sin cambiar su ritmo.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 63
+beat: 1
+key: F major
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

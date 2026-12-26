@@ -1,0 +1,17 @@
+title: Étude mignonne No. 14
+title.es: Étude mignonne n.º 14
+subtitle: C minor · Allegretto grazioso · Op. 131
+subtitle.es: Do menor · Allegretto grazioso · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Grace is in the endings: the first note leans, the second hardly weighs, and then there is silence. Do not hold the short note; the rest is part of the tune. After it, two slurred and two staccato quavers, over and over: always the same length for the short ones.
+about.es: La gracia está en los finales: la primera nota se apoya, la segunda casi no pesa y luego hay silencio. No alargues la nota corta; el silencio es parte de la melodía. Después, dos corcheas ligadas y dos en staccato, una y otra vez: las cortas, siempre igual de cortas.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 88
+beat: 1
+key: C minor
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

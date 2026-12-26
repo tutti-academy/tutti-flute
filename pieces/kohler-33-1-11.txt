@@ -1,0 +1,17 @@
+title: Easy exercise No. 11
+title.es: Ejercicio fácil n.º 11
+subtitle: A minor · Allegro ben legato · Op. 33, book I
+subtitle.es: La menor · Allegro ben legato · Op. 33, cuaderno I
+composer: Ernesto Köhler
+collection: Studies
+about: Triplets from the first bar to the last. When all are slurred, the danger is running; when the third one is short, limping. In the middle the voice leaps from C to the C above and back: play the line without the leaps first, and then put them in without disturbing it.
+about.es: Tresillos desde el primer compás hasta el último. Cuando van todos ligados, el peligro es correr; cuando el tercero es corto, cojear. En el centro la voz salta de un Do al Do de arriba y vuelve: toca primero la línea sin los saltos y luego mételos sin que se entere.
+rights: Old edition in the public domain: Fifteen easy exercises, book I of The Progress in Flute Playing op. 33, by Ernesto Köhler (Jul. Heinr. Zimmermann, Leipzig), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 104
+beat: 1
+key: A minor
+colours: #4a2a1c #d08a4e #fff0cf
+mood: fireflies

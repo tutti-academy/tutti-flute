@@ -4,21 +4,24 @@
 
 Sheet music that plays along with you. This is a **library** for [BackingTrainer](https://spheras.github.io/backingtrainer/v2/), a free app to practise the flute from the score while the accompaniment sounds.
 
-The pieces that come with the app are a selection. **Here go the whole books**: methods, studies, duets and works for flute alone, copied note by note from old editions, and compared with them.
+The pieces that come with the app are to play. **Here go the whole books, to study**: methods, studies, duets and works for flute alone, copied note by note from old editions, and compared with them.
 
 It is also the living example of [how to make a library of your own](#make-your-own-library): everything is done as anybody can do it.
 
 ## Play it
 
 1. Open [BackingTrainer](https://spheras.github.io/backingtrainer/v2/) on your phone, tablet or computer. There is nothing to install and no account.
-2. Go to *Settings*, *Libraries*, and press *Add* beside **BackingTrainer Music**. (Or *Add a library*, and write `spheras/backingtrainer-music`.)
+2. Look for *Studies* or *Flute duets* in the library.
 
-That is all. The pieces appear in your library with the rest, you can switch them off whenever you like, and they work without a connection once you have played them.
+That is all: this library comes with the app. You can switch it off in *Settings*, *Libraries*, and its pieces work without a connection once you have played them.
 
 ## What is in it
 
 | | | Level (1–5) |
 |---|---|---|
+| **Gariboldi** | *Thirty easy and progressive studies*: the first book of studies after the method | 2–4 |
+| **Gariboldi** | The twenty *Études mignonnes*, op. 131 | 2–3 |
+| **Köhler** | *The Progress in Flute Playing*, op. 33: the fifteen easy exercises of book I and the twelve of book II | 3–5 |
 | **Devienne** | The eighteen duets of his *Nouvelle méthode théorique et pratique pour la flûte* (1794), in twelve keys | 2–4 |
 | **Telemann** | The six canonic sonatas, *XIIX Canons mélodieux* (Paris, 1738): both flutes read the same line, a bar or two apart | 4–5 |
 | **Boismortier** | The twelve suites for two flutes, op. 11 and op. 17 (Paris, 1727): 77 dances, preludes and rondeaux | 2–4 |

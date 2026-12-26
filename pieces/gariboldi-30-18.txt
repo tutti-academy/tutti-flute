@@ -1,0 +1,17 @@
+title: Easy study No. 18
+title.es: Estudio fácil n.º 18
+subtitle: G major · Allegro moderato · 30 easy studies
+subtitle.es: Sol mayor · Allegro moderato · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Two and three in the same bar: a pair of quavers and then a triplet, over a beat that does not move. Clap it first. Then all are triplets, two notes slurred and one loose, and at the end wide legato arpeggios with a repeat: the first time you go back, the second you go on. The edition allows the very high last notes, F sharp and G, an octave lower.
+about.es: Dos y tres en el mismo compás: un par de corcheas y luego un tresillo, sobre un pulso que no se mueve. Dalo antes con palmas. Después todo son tresillos, dos notas ligadas y una suelta, y al final anchos arpegios ligados con repetición: la primera vez se vuelve, la segunda se sigue. La edición permite tocar una octava más abajo las últimas notas, Fa sostenido y Sol, que son muy agudas.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 92
+beat: 1
+key: G major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

@@ -1,0 +1,17 @@
+title: Easy study No. 5
+title.es: Estudio fácil n.º 5
+subtitle: F major · Allegretto non troppo · 30 easy studies
+subtitle.es: Fa mayor · Allegretto non troppo · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Someone calls and the echo answers an octave lower. The echo is softer but not poorer: warm air, and an open throat down to the low C. Then come firm crotchets and light quavers; the tongue only touches, it does not close the way. If the lowest C does not speak yet, the edition allows the one an octave higher.
+about.es: Alguien llama y el eco responde una octava más abajo. El eco es más suave, pero no más pobre: aire caliente y garganta abierta hasta el Do grave. Después vienen negras firmes y corcheas ligeras; la lengua solo toca, no cierra el paso. Si el Do más grave todavía no te sale, la edición permite el de la octava de arriba.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 100
+beat: 1
+key: F major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

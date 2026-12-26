@@ -1,0 +1,17 @@
+title: Easy study No. 28
+title.es: Estudio fácil n.º 28
+subtitle: E flat major · Allegretto brillante · 30 easy studies
+subtitle.es: Mi bemol mayor · Allegretto brillante · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Most notes are played twice and all of them short: the fingers change only every other stroke of the tongue, and both have to agree. Practise the rhythm on a single note until it is as even as rain. The high B flat with its accent is a surprise: do not announce it.
+about.es: Casi todas las notas se tocan dos veces y todas son cortas: los dedos cambian solo cada dos golpes de lengua, y han de ponerse de acuerdo. Estudia el ritmo sobre una sola nota hasta que sea igual que la lluvia. El Si bemol agudo con su acento es una sorpresa: no lo anuncies.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 54
+beat: 1.5
+key: E♭ major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

@@ -1,0 +1,17 @@
+title: Easy study No. 12
+title.es: Estudio fácil n.º 12
+subtitle: D major · Allegro risoluto · 30 easy studies
+subtitle.es: Re mayor · Allegro risoluto · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Resolute does not mean loud: it is crotchets that are all alike and a beat that nobody can move. Afterwards A and B rock below, strong, and at once an octave higher, soft, like a flute answering from another room.
+about.es: Resuelto no quiere decir fuerte: son negras todas iguales y un pulso que nadie puede mover. Después, La y Si se mecen abajo, con fuerza, y enseguida una octava más arriba, suaves, como si otra flauta contestara desde el cuarto de al lado.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 116
+beat: 1
+key: D major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

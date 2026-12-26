@@ -1,0 +1,17 @@
+title: Easy study No. 30
+title.es: Estudio fácil n.º 30
+subtitle: E major · Allegro energico · 30 easy studies
+subtitle.es: Mi mayor · Allegro energico · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: The book says goodbye with double tonguing: over the first notes the author wrote “tu, tu-ku, tu-ku-tu-ku”. Say it without the flute, then on one note, and only then on the scale. The “ku” is always the lazy one: practise a few bars with nothing else.
+about.es: El libro se despide con el doble picado: sobre las primeras notas el autor escribió «tu, tu-ku, tu-ku-tu-ku». Dilo sin la flauta, después sobre una sola nota y solo entonces en la escala. El «ku» es siempre el perezoso: estudia algunos compases solo con él.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 96
+beat: 1
+key: E major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

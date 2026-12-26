@@ -1,0 +1,17 @@
+title: Easy exercise No. 2
+title.es: Ejercicio fácil n.º 2
+subtitle: G major · Allegretto energico · Op. 33, book I
+subtitle.es: Sol mayor · Allegretto energico · Op. 33, cuaderno I
+composer: Ernesto Köhler
+collection: Studies
+about: Arpeggios that run up and down under one slur, and low notes with an accent that shut the door behind them. Energy is in the air, not in the fingers. In the middle, sighs in thirds; at the end, climbs by semitones that gather strength up to the highest G. Work on those in groups of four.
+about.es: Arpegios que suben y bajan bajo una sola ligadura, y notas graves con acento que cierran la puerta tras ellos. La energía está en el aire, no en los dedos. En el centro, suspiros en terceras; al final, subidas por semitonos que cogen fuerza hasta el Sol más agudo. Estúdialas de cuatro en cuatro.
+rights: Old edition in the public domain: Fifteen easy exercises, book I of The Progress in Flute Playing op. 33, by Ernesto Köhler (Jul. Heinr. Zimmermann, Leipzig), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 80
+beat: 1
+key: G major
+colours: #4a2a1c #d08a4e #fff0cf
+mood: fireflies

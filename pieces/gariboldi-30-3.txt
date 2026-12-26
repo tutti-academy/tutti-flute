@@ -1,0 +1,17 @@
+title: Easy study No. 3
+title.es: Estudio fácil n.º 3
+subtitle: C major · Andante mosso · 30 easy studies
+subtitle.es: Do mayor · Andante mosso · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: A long note and two shorter ones, almost in every bar: the long one leads and the others follow it. Near the end there are leaps from B to the B above. Leave the lips as they are and let quicker air make the leap.
+about.es: Una nota larga y dos más cortas, casi en cada compás: la larga guía y las otras la siguen. Hacia el final hay saltos de un Si al Si de arriba. Deja los labios como están y que el salto lo haga un aire más rápido.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 88
+beat: 1
+key: C major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

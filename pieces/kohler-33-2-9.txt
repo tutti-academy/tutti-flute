@@ -1,0 +1,17 @@
+title: Exercise No. 9
+title.es: Ejercicio n.º 9
+subtitle: C major · Allegro moderato · Op. 33, book II
+subtitle.es: Do mayor · Allegro moderato · Op. 33, cuaderno II
+composer: Ernesto Köhler
+collection: Studies
+about: The first page is all leaps, two slurred and two short, up to the B and down to the low D again and again: let the air do the travelling and keep the chin still. Then come pages of long slurs that turn into other keys without warning; name each chord aloud before playing it. It closes by flying over two octaves from the lowest C.
+about.es: La primera página es toda saltos, dos ligadas y dos cortas, hasta el Si y otra vez al Re grave: que viaje el aire y la barbilla esté quieta. Luego llegan páginas de ligaduras largas que se van a otros tonos sin avisar; di en voz alta cada acorde antes de tocarlo. Se cierra volando dos octavas desde el Do más grave.
+rights: Old edition in the public domain: Twelve exercises of medium difficulty, book II of The Progress in Flute Playing op. 33, by Ernesto Köhler (Carl Fischer, New York, 1905), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 84
+beat: 1
+key: C major
+colours: #1d3b34 #a4a85c #fff2c6
+mood: fireflies

@@ -1,0 +1,17 @@
+title: Easy exercise No. 8
+title.es: Ejercicio fácil n.º 8
+subtitle: B flat major · Allegro moderato grazioso · Op. 33, book I
+subtitle.es: Si bemol mayor · Allegro moderato grazioso · Op. 33, cuaderno I
+composer: Ernesto Köhler
+collection: Studies
+about: Almost every bar begins with a silence or with a note that comes tied from before, and the semiquavers start late: feel the beat inside you, without marking it. In the middle, two slurred and two short jump from one floor of the flute to another. Finish like someone who leaves on tiptoe.
+about.es: Casi cada compás empieza con un silencio o con una nota ligada desde antes, y las semicorcheas salen tarde: siente el pulso por dentro, sin marcarlo. En el centro, dos ligadas y dos cortas saltan de un piso a otro de la flauta. Termina como quien se va de puntillas.
+rights: Old edition in the public domain: Fifteen easy exercises, book I of The Progress in Flute Playing op. 33, by Ernesto Köhler (Jul. Heinr. Zimmermann, Leipzig), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 76
+beat: 1
+key: B♭ major
+colours: #4a2a1c #d08a4e #fff0cf
+mood: fireflies

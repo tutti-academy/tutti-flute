@@ -1,0 +1,17 @@
+title: Étude mignonne No. 3
+title.es: Étude mignonne n.º 3
+subtitle: G major · Moderato · Op. 131
+subtitle.es: Sol mayor · Moderato · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Long notes tied over the bar line, which you have to hold to the end, and then a game: the D stays still while the notes above it move. Lean on those that move and let the D be only an echo.
+about.es: Notas largas ligadas por encima de la barra, que hay que sostener hasta el final, y después un juego: el Re se queda quieto mientras las notas de encima se mueven. Apóyate en las que se mueven y que el Re sea solo un eco.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 92
+beat: 1
+key: G major
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

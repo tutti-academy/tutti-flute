@@ -1,0 +1,17 @@
+title: Étude mignonne No. 13
+title.es: Étude mignonne n.º 13
+subtitle: E flat major · Andantino · Op. 131
+subtitle.es: Mi bemol mayor · Andantino · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Three wide beats, each with three quavers inside. A lullaby full of tiny swells: make them with the air, without moving the head. Where the notes begin off the beat, keep the pulse with your foot and do not hurry to fill the gaps.
+about.es: Tres pulsos anchos, cada uno con tres corcheas dentro. Una nana llena de reguladores diminutos: hazlos con el aire, sin mover la cabeza. Donde las notas entran a contratiempo, marca el pulso con el pie y no corras a llenar los huecos.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 56
+beat: 1.5
+key: E♭ major
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

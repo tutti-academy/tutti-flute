@@ -1,0 +1,17 @@
+title: Étude mignonne No. 5
+title.es: Étude mignonne n.º 5
+subtitle: F major · Andante · Op. 131
+subtitle.es: Fa mayor · Andante · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Triplets that hang from a tied note: do not play the tie again, only feel the beat inside it and move on. Set a slow, steady pulse; there is time for everything, even for the small swells of the print.
+about.es: Tresillos que cuelgan de una nota ligada: no vuelvas a tocarla, siente el pulso dentro de ella y sigue. Pon un pulso lento y firme; hay tiempo para todo, también para los pequeños reguladores de la edición.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 63
+beat: 1
+key: F major
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

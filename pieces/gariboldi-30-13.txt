@@ -1,0 +1,17 @@
+title: Easy study No. 13
+title.es: Estudio fácil n.º 13
+subtitle: B flat major · Largo non troppo · 30 easy studies
+subtitle.es: Si bemol mayor · Largo non troppo · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Two voices on one line: a tune that comes down slowly and a B flat that answers every note from below. Play the tune as if the B flat were not there, and the B flat as if it came from afar. Later the phrases of the middle return an octave higher, almost in a whisper. If the lowest C does not speak yet, the edition allows the one an octave higher.
+about.es: Dos voces en una sola línea: una melodía que baja despacio y un Si bemol que responde desde abajo a cada nota. Toca la melodía como si el Si bemol no estuviera, y el Si bemol como si viniera de lejos. Más tarde, las frases del centro vuelven una octava más arriba, casi en un susurro. Si el Do más grave todavía no te sale, la edición permite el de la octava de arriba.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 48
+beat: 1.5
+key: B♭ major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

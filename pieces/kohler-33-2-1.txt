@@ -1,0 +1,17 @@
+title: Exercise No. 1
+title.es: Ejercicio n.º 1
+subtitle: C major · Allegro · Op. 33, book II
+subtitle.es: Do mayor · Allegro · Op. 33, cuaderno II
+composer: Ernesto Köhler
+collection: Studies
+about: A wide sentence that starts on tied notes and pours itself out in arpeggios. Look at the slurs before playing: many begin on the second semiquaver and cross the beat, and that is where the whole difficulty lives. Later a voice climbs while the G keeps ticking beside it; listen to the one that moves.
+about.es: Una frase ancha que arranca en notas ligadas y se derrama en arpegios. Mira las ligaduras antes de tocar: muchas empiezan en la segunda semicorchea y cruzan el pulso, y ahí vive toda la dificultad. Más tarde una voz sube mientras el Sol sigue latiendo a su lado; escucha la que se mueve.
+rights: Old edition in the public domain: Twelve exercises of medium difficulty, book II of The Progress in Flute Playing op. 33, by Ernesto Köhler (Carl Fischer, New York, 1905), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 88
+beat: 1
+key: C major
+colours: #1d3b34 #a4a85c #fff2c6
+mood: fireflies

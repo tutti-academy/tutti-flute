@@ -1,0 +1,17 @@
+title: Easy study No. 9
+title.es: Estudio fácil n.º 9
+subtitle: B flat major · Allegro moderato · 30 easy studies
+subtitle.es: Si bemol mayor · Allegro moderato · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Waves of two notes that rock and climb a step at a time: the fingers move and the air knows nothing about it. Then, “delicato”, quavers for the tongue, light and even, in a line that goes down. The A flat in it is the note with the flavour.
+about.es: Olas de dos notas que se mecen y suben de grado en grado: los dedos se mueven y el aire no se entera. Después, «delicato», corcheas para la lengua, ligeras e iguales, en una línea que baja. El La bemol que hay en ella es la nota que le da sabor.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 104
+beat: 1
+key: B♭ major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

@@ -1,0 +1,17 @@
+title: Easy study No. 7
+title.es: Estudio fácil n.º 7
+subtitle: F major · Allegretto grazioso · 30 easy studies
+subtitle.es: Fa mayor · Allegretto grazioso · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Feel one beat in each bar. Two slurred notes and one that is hardly touched: the little wedge asks for something even shorter than a dot. Towards the end, pairs of semiquavers drop on a longer note; let them drop, without pushing.
+about.es: Siente un solo pulso en cada compás. Dos notas ligadas y una apenas rozada: la cuñita pide algo aún más corto que un punto. Hacia el final, unas parejas de semicorcheas caen sobre una nota más larga; déjalas caer, sin empujar.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 60
+beat: 1.5
+key: F major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

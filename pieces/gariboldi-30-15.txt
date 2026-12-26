@@ -1,0 +1,17 @@
+title: Easy study No. 15
+title.es: Estudio fácil n.º 15
+subtitle: E flat major · Andantino · 30 easy studies
+subtitle.es: Mi bemol mayor · Andantino · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Dots under a slur: the tongue says “du” and the notes almost touch. The same arpeggio comes down with real staccato, so make the difference heard. In the second half the arpeggios in B flat are all legato and there is nowhere to hide: even fingers.
+about.es: Puntos bajo una ligadura: la lengua dice «du» y las notas casi se tocan. El mismo arpegio baja con staccato de verdad; que se oiga la diferencia. En la segunda mitad, los arpegios en Si bemol van todos ligados y no hay dónde esconderse: dedos iguales.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 84
+beat: 1
+key: E♭ major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

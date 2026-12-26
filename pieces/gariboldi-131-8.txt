@@ -1,0 +1,17 @@
+title: Étude mignonne No. 8
+title.es: Étude mignonne n.º 8
+subtitle: B minor · Molto moderato · Op. 131
+subtitle.es: Si menor · Molto moderato · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Each phrase climbs, leans on a long note and lets it go. Give your best sound to the note that leans, not to the one before. In the middle, small murmurs around F sharp accompany a slow melody: play the lone notes as a singer and the murmur as a guitar.
+about.es: Cada frase sube, se apoya en una nota larga y la suelta. Pon tu mejor sonido en la nota que se apoya, no en la anterior. En el centro, unos murmullos alrededor del Fa sostenido acompañan a una melodía lenta: toca las notas sueltas como un cantante y el murmullo como una guitarra.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 72
+beat: 1
+key: B minor
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

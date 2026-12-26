@@ -1,0 +1,17 @@
+title: Étude mignonne No. 7
+title.es: Étude mignonne n.º 7
+subtitle: D major · Allegro · Op. 131
+subtitle.es: Re mayor · Allegro · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: First a waltz in long lines up to the high G; then runs of four quavers that begin after a rest. Breathe in that rest, quickly and quietly, and arrive at the note after the bar line as if it were the only one.
+about.es: Primero un vals de líneas largas, hasta el Sol agudo; después, carreras de cuatro corcheas que empiezan tras un silencio. Respira en ese silencio, rápido y sin ruido, y llega a la nota de después de la barra como si fuera la única.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 144
+beat: 1
+key: D major
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

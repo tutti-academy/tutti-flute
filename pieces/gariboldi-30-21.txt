@@ -1,0 +1,17 @@
+title: Easy study No. 21
+title.es: Estudio fácil n.º 21
+subtitle: D minor · Allegro moderato scherzando · 30 easy studies
+subtitle.es: Re menor · Allegro moderato scherzando · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Walking on tiptoe: every note is tiny and has a rest as long as itself behind it. Do not close the throat in the rests; leave the air ready. The middle part does just the opposite, everything slurred, and makes the return more fun.
+about.es: De puntillas: cada nota es diminuta y lleva detrás un silencio tan largo como ella. No cierres la garganta en los silencios; deja el aire preparado. La parte central hace justo lo contrario, todo ligado, y así la vuelta tiene más gracia.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 58
+beat: 1.5
+key: D minor
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

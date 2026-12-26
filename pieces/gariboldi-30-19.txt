@@ -1,0 +1,17 @@
+title: Easy study No. 19
+title.es: Estudio fácil n.º 19
+subtitle: E minor · Allegro non troppo · 30 easy studies
+subtitle.es: Mi menor · Allegro non troppo · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Semiquavers by step, four at a time: practise them slowly in different rhythms, and look out for the D sharp. In the middle, a small turn takes a run-up and leaps an octave, always softly. Then a whole bar of silence: that is played too, without moving.
+about.es: Semicorcheas por grados, de cuatro en cuatro: estúdialas despacio con ritmos distintos y vigila el Re sostenido. En el centro, un pequeño giro toma carrerilla y salta una octava, siempre suave. Y luego un compás entero de silencio: también se toca, sin moverse.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 100
+beat: 1
+key: E minor
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

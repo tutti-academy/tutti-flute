@@ -1,0 +1,17 @@
+title: Étude mignonne No. 17
+title.es: Étude mignonne n.º 17
+subtitle: E minor · Allegro · Op. 131
+subtitle.es: Mi menor · Allegro · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: A joke in a low voice: single quavers with a rest behind each, and suddenly a slurred twist with an accent. The same joke is told in the major, with G sharp, and again in the minor. Look for the G in every bar before you begin: it is what changes the face of the music.
+about.es: Una broma en voz baja: corcheas sueltas con un silencio detrás de cada una y, de pronto, un giro ligado con acento. La misma broma se cuenta en mayor, con Sol sostenido, y otra vez en menor. Antes de empezar, busca los Sol en cada compás: son los que le cambian la cara a la música.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 116
+beat: 1
+key: E minor
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

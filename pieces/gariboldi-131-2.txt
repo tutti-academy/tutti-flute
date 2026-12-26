@@ -1,0 +1,17 @@
+title: Étude mignonne No. 2
+title.es: Étude mignonne n.º 2
+subtitle: A minor · Allegretto · Op. 131
+subtitle.es: La menor · Allegretto · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: It begins by falling a fifth under a slur: keep the air going so that the low note speaks as easily as the high one. The dotted quavers near the end grow little by little, first high and then an octave lower.
+about.es: Empieza cayendo una quinta bajo una ligadura: no cortes el aire, para que la nota grave salga tan fácil como la aguda. Las corcheas con puntillo del final crecen poco a poco, primero arriba y luego una octava más abajo.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 116
+beat: 1
+key: A minor
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

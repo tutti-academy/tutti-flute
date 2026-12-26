@@ -1,0 +1,17 @@
+title: Easy study No. 20
+title.es: Estudio fácil n.º 20
+subtitle: F major · Allegretto · 30 easy studies
+subtitle.es: Fa mayor · Allegretto · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: It begins in the middle of the bar, with a scale that runs to the next beat; the following ones start a step higher each time. Think of the note where the scale arrives and not of the one where it leaves. The last arpeggios are for the tongue and go up to the high F.
+about.es: Empieza en mitad del compás, con una escala que corre hacia el pulso siguiente; las que vienen detrás salen cada vez un grado más arriba. Piensa en la nota a la que llega la escala y no en la nota de la que sale. Los últimos arpegios son para la lengua y suben hasta el Fa agudo.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 56
+beat: 1.5
+key: F major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

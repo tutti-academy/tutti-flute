@@ -1,0 +1,17 @@
+title: Easy study No. 29
+title.es: Estudio fácil n.º 29
+subtitle: C minor · Andante · 30 easy studies
+subtitle.es: Do menor · Andante · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: A night song. The long G leans, waits and lets itself fall to the end of the slur. Then the flute turns into a harp, with chords that rise from the lowest C (or from the one above, if you prefer), and into a bird, with trills low and high. The end goes out little by little, down to nothing.
+about.es: Una canción de noche. El Sol largo se apoya, espera y se deja caer hasta el final de la ligadura. Luego la flauta se vuelve arpa, con acordes que suben desde el Do más grave (o desde el de arriba, si lo prefieres), y pájaro, con trinos abajo y arriba. El final se apaga poco a poco, hasta quedarse en nada.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 46
+beat: 1.5
+key: C minor
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

@@ -1,0 +1,17 @@
+title: Easy study No. 26
+title.es: Estudio fácil n.º 26
+subtitle: A major · Allegro molto · 30 easy studies
+subtitle.es: La mayor · Allegro molto · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Accents where nobody expects them: the notes come in between the beats and the last one is tied over the bar line. Mark the beat with your foot and play against it. Between one push and the next, staccato quavers run lightly; at the end they climb from the low E to the high C sharp.
+about.es: Acentos donde nadie los espera: las notas entran entre pulso y pulso, y la última queda ligada por encima de la barra. Marca el pulso con el pie y toca contra él. Entre un empujón y otro corren ligeras las corcheas en staccato; al final suben desde el Mi grave hasta el Do sostenido agudo.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 144
+beat: 1
+key: A major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

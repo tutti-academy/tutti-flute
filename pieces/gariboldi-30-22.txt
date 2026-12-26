@@ -1,0 +1,17 @@
+title: Easy study No. 22
+title.es: Estudio fácil n.º 22
+subtitle: D major · Allegro · 30 easy studies
+subtitle.es: Re mayor · Allegro · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Two slurred and two short, over and over, while the chord of D goes up and down. If the second note of the slur is cut too soon, the group limps. Then, with C natural, a chatter all in staccato that is repeated an octave lower and still more softly.
+about.es: Dos ligadas y dos cortas, una y otra vez, mientras el acorde de Re sube y baja. Si cortas demasiado pronto la segunda nota de la ligadura, el grupo cojea. Después, con el Do natural, un parloteo todo en staccato que se repite una octava más abajo y todavía más suave.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 96
+beat: 1
+key: D major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

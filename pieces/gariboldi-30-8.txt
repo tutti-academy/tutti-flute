@@ -1,0 +1,17 @@
+title: Easy study No. 8
+title.es: Estudio fácil n.º 8
+subtitle: D major · Andantino più tosto mosso · 30 easy studies
+subtitle.es: Re mayor · Andantino più tosto mosso · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: A boat rocking in two. The swells are short, a bar at most, and each one leads to the next note: grow with the belly, not with the throat. In the middle a G sharp changes the light; the G natural with the fermata brings you home.
+about.es: Una barca que se mece a dos. Los reguladores son cortos, de un compás como mucho, y cada uno lleva a la nota siguiente: crece con la barriga, no con la garganta. En el centro, un Sol sostenido cambia la luz; el Sol natural del calderón te devuelve a casa.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 54
+beat: 1.5
+key: D major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

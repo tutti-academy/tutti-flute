@@ -1,0 +1,17 @@
+title: Easy exercise No. 7
+title.es: Ejercicio fácil n.º 7
+subtitle: D minor · Allegretto · Op. 33, book I
+subtitle.es: Re menor · Allegretto · Op. 33, cuaderno I
+composer: Ernesto Köhler
+collection: Studies
+about: The scale of D minor goes and returns in a single breath, with a small push on each beat: think of the push and the fingers will arrive together. The part in D major begins with an accent on a short note and falls to the low register at once. At the end the slurs cross the beat: do not follow them with your foot.
+about.es: La escala de Re menor va y vuelve en un solo aliento, con un pequeño empujón en cada pulso: piensa en el empujón y los dedos llegarán juntos. La parte en Re mayor empieza con un acento en una nota corta y cae enseguida al registro grave. Al final las ligaduras cruzan el pulso: no las sigas con el pie.
+rights: Old edition in the public domain: Fifteen easy exercises, book I of The Progress in Flute Playing op. 33, by Ernesto Köhler (Jul. Heinr. Zimmermann, Leipzig), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 84
+beat: 1
+key: D minor
+colours: #4a2a1c #d08a4e #fff0cf
+mood: fireflies

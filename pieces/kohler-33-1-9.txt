@@ -1,0 +1,17 @@
+title: Easy exercise No. 9
+title.es: Ejercicio fácil n.º 9
+subtitle: G minor · Allegretto martellate · Op. 33, book I
+subtitle.es: Sol menor · Allegretto martellate · Op. 33, cuaderno I
+composer: Ernesto Köhler
+collection: Studies
+about: Hammered, says the title: nearly every note has its own stroke of the tongue. Small strokes, near the teeth, and the air always running behind. Begin slowly and keep it soft; the tongue tires before the fingers do. The little trills take no time of their own: they bite the note and go on.
+about.es: «Martillado», dice el título: casi cada nota lleva su golpe de lengua. Golpes pequeños, cerca de los dientes, y el aire siempre corriendo detrás. Empieza despacio y suave; la lengua se cansa antes que los dedos. Los trinos cortos no tienen tiempo propio: muerden la nota y siguen.
+rights: Old edition in the public domain: Fifteen easy exercises, book I of The Progress in Flute Playing op. 33, by Ernesto Köhler (Jul. Heinr. Zimmermann, Leipzig), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 52
+beat: 1.5
+key: G minor
+colours: #4a2a1c #d08a4e #fff0cf
+mood: fireflies

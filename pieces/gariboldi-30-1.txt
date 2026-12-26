@@ -1,0 +1,17 @@
+title: Easy study No. 1
+title.es: Estudio fácil n.º 1
+subtitle: C major · Largo non troppo · 30 easy studies
+subtitle.es: Do mayor · Largo non troppo · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Almost nothing but long notes, which is the best way to begin. Keep the air steady through each slur, with no bump when the fingers move, and breathe where the commas are. Near the end there are accents: make them with the air, not with a harder tongue.
+about.es: Casi todo son notas largas, que es la mejor manera de empezar. Mantén el aire firme dentro de cada ligadura, sin que se note cuándo se mueven los dedos, y respira donde están las comas. Cerca del final hay acentos: hazlos con el aire, no con la lengua más dura.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 69
+beat: 1
+key: C major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

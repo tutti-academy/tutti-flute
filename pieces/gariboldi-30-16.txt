@@ -1,0 +1,17 @@
+title: Easy study No. 16
+title.es: Estudio fácil n.º 16
+subtitle: C major · Allegro · 30 easy studies
+subtitle.es: Do mayor · Allegro · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: A singer and a joker take turns: broad phrases first, and then scales with every note short. They share the same beat, so do not run when the tongue begins. Halfway through, F sharp takes the music to the house next door, G major, and back.
+about.es: Un cantante y un bromista se turnan: primero frases amplias y después escalas con todas las notas cortas. Comparten el mismo pulso, así que no corras cuando empieza la lengua. A medio camino, el Fa sostenido lleva la música a la casa de al lado, Sol mayor, y la trae de vuelta.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 120
+beat: 1
+key: C major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

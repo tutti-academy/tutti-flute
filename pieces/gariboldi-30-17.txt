@@ -1,0 +1,17 @@
+title: Easy study No. 17
+title.es: Estudio fácil n.º 17
+subtitle: A minor · Allegretto · 30 easy studies
+subtitle.es: La menor · Allegretto · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: A minor sings low and a little sad, and G sharp always wants to go up to A: let it. In the middle, two semiquavers and a quaver come downstairs step by step; every group steps up one note before it goes down two, without hurry. Crush the small notes against the big one. The edition allows the last high A an octave lower.
+about.es: La menor canta bajito y un poco triste, y el Sol sostenido siempre quiere subir al La: déjalo. En el centro, dos semicorcheas y una corchea bajan la escalera peldaño a peldaño; cada grupo sube un peldaño antes de bajar dos, sin prisa. Aplasta las notitas contra la grande. La edición permite tocar el último La agudo una octava más abajo.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 100
+beat: 1
+key: A minor
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

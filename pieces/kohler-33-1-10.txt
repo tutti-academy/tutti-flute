@@ -1,0 +1,17 @@
+title: Easy exercise No. 10
+title.es: Ejercicio fácil n.º 10
+subtitle: D major · Moderato risoluto · Op. 33, book I
+subtitle.es: Re mayor · Moderato risoluto · Op. 33, cuaderno I
+composer: Ernesto Köhler
+collection: Studies
+about: Thirds in pairs come down from the third octave like a chain: each pair leans on its first note and lets go of the second. Between them, a turn by semitones that opens into an arpeggio. The scales at the end cover the whole flute; practise first the crossing from C sharp to D.
+about.es: Terceras de dos en dos bajan desde la tercera octava como una cadena: cada pareja se apoya en la primera nota y suelta la segunda. Entre ellas, un giro por semitonos que se abre en arpegio. Las escalas del final recorren toda la flauta; estudia primero el paso de Do sostenido a Re.
+rights: Old edition in the public domain: Fifteen easy exercises, book I of The Progress in Flute Playing op. 33, by Ernesto Köhler (Jul. Heinr. Zimmermann, Leipzig), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 72
+beat: 1
+key: D major
+colours: #4a2a1c #d08a4e #fff0cf
+mood: fireflies

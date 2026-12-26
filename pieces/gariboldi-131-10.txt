@@ -1,0 +1,17 @@
+title: Étude mignonne No. 10
+title.es: Étude mignonne n.º 10
+subtitle: G minor · Andante mosso · Op. 131
+subtitle.es: Sol menor · Andante mosso · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: A sad song that sways in two. The first time it climbs to D, the second to the high F: keep something back for that one. The semiquavers come only at the end; begin the study at a speed that suits them.
+about.es: Una canción triste que se mece a dos. La primera vez sube hasta el Re y la segunda hasta el Fa agudo: guarda algo para esa. Las semicorcheas llegan solo al final; empieza el estudio a una velocidad que les convenga.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 54
+beat: 1.5
+key: G minor
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

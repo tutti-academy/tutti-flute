@@ -1,0 +1,17 @@
+title: Easy study No. 25
+title.es: Estudio fácil n.º 25
+subtitle: G minor · Allegro mosso · 30 easy studies
+subtitle.es: Sol menor · Allegro mosso · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: The same theme lives on two floors: first in the middle register and then an octave above, and soft in both. In E flat major the notes murmur between B flat and C; keep the fingers close to the keys. The little triplets sound loud once and then as their own echo.
+about.es: El mismo tema vive en dos pisos: primero en el registro medio y luego una octava más arriba, y suave en los dos. En Mi bemol mayor las notas murmuran entre Si bemol y Do; ten los dedos cerca de las llaves. Los tresillos pequeños suenan una vez fuerte y después como su propio eco.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 92
+beat: 1
+key: G minor
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

@@ -1,0 +1,17 @@
+title: Exercise No. 6
+title.es: Ejercicio n.º 6
+subtitle: D minor · Presto · Op. 33, book II
+subtitle.es: Re menor · Presto · Op. 33, cuaderno II
+composer: Ernesto Köhler
+collection: Studies
+about: A gallop: the arpeggio jumps up and the accent falls on a note foreign to the chord, which gives way to its neighbour. Let the accent weigh and what follows be light. In the middle, in B flat, the hoofs grow quiet and one long line rocks; the pauses there are for asking a question, not for resting.
+about.es: Un galope: el arpegio salta hacia arriba y el acento cae en una nota extraña al acorde, que cede a su vecina. Que pese el acento y lo que sigue sea ligero. En el centro, en Si bemol, los cascos se callan y se mece una sola línea larga; los calderones están ahí para hacer una pregunta, no para descansar.
+rights: Old edition in the public domain: Twelve exercises of medium difficulty, book II of The Progress in Flute Playing op. 33, by Ernesto Köhler (Carl Fischer, New York, 1905), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 100
+beat: 1.5
+key: D minor
+colours: #1d3b34 #a4a85c #fff2c6
+mood: fireflies

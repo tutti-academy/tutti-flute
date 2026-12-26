@@ -1,0 +1,17 @@
+title: Easy study No. 10
+title.es: Estudio fácil n.º 10
+subtitle: C major · Andantino quasi allegretto · 30 easy studies
+subtitle.es: Do mayor · Andantino quasi allegretto · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Long and short, long and short, three times in each bar: a cradle that never stops. The short note is not an accent, only a step to the next long one. Twice the tune goes down to the lowest C; get there with loose lips and plenty of warm air. If the lowest C does not speak yet, the edition allows the one an octave higher.
+about.es: Larga y corta, larga y corta, tres veces en cada compás: una cuna que no se para. La corta no es un acento, solo un paso hacia la larga siguiente. Dos veces la melodía baja hasta el Do más grave; llega con los labios sueltos y mucho aire caliente. Si el Do más grave todavía no te sale, la edición permite el de la octava de arriba.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 58
+beat: 1.5
+key: C major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

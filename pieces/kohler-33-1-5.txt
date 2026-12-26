@@ -1,0 +1,17 @@
+title: Easy exercise No. 5
+title.es: Ejercicio fácil n.º 5
+subtitle: G major · Allegretto marziale · Op. 33, book I
+subtitle.es: Sol mayor · Allegretto marziale · Op. 33, cuaderno I
+composer: Ernesto Köhler
+collection: Studies
+about: A march with its flag held high: two slurred, two short, and the long D like a trumpet. In the centre it changes into E minor and a tune that circles round B; lean on the notes with an accent and hide the others. After the return, low quavers ask for a round sound without any hurry.
+about.es: Una marcha con la bandera en alto: dos ligadas, dos cortas, y el Re largo como una trompeta. En el centro se vuelve Mi menor, con una voz que pasea alrededor del Si; apóyate en las notas con acento y esconde las demás. Tras el regreso, las corcheas graves piden un sonido redondo y ninguna prisa.
+rights: Old edition in the public domain: Fifteen easy exercises, book I of The Progress in Flute Playing op. 33, by Ernesto Köhler (Jul. Heinr. Zimmermann, Leipzig), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 112
+beat: 1
+key: G major
+colours: #4a2a1c #d08a4e #fff0cf
+mood: fireflies

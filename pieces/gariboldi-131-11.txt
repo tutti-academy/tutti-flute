@@ -1,0 +1,17 @@
+title: Étude mignonne No. 11
+title.es: Étude mignonne n.º 11
+subtitle: A major · Andante · Op. 131
+subtitle.es: La mayor · Andante · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Three characters: a broad song, a dark march in the minor and a passage of murmurs. In the march the short notes are very short and stick to the next one. At the end, a long E fades down to the low A: count the beats and do not let the pitch sink with the sound.
+about.es: Tres personajes: un canto amplio, una marcha oscura en menor y un pasaje de murmullos. En la marcha, las notas cortas son muy cortas y van pegadas a la siguiente. Al final, un Mi largo se apaga hasta el La grave: cuenta los pulsos y no dejes que la afinación baje con el sonido.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 66
+beat: 1
+key: A major
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

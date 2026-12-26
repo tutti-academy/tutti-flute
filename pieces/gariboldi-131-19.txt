@@ -1,0 +1,17 @@
+title: Étude mignonne No. 19
+title.es: Étude mignonne n.º 19
+subtitle: A minor · Moderato · Op. 131
+subtitle.es: La menor · Moderato · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: First, quavers under slurs that cross the bar line: play to the end of the slur, not to the end of the bar. Afterwards a small turn, E F E, goes round and round while single notes jump out above it. Keep the turn soft and let the jumps be heard.
+about.es: Primero, corcheas bajo ligaduras que cruzan la barra: toca hasta el final de la ligadura, no hasta el final del compás. Después, un pequeño giro, Mi Fa Mi, da vueltas y vueltas mientras unas notas sueltas saltan por encima. Que el giro sea suave y que los saltos se oigan.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 88
+beat: 1
+key: A minor
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

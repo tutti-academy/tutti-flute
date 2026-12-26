@@ -1,0 +1,17 @@
+title: Easy study No. 11
+title.es: Estudio fácil n.º 11
+subtitle: G major · Allegretto mosso · 30 easy studies
+subtitle.es: Sol mayor · Allegretto mosso · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Three notes slurred, two slurred and one loose: say the pattern aloud before you play it. Later, arpeggios fly from an accented low note up to the high D; lean on the first and let the rest go up by themselves, each one softer.
+about.es: Tres notas ligadas, dos ligadas y una suelta: di el dibujo en voz alta antes de tocarlo. Más adelante, unos arpegios salen volando de una nota grave con acento hasta el Re agudo; apóyate en la primera y deja que las demás suban solas, cada una más suave.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 112
+beat: 1
+key: G major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

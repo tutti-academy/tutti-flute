@@ -1,0 +1,17 @@
+title: Easy exercise No. 6
+title.es: Ejercicio fácil n.º 6
+subtitle: E minor · Allegro deciso · Op. 33, book I
+subtitle.es: Mi menor · Allegro deciso · Op. 33, cuaderno I
+composer: Ernesto Köhler
+collection: Studies
+about: Slurred octaves and, right after them, chords broken with the tongue. An octave is not a blow with the lips: it is the same note with quicker air. The second idea is a line that twists by semitones and wants to be sung. The end, faster and all slurred, comes down like water.
+about.es: Octavas ligadas y, detrás, acordes rotos con la lengua. Una octava no es un golpe de labios: es la misma nota con el aire más rápido. La segunda idea es una línea que se retuerce por semitonos y pide ser cantada. El final, más rápido y todo ligado, baja como el agua.
+rights: Old edition in the public domain: Fifteen easy exercises, book I of The Progress in Flute Playing op. 33, by Ernesto Köhler (Jul. Heinr. Zimmermann, Leipzig), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 126
+beat: 1
+key: E minor
+colours: #4a2a1c #d08a4e #fff0cf
+mood: fireflies

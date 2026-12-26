@@ -1,0 +1,17 @@
+title: Easy exercise No. 1
+title.es: Ejercicio fácil n.º 1
+subtitle: C major · Allegro moderato · Op. 33, book I
+subtitle.es: Do mayor · Allegro moderato · Op. 33, cuaderno I
+composer: Ernesto Köhler
+collection: Studies
+about: Three slurred notes and one short one: the oldest pattern of all, and the hand must not notice where the tongue falls. The last note of the slur is the one that gets lost; give it its whole length. Near the end the tongue leaps between octaves: leave the lips still and change the air.
+about.es: Tres notas ligadas y una corta: el dibujo más viejo de todos, y la mano no debe notar dónde cae la lengua. La que se pierde siempre es la última de la ligadura; dale todo su valor. Hacia el final la lengua salta entre octavas: deja quietos los labios y cambia el aire.
+rights: Old edition in the public domain: Fifteen easy exercises, book I of The Progress in Flute Playing op. 33, by Ernesto Köhler (Jul. Heinr. Zimmermann, Leipzig), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 108
+beat: 1
+key: C major
+colours: #4a2a1c #d08a4e #fff0cf
+mood: fireflies

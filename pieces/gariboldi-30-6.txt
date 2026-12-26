@@ -1,0 +1,17 @@
+title: Easy study No. 6
+title.es: Estudio fácil n.º 6
+subtitle: D major · Andante quasi largo · 30 easy studies
+subtitle.es: Re mayor · Andante quasi largo · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: A chord that comes down slowly to the lowest D, leans on each accent and rises again to the light. Place every low note before you make it loud. The study ends with two trills: learn the notes that close them first, and add the trill last. If the lowest C sharp does not speak yet, the edition allows the one an octave higher.
+about.es: Un acorde que baja despacio hasta el Re más grave, se apoya en cada acento y vuelve a subir a la luz. Coloca cada nota grave antes de darle volumen. El estudio acaba con dos trinos: aprende primero las notitas que los cierran y añade el trino al final. Si el Do sostenido más grave todavía no te sale, la edición permite el de la octava de arriba.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 72
+beat: 1
+key: D major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

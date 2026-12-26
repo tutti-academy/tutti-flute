@@ -1,0 +1,17 @@
+title: Easy study No. 27
+title.es: Estudio fácil n.º 27
+subtitle: F sharp minor · Allegro vivace · 30 easy studies
+subtitle.es: Fa sostenido menor · Allegro vivace · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: It opens like a fanfare, each note firm and separate, down to the lowest C sharp; if it does not speak yet, the print allows the one an octave higher. The trills close with two small notes: play them first without the trill, in time. And E sharp is almost an F sharp: keep it close.
+about.es: Se abre como una fanfarria, cada nota firme y separada, hasta el Do sostenido más grave; si todavía no te sale, la edición permite el de la octava de arriba. Los trinos se cierran con dos notitas: tócalas primero sin trino, a tiempo. Y el Mi sostenido es casi un Fa sostenido: tenlos bien cerca.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 108
+beat: 1
+key: F♯ minor
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

@@ -1,0 +1,17 @@
+title: Étude mignonne No. 4
+title.es: Étude mignonne n.º 4
+subtitle: E minor · Allegretto · Op. 131
+subtitle.es: Mi menor · Allegretto · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Two wide beats to a bar. The dotted groups in the middle have three notes: long, very short, short; say them aloud before playing them. The last part is all staccato, light and with no more air than a whisper needs.
+about.es: Dos pulsos anchos por compás. Los grupos con puntillo del centro tienen tres notas: larga, muy corta y corta; dilos en voz alta antes de tocarlos. La última parte va toda en staccato, ligera y sin más aire que el de un susurro.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 66
+beat: 1.5
+key: E minor
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

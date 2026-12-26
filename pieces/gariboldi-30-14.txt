@@ -1,0 +1,17 @@
+title: Easy study No. 14
+title.es: Estudio fácil n.º 14
+subtitle: A major · Andante cantabile · 30 easy studies
+subtitle.es: La mayor · Andante cantabile · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: A trill that closes with two small notes and opens like a door to the A above: do not stop the air at the hinge. In the part marked “delicato” the slurs begin on the weak beats, and the one “con espressione” has short notes that lean on the next. Sing it once before you play it.
+about.es: Un trino que se cierra con dos notitas y se abre, como una puerta, al La de arriba: no pares el aire en la bisagra. En la parte «delicato» las ligaduras empiezan en los tiempos débiles, y la «con espressione» tiene notas cortas que se apoyan en la siguiente. Cántalo una vez antes de tocarlo.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 72
+beat: 1
+key: A major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

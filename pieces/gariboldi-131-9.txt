@@ -1,0 +1,17 @@
+title: Étude mignonne No. 9
+title.es: Étude mignonne n.º 9
+subtitle: B flat major · Andantino mosso · Op. 131
+subtitle.es: Si bemol mayor · Andantino mosso · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Triplets and dotted quavers side by side: the first divide the beat in three, the second in four, and they must not become the same thing. Then it goes a little faster and it is all for the tongue: light, close to the teeth, with the air never stopping.
+about.es: Tresillos y corcheas con puntillo, unos junto a otras: los primeros parten el pulso en tres y las segundas en cuatro, y no deben acabar siendo lo mismo. Después va algo más deprisa y todo es para la lengua: ligera, cerca de los dientes y sin que el aire se pare nunca.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 76
+beat: 1
+key: B♭ major
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

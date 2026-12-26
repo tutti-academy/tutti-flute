@@ -1,0 +1,17 @@
+title: Easy exercise No. 12
+title.es: Ejercicio fácil n.º 12
+subtitle: E flat major · Moderato · Op. 33, book I
+subtitle.es: Mi bemol mayor · Moderato · Op. 33, cuaderno I
+composer: Ernesto Köhler
+collection: Studies
+about: Two slurred and two repeated with the tongue: the second and the third note are the same and must sound like two, not like a long one. Later a B flat stays still while another voice walks above it: only that voice is the music. Towards the end it goes down to rest in the lowest register.
+about.es: Dos ligadas y dos repetidas con la lengua: la segunda y la tercera nota son la misma y han de sonar como dos, no como una larga. Más tarde un Si bemol se queda quieto mientras otra voz camina por encima: solo esa voz es la música. Hacia el final va bajando, a descansar al registro más grave.
+rights: Old edition in the public domain: Fifteen easy exercises, book I of The Progress in Flute Playing op. 33, by Ernesto Köhler (Jul. Heinr. Zimmermann, Leipzig), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 72
+beat: 1
+key: E♭ major
+colours: #4a2a1c #d08a4e #fff0cf
+mood: fireflies

@@ -1,0 +1,17 @@
+title: Étude mignonne No. 16
+title.es: Étude mignonne n.º 16
+subtitle: G major · Allegretto · Op. 131
+subtitle.es: Sol mayor · Allegretto · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: The same B, repeated, has to go somewhere: make it grow towards the next bar. Then come playful turns, three quick notes that fall on a long one, and at the end long slurs of semiquavers around B and F sharp. Even fingers first, speed later.
+about.es: El mismo Si, repetido, tiene que ir hacia algún sitio: haz que crezca hacia el compás siguiente. Luego vienen giros juguetones, tres notas rápidas que caen en una larga, y al final ligaduras largas de semicorcheas alrededor del Si y del Fa sostenido. Primero dedos iguales; la velocidad, después.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 62
+beat: 1.5
+key: G major
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

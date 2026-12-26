@@ -1,0 +1,17 @@
+title: Étude mignonne No. 1
+title.es: Étude mignonne n.º 1
+subtitle: C major · Allegro moderato · Op. 131
+subtitle.es: Do mayor · Allegro moderato · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: A calm tune and, in the middle, quavers in fours: two slurred, two short. Practise that pattern on a single note first; when the tongue has it, add the fingers. The commas say where to breathe.
+about.es: Una melodía tranquila y, en el centro, corcheas de cuatro en cuatro: dos ligadas y dos cortas. Estudia ese dibujo primero sobre una sola nota; cuando la lengua lo tenga, añade los dedos. Las comas dicen dónde respirar.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 104
+beat: 1
+key: C major
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

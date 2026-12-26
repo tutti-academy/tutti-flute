@@ -1,0 +1,17 @@
+title: Étude mignonne No. 12
+title.es: Étude mignonne n.º 12
+subtitle: F sharp minor · Tempo di Valzer · Op. 131
+subtitle.es: Fa sostenido menor · Tempo di Valzer · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: A concert waltz: lean on the first beat and let the other two float. Later, slurred pairs jump from the C sharp in the middle to notes that climb higher and higher; let quicker air do the jump. The last note is a very high F sharp.
+about.es: Un vals de concierto: apóyate en el primer pulso y deja flotar los otros dos. Más adelante, el Do sostenido del centro salta, ligado, a notas cada vez más altas; que el salto lo haga un aire más rápido. La última nota es un Fa sostenido muy agudo.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 152
+beat: 1
+key: F♯ minor
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

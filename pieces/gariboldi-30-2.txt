@@ -1,0 +1,17 @@
+title: Easy study No. 2
+title.es: Estudio fácil n.º 2
+subtitle: G major · Moderato · 30 easy studies
+subtitle.es: Sol mayor · Moderato · 30 estudios fáciles
+composer: Giuseppe Gariboldi
+collection: Studies
+about: The first phrase needs three bars of air: find out how much it costs you before giving it all away. In the middle come sighs of two notes, where the first weighs and the second goes out. Beware of the F, which is now sharp, now natural.
+about.es: La primera frase pide aire para tres compases: averigua cuánto te cuesta antes de gastarlo todo. En el centro hay suspiros de dos notas: la primera pesa y la segunda se apaga. Cuidado con el Fa, que unas veces es sostenido y otras natural.
+rights: Old edition in the public domain: Thirty easy and progressive studies by Giuseppe Gariboldi (Augener & Co., London, 1892), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 96
+beat: 1
+key: G major
+colours: #17394a #6fb3a8 #fff1c9
+mood: stars

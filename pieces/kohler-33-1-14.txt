@@ -1,0 +1,17 @@
+title: Easy exercise No. 14
+title.es: Ejercicio fácil n.º 14
+subtitle: A major · Allegro · Op. 33, book I
+subtitle.es: La mayor · Allegro · Op. 33, cuaderno I
+composer: Ernesto Köhler
+collection: Studies
+about: One flute playing two parts: the notes with an accent make a slow bass, and the C sharp that keeps ticking is the accompaniment. Play the bass alone until you can hear it, and then fill in. The middle section, in C major, answers with harp strokes twice as fast; count them in quavers.
+about.es: Una flauta que toca dos papeles: las notas con acento forman un bajo lento, y el Do sostenido que no para es el acompañamiento. Toca el bajo solo hasta que lo oigas, y después rellena. La parte central, en Do mayor, contesta con golpes de arpa el doble de rápidos; cuéntalos en corcheas.
+rights: Old edition in the public domain: Fifteen easy exercises, book I of The Progress in Flute Playing op. 33, by Ernesto Köhler (Jul. Heinr. Zimmermann, Leipzig), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 80
+beat: 1
+key: A major
+colours: #4a2a1c #d08a4e #fff0cf
+mood: fireflies

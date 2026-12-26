@@ -1,0 +1,17 @@
+title: Étude mignonne No. 18
+title.es: Étude mignonne n.º 18
+subtitle: D major · Allegro brillante · Op. 131
+subtitle.es: Re mayor · Allegro brillante · Op. 131
+composer: Giuseppe Gariboldi
+collection: Studies
+about: Notes as short as drops, each with its rest: the tongue lets the air out and the belly stops it. Feel one beat to the bar, or it will sound like a clock. The middle part sings, and it is there to let you rest from so much pecking.
+about.es: Notas cortas como gotas, cada una con su silencio: la lengua suelta el aire y la barriga lo detiene. Siente un solo pulso por compás o sonará a reloj. La parte central canta, y está ahí para que descanses de tanto picoteo.
+rights: Old edition in the public domain: Études mignonnes op. 131 by Giuseppe Gariboldi (Alphonse Leduc, Paris, 1877), copied note by note for this app from the one in the Bibliothèque nationale de France.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 64
+beat: 1.5
+key: D major
+colours: #3b2347 #c07fa0 #ffeecb
+mood: petals

@@ -5,7 +5,7 @@
 id: btmusicbooks
 
 name: BackingTrainer Music
-about: Whole books for the flute: methods, studies, duets and works for flute alone, copied from old editions.
+about: Whole books for the flute: methods, studies, duets and works for flute alone, copied note by note from old editions.
 
 # Who answers for it, and where to write if something is wrong
 by: BackingTrainer

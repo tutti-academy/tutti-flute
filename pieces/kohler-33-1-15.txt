@@ -1,0 +1,17 @@
+title: Easy exercise No. 15
+title.es: Ejercicio fácil n.º 15
+subtitle: E major · Moderato risoluto · Op. 33, book I
+subtitle.es: Mi mayor · Moderato risoluto · Op. 33, cuaderno I
+composer: Ernesto Köhler
+collection: Studies
+about: Each note is said twice, and the slur ties the second to the next one: the tongue always falls between beats. Do it first on two notes, with your foot on the floor. The second half joins and separates in every possible way, and the book closes with a chord of E major that climbs two octaves.
+about.es: Cada nota se dice dos veces, y la ligadura une la segunda con la siguiente: la lengua cae siempre entre pulso y pulso. Hazlo primero con dos notas y el pie en el suelo. La segunda mitad liga y separa de todas las maneras posibles, y el libro se cierra con un acorde de Mi mayor que sube dos octavas.
+rights: Old edition in the public domain: Fifteen easy exercises, book I of The Progress in Flute Playing op. 33, by Ernesto Köhler (Jul. Heinr. Zimmermann, Leipzig), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 66
+beat: 1
+key: E major
+colours: #4a2a1c #d08a4e #fff0cf
+mood: fireflies
