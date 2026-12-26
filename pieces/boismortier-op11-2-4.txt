@@ -1,0 +1,17 @@
+title: Suite, Op. 11 No. 2
+title.es: Suite, op. 11 n.º 2
+subtitle: G major · Bourrée
+subtitle.es: Sol mayor · Bourrée
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: The long note in the middle of the bar trips the dancer on purpose: short, long, short. Lean on it without pushing the next one, and the bourrée limps with grace.
+about.es: La nota larga en mitad del compás hace tropezar a quien baila, y a propósito: corta, larga, corta. Apóyate en ella sin empujar la siguiente y la bourrée cojeará con gracia.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 76
+beat: 2
+key: G major
+colours: #4b2140 #c9668a #ffe6c9
+mood: fireflies

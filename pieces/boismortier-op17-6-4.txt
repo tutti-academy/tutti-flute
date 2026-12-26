@@ -1,0 +1,17 @@
+title: Suite, Op. 17 No. 6
+title.es: Suite, op. 17 n.º 6
+subtitle: G major · Canaries
+subtitle.es: Sol mayor · Canarios
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: A fast gigue with a hop on every beat: dotted quaver, semiquaver, quaver. Say it with the tongue before you play it, and leave a crumb of air after the dot.
+about.es: Una giga rápida con un saltito en cada pulso: corchea con puntillo, semicorchea, corchea. Dilo con la lengua antes de tocarlo y deja una miga de aire después del puntillo.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 88
+beat: 1.5
+key: G major
+colours: #27503a #86ad6a #fff0c2
+mood: petals

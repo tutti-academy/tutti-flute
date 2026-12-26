@@ -45,3 +45,33 @@ work.devienne-duos-5: Three duets from Devienne’s method, in F major and D min
 work.devienne-duos-5.es: Tres dúos del método de Devienne, en Fa mayor y Re menor: un Moderato con sus pequeñas sorpresas, un Andante y un Presto que se acaba en medio minuto.
 work.devienne-duos-6: The last three duets of Devienne’s method, in B flat major and G minor. The longest ones, with a song in the middle and a pair of minuets to finish.
 work.devienne-duos-6.es: Los tres últimos dúos del método de Devienne, en Si bemol mayor y Sol menor. Los más largos, con una canción en medio y una pareja de minuetos para acabar.
+work.boismortier-op17-1: Six dances in C major, with an Allemande and a Gigue in which one flute chases the other. Boismortier printed these suites in Paris in 1727 for any two equal instruments, so nothing goes below the F sharp at the foot of the staff: comfortable from the first day.
+work.boismortier-op17-1.es: Seis danzas en Do mayor, con una alemanda y una giga en las que una flauta persigue a la otra. Boismortier publicó estas suites en París en 1727 para dos instrumentos iguales cualesquiera, así que nada baja del Fa sostenido del primer espacio: cómodas desde el primer día.
+work.boismortier-op17-2: A suite in G major that smells of the countryside: a round dance, two rigaudons and a pair of rondeaux where the second flute hums like a hurdy-gurdy. The grave Prélude is the easiest way in.
+work.boismortier-op17-2.es: Una suite en Sol mayor que huele a campo: un corro, dos rigodones y un par de rondós donde la segunda flauta zumba como una zanfona. El Preludio, grave, es la entrada más fácil.
+work.boismortier-op17-3: C major again, with a tiny piece marked Gaiement to begin with if you are in doubt and a Chaconne that is the largest dance of the book. In between, a Sarabande in canon.
+work.boismortier-op17-3.es: Otra vez Do mayor, con una pieza diminuta, marcada Gaiement, para empezar si dudas y una Chacona que es la danza más grande del libro. Entre medias, una Zarabanda en canon.
+work.boismortier-op17-4: The most varied of the six, in G major: a grave Allemande, peasants in clogs, a rocking Loure and two gavottes, one of them in the minor.
+work.boismortier-op17-4.es: La más variada de las seis, en Sol mayor: una alemanda grave, campesinos con zuecos, una loure que se mece y dos gavotas, una de ellas en menor.
+work.boismortier-op17-5: A short Prélude full of sweet clashes, a march, a country air and, at the heart of the suite, a Sarabande in C minor that is worth learning on its own.
+work.boismortier-op17-5.es: Un Preludio breve lleno de choques dulces, una marcha, un aire de campo y, en el corazón de la suite, una Zarabanda en Do menor que merece aprenderse por sí sola.
+work.boismortier-op17-6: The suite with the most dances and the most counterpoint, in G major: nearly every dance begins with one flute alone and the other in pursuit. Leave it for last.
+work.boismortier-op17-6.es: La suite con más danzas y más contrapunto, en Sol mayor: en casi todas las danzas empieza una flauta sola y la otra la persigue. Déjala para el final.
+work.boismortier-op11-1: The six suites of Op. 11 came out in Paris in 1727 for two musettes, vielles, flutes or oboes. The first has an overture like that of an opera, a bagpipe, a hurdy-gurdy and two country dances. Begin with the Menuet.
+work.boismortier-op11-1.es: Las seis suites del op. 11 salieron en París en 1727 para dos musettes, zanfonas, flautas u oboes. La primera tiene una obertura como las de la ópera, una gaita, una zanfona y dos contradanzas. Empieza por el Minueto.
+work.boismortier-op11-2: G major and G minor, with the great Passacaille in the middle, a dance that never stops. The Brunette, ten bars long, is the door in.
+work.boismortier-op11-2.es: Sol mayor y Sol menor, con la gran Pasacalle en el centro, una danza que no se detiene nunca. La Brunette, de diez compases, es la puerta de entrada.
+work.boismortier-op11-3: Eight pieces in C major, from an Allemande covered in ornaments to a Fanfare for two hunting horns. Nearly all of them are easier than they sound.
+work.boismortier-op11-3.es: Ocho piezas en Do mayor, desde una alemanda cubierta de adornos hasta una Fanfarria para dos trompas de caza. Casi todas son más fáciles de lo que parecen.
+work.boismortier-op11-4: Five pieces in C major that gain a lot from being played slowly first: a sung Prélude, peasants, a pair of rondeaux and a pair of gavottes, each with its half in the minor.
+work.boismortier-op11-4.es: Cinco piezas en Do mayor que ganan mucho si se tocan antes despacio: un Preludio cantado, campesinos, una pareja de rondós y otra de gavotas, cada una con su mitad en menor.
+work.boismortier-op11-5: The brightest of the six, in G major, with a mysterious march in G minor. Eight pieces, some of them less than a minute long: good for playing at sight with a friend.
+work.boismortier-op11-5.es: La más brillante de las seis, en Sol mayor, con una marcha misteriosa en Sol menor. Ocho piezas, algunas de menos de un minuto: buenas para leer a primera vista con alguien.
+work.boismortier-op11-6: The last suite of Op. 11, in C major: a noble Prélude, an Allemande for patient players, village dances and two gigues to finish running. The Brunette is a good place to begin.
+work.boismortier-op11-6.es: La última suite del op. 11, en Do mayor: un Preludio noble, una alemanda para gente paciente, danzas de pueblo y dos gigas para acabar corriendo. La Brunette es un buen sitio para empezar.
+work.barre-suite-4: Michel de La Barre played the flute for Louis XIV and was one of the first to print duets for two flutes with nobody else. This suite of 1711, in B minor, is a serious one: a grave Prélude, an Allemande, a Rondeau that sighs and a Fugue.
+work.barre-suite-4.es: Michel de La Barre tocaba la flauta para Luis XIV y fue de los primeros en imprimir dúos para dos flautas sin nadie más. Esta suite de 1711, en Si menor, es de las serias: un Preludio grave, una Alemanda, un Rondó que suspira y una Fuga.
+work.barre-suite-5: From the same book of 1711, in G minor. The two flutes follow each other like a person and their shadow, and the Sarabande in the middle is the piece to begin with.
+work.barre-suite-5.es: Del mismo libro de 1711, en Sol menor. Las dos flautas se siguen como una persona y su sombra, y la Zarabanda del centro es la pieza para empezar.
+work.barre-suite-7: A suite of 1713 in A major, a bright key for the wooden flute of the time. It goes from the slowest piece to the lightest, and it ends with a Gavotte that everybody hums.
+work.barre-suite-7.es: Una suite de 1713 en La mayor, tonalidad luminosa para la flauta de madera de entonces. Va de la pieza más lenta a la más ligera y termina con una Gavota que todo el mundo tararea.

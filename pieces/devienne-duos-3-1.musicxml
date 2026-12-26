@@ -1582,6 +1582,9 @@
           <slur number="2" type="stop" />
         </notations>
       </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
     </measure>
     <measure implicit="no" number="18">
       <note>

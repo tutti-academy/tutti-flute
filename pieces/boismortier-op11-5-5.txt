@@ -1,0 +1,17 @@
+title: Suite, Op. 11 No. 5
+title.es: Suite, op. 11 n.º 5
+subtitle: G major · Gaiement
+subtitle.es: Sol mayor · Gaiement
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: A hopping dance without a title, fourteen bars long. The two flutes hop together all the time: agree on how short the semiquaver is, and it will sound like one.
+about.es: Una danza a saltitos y sin título, de catorce compases. Las dos flautas saltan siempre a la vez: poneos de acuerdo en lo corta que es la semicorchea y sonarán como una sola.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 80
+beat: 1.5
+key: G major
+colours: #2f5a3c #9dbd6f #fff3c9
+mood: petals

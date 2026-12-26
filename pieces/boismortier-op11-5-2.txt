@@ -1,0 +1,17 @@
+title: Suite, Op. 11 No. 5
+title.es: Suite, op. 11 n.º 5
+subtitle: G minor · Marche des Oberés
+subtitle.es: Sol menor · Marche des Oberés
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: A strange, solemn march in G minor. Four bars later the second flute repeats the opening, on the same notes, while the first goes on; later the first leaps from the same D higher and higher. Keep a steady step: nothing else moves it.
+about.es: Una marcha extraña y solemne en Sol menor. Cuatro compases después la segunda flauta repite el comienzo, con las mismas notas, mientras la primera sigue; luego la primera salta desde el mismo Re cada vez más arriba. Paso firme: es lo que la sostiene.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 80
+beat: 2
+key: G minor
+colours: #2f5a3c #9dbd6f #fff3c9
+mood: petals

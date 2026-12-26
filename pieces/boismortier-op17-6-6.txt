@@ -1,0 +1,17 @@
+title: Suite, Op. 17 No. 6
+title.es: Suite, op. 17 n.º 6
+subtitle: G minor · Sarabande
+subtitle.es: Sol menor · Zarabanda
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: In G minor, and sung in canon: the second flute repeats the first line a bar later. F sharp, E natural and E flat take turns: read it slowly once before you play together.
+about.es: En Sol menor y cantada en canon: la segunda flauta repite el comienzo un compás después. El Fa sostenido, el Mi natural y el Mi bemol se turnan: léela despacio una vez antes de tocar juntos.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 60
+beat: 1
+key: G minor
+colours: #27503a #86ad6a #fff0c2
+mood: petals

@@ -1,0 +1,17 @@
+title: Suite, Op. 11 No. 1
+title.es: Suite, op. 11 n.º 1
+subtitle: C major · Sarabande
+subtitle.es: Do mayor · Zarabanda
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: Another conversation at one bar’s distance, now slow. While the other flute speaks you hold or move little: listen, and hand the phrase over without a gap.
+about.es: Otra conversación a un compás de distancia, ahora lenta. Mientras habla la otra flauta tú te mueves poco: escucha y entrégale la frase sin dejar hueco.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 66
+beat: 1
+key: C major
+colours: #2b4a6b #8fb7c9 #ffedc4
+mood: stars

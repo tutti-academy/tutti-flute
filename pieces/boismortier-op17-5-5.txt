@@ -1,0 +1,17 @@
+title: Suite, Op. 17 No. 5
+title.es: Suite, op. 17 n.º 5
+subtitle: C minor · Sarabande
+subtitle.es: Do menor · Zarabanda
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: The only dance of the suite written entirely in C minor, and one of the best in the book. It is almost all crotchets: colour each one, and prepare the B natural, which turns the phrases round.
+about.es: La única pieza de la suite escrita entera en Do menor, y una de las mejores del libro. Es casi toda de negras: da color a cada una y prepara el Si natural, que hace girar las frases.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 60
+beat: 1
+key: C minor
+colours: #26203f #8a6fa8 #ffe2c4
+mood: stars

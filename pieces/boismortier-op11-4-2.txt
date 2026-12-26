@@ -1,0 +1,17 @@
+title: Suite, Op. 11 No. 4
+title.es: Suite, op. 11 n.º 4
+subtitle: C major · Paysanne
+subtitle.es: Do mayor · Paysanne
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: Two heavy steps and a long rest for the feet; the second flute stamps in one bar later. The minims are clogs, the quavers are skirts: play them very differently.
+about.es: Dos pasos pesados y un descanso largo para los pies; la segunda flauta entra con su pisotón un compás después. Las blancas son zuecos y las corcheas, faldas: tócalas muy distintas.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 72
+beat: 2
+key: C major
+colours: #26203f #8a6fa8 #ffe2c4
+mood: stars

@@ -552,7 +552,6 @@
         <notations>
           <ornaments>
             <trill-mark placement="above" />
-            <accidental-mark placement="above">natural</accidental-mark>
           </ornaments>
         </notations>
       </note>

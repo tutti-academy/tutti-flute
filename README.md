@@ -21,6 +21,8 @@ That is all. The pieces appear in your library with the rest, you can switch the
 |---|---|---|
 | **Devienne** | The eighteen duets of his *Nouvelle méthode théorique et pratique pour la flûte* (1794), in twelve keys | 2–4 |
 | **Telemann** | The six canonic sonatas, *XIIX Canons mélodieux* (Paris, 1738): both flutes read the same line, a bar or two apart | 4–5 |
+| **Boismortier** | The twelve suites for two flutes, op. 11 and op. 17 (Paris, 1727): 77 dances, preludes and rondeaux | 2–4 |
+| **La Barre** | Three suites for two flutes without bass (1711 and 1713), by the flautist of Louis XIV | 3–4 |
 | **The Water of Tyne** | A song with its band, to see how a piece with a recording is made | 1 |
 
 In a duet you choose a voice, and the app plays the other. More books are on their way.

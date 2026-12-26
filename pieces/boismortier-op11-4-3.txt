@@ -1,0 +1,17 @@
+title: Suite, Op. 11 No. 4
+title.es: Suite, op. 11 n.º 4
+subtitle: C major · Rondeaux
+subtitle.es: Do mayor · Rondós
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: One in C major and one in C minor, with the first again to finish. The repeated notes of the tune should be close but clear, as if each one said a new syllable.
+about.es: Uno en Do mayor y otro en Do menor, con el primero otra vez para acabar. Las notas repetidas de la melodía van muy juntas pero claras, como si cada una dijera una sílaba nueva.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 58
+beat: 1.5
+key: C major
+colours: #26203f #8a6fa8 #ffe2c4
+mood: stars

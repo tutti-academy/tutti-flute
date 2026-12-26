@@ -1,0 +1,17 @@
+title: Suite, Op. 11 No. 2
+title.es: Suite, op. 11 n.º 2
+subtitle: G major · Prélude
+subtitle.es: Sol mayor · Preludio
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: Dotted steps in G major, very broad, with the second flute one bar behind. In the second half the first flute ties its long notes over the bar line: count the quaver that follows inside, and it will never be late.
+about.es: Pasos de puntillo en Sol mayor, muy anchos, con la segunda flauta un compás por detrás. En la segunda mitad la primera liga sus notas largas por encima de la barra: cuenta por dentro la corchea que sigue y nunca llegará tarde.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 38
+beat: 2
+key: G major
+colours: #4b2140 #c9668a #ffe6c9
+mood: fireflies

@@ -1,0 +1,17 @@
+title: Suite, Op. 11 No. 2
+title.es: Suite, op. 11 n.º 2
+subtitle: G major · Menuets
+subtitle.es: Sol mayor · Minuetos
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: One in G major that opens with a leap and small notes to soften it, another in G minor in canon, and the first again. The F sharps of the second pull upwards: do not let them hang low.
+about.es: Uno en Sol mayor que se abre con un salto y notas pequeñas que lo suavizan, otro en Sol menor en canon, y el primero otra vez. Los Fa sostenidos del segundo tiran hacia arriba: que no se queden bajos.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 126
+beat: 1
+key: G major
+colours: #4b2140 #c9668a #ffe6c9
+mood: fireflies

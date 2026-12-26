@@ -1,0 +1,17 @@
+title: Suite, Op. 11 No. 1
+title.es: Suite, op. 11 n.º 1
+subtitle: C major · Menuet
+subtitle.es: Do mayor · Minueto
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: Five notes up, three repeated, and one bar later the other flute says the same. It is a true canon at the start of both halves: whoever goes second must copy the first, length by length.
+about.es: Cinco notas que suben, tres repetidas, y un compás después la otra flauta dice lo mismo. Es un canon de verdad al empezar cada mitad: quien va segundo tiene que copiar al primero, nota por nota.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 126
+beat: 1
+key: C major
+colours: #2b4a6b #8fb7c9 #ffedc4
+mood: stars

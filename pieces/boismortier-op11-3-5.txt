@@ -1,0 +1,17 @@
+title: Suite, Op. 11 No. 3
+title.es: Suite, op. 11 n.º 3
+subtitle: C major · Rondeau
+subtitle.es: Do mayor · Rondó
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: A conversation in short questions: what one flute leaves empty, the other fills. In the last episode they share every bar crotchet by crotchet, so practise that place slowly together.
+about.es: Una conversación de preguntas cortas: lo que una flauta deja vacío, la otra lo llena. En el último episodio se reparten cada compás negra a negra: practicad ese sitio juntos y despacio.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 56
+beat: 2
+key: C major
+colours: #5a1f28 #c2714f #ffe9b8
+mood: fireflies

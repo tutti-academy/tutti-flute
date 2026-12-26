@@ -1,0 +1,17 @@
+title: Suite, Op. 11 No. 3
+title.es: Suite, op. 11 n.º 3
+subtitle: C major · Allemande
+subtitle.es: Do mayor · Alemanda
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: The most ornate page of the book. Grave: the quick notes are decoration around a slow tune, so find that tune first and play it bare. At the end, both flutes sigh after the beat, one across the other.
+about.es: La página más adornada del libro. Grave: las notas rápidas son adorno alrededor de una melodía lenta, así que busca primero esa melodía y tócala desnuda. Al final las dos flautas suspiran después del pulso, cruzándose.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 54
+beat: 1
+key: C major
+colours: #5a1f28 #c2714f #ffe9b8
+mood: fireflies

@@ -1,0 +1,17 @@
+title: Suite, Op. 11 No. 3
+title.es: Suite, op. 11 n.º 3
+subtitle: C major · Fanfare
+subtitle.es: Do mayor · Fanfarria
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: Hunting horns in the distance: one calls and the other answers a bar later. Clean, round notes, with the third quaver of each group light, as if it bounced off the tongue.
+about.es: Trompas de caza a lo lejos: una llama y la otra contesta un compás después. Notas limpias y redondas, con la tercera corchea de cada grupo ligera, como si rebotara en la lengua.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 80
+beat: 1.5
+key: C major
+colours: #5a1f28 #c2714f #ffe9b8
+mood: fireflies

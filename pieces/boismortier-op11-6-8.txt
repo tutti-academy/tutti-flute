@@ -1,0 +1,17 @@
+title: Suite, Op. 11 No. 6
+title.es: Suite, op. 11 n.º 6
+subtitle: C major · Gigues
+subtitle.es: Do mayor · Gigas
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: A gigue in C major, one in C minor and the first again to close the book. The second flute always comes in two bars later; if you play first, do not slow down to wait for it.
+about.es: Una giga en Do mayor, otra en Do menor y la primera otra vez para cerrar el libro. La segunda flauta entra siempre dos compases después; si vas primero, no frenes para esperarla.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 80
+beat: 1.5
+key: C major
+colours: #27503a #86ad6a #fff0c2
+mood: petals

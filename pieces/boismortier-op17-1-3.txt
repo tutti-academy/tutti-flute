@@ -1,0 +1,17 @@
+title: Suite, Op. 17 No. 1
+title.es: Suite, op. 17 n.º 1
+subtitle: C major · Gavotte en rondeau
+subtitle.es: Do mayor · Gavota en rondó
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: The tune of the first eight bars keeps coming home between two episodes. A gavotte starts in the middle of the bar, so feel the weight arrive on the next bar line, not on your first note.
+about.es: La melodía de los ocho primeros compases vuelve a casa entre dos episodios. La gavota empieza a mitad de compás: siente el peso en la barra siguiente, no en tu primera nota.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 63
+beat: 2
+key: C major
+colours: #2f5a3c #9dbd6f #fff3c9
+mood: petals

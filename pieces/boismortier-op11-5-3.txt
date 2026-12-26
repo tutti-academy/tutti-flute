@@ -1,0 +1,17 @@
+title: Suite, Op. 11 No. 5
+title.es: Suite, op. 11 n.º 5
+subtitle: G major · Musette
+subtitle.es: Sol mayor · Musette
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: A lullaby of thirds that comes back after each episode. In the last one the first flute plays four bars alone and the second repeats them; let the other finish before you answer.
+about.es: Una nana en terceras que vuelve después de cada episodio. En el último la primera flauta toca cuatro compases sola y la segunda los repite: deja que acabe antes de contestar.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 58
+beat: 1.5
+key: G major
+colours: #2f5a3c #9dbd6f #fff3c9
+mood: petals

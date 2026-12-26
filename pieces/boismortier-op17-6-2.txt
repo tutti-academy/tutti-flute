@@ -1,0 +1,17 @@
+title: Suite, Op. 17 No. 6
+title.es: Suite, op. 17 n.º 6
+subtitle: G major · Allemande
+subtitle.es: Sol mayor · Alemanda
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: A merry Allemande, with a figure of quavers and semiquavers that one flute throws and the other catches two beats later. Repeated notes need a light tongue, not a fast one.
+about.es: Una alemanda alegre, con una figura de corcheas y semicorcheas que una flauta lanza y la otra recoge dos pulsos después. Las notas repetidas piden una lengua ligera, no una lengua rápida.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 92
+beat: 1
+key: G major
+colours: #27503a #86ad6a #fff0c2
+mood: petals

@@ -1,0 +1,17 @@
+title: Suite, Op. 17 No. 4
+title.es: Suite, op. 17 n.º 4
+subtitle: G major · Allemande
+subtitle.es: Sol mayor · Alemanda
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: Grave, with a dotted figure that falls and gets up again; the second flute says it one bar later. Think in quavers at first, so that the semiquavers are sung and not squeezed.
+about.es: Grave, con una figura de puntillo que cae y se levanta; la segunda flauta la dice un compás después. Piensa primero en corcheas, para que las semicorcheas se canten y no se aprieten.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 58
+beat: 1
+key: G major
+colours: #5a1f28 #c2714f #ffe9b8
+mood: fireflies

@@ -594,6 +594,9 @@
           <slur number="4" type="stop" />
         </notations>
       </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
     </measure>
     <measure implicit="no" number="17">
       <note>
@@ -1334,6 +1337,9 @@
         <duration>10080</duration>
         <type>quarter</type>
       </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
     </measure>
     <measure implicit="no" number="33">
       <attributes>
@@ -2825,6 +2831,9 @@
           <slur number="4" type="stop" />
         </notations>
       </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
     </measure>
     <measure implicit="no" number="49">
       <note>
@@ -4291,6 +4300,9 @@
           <slur number="6" type="stop" />
         </notations>
       </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
     </measure>
     <measure implicit="no" number="65">
       <attributes>

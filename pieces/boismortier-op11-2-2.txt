@@ -1,0 +1,17 @@
+title: Suite, Op. 11 No. 2
+title.es: Suite, op. 11 n.º 2
+subtitle: G major · Rondeau
+subtitle.es: Sol mayor · Rondó
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: Gay, and full of leaps in the lower part. In the last episode the second flute repeats two bars of the first; then the refrain, which the print asks for with a Da Capo and here is written out.
+about.es: Alegre y lleno de saltos en la voz de abajo. En el último episodio la segunda flauta repite dos compases de la primera; después, el estribillo, que el grabado pide con un Da Capo y aquí está escrito entero.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 72
+beat: 2
+key: G major
+colours: #4b2140 #c9668a #ffe6c9
+mood: fireflies

@@ -1,0 +1,17 @@
+title: Suite, Op. 17 No. 3
+title.es: Suite, op. 17 n.º 3
+subtitle: C major · Sarabande
+subtitle.es: Do mayor · Zarabanda
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: The second flute waits two bars and then imitates the first, note for note. Small notes lean on the beat and take half of the long one: play them with weight and let the main note fade.
+about.es: La segunda flauta espera dos compases y luego imita a la primera, nota a nota. Las notas pequeñas se apoyan en el pulso y se llevan la mitad de la larga: tócalas con peso y deja que la principal se apague.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 66
+beat: 1
+key: C major
+colours: #2b4a6b #8fb7c9 #ffedc4
+mood: petals

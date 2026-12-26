@@ -1,0 +1,17 @@
+title: Suite No. 4
+title.es: Suite n.º 4
+subtitle: B minor · Fugue
+subtitle.es: Si menor · Fuga
+composer: Michel de La Barre
+collection: Flute duets
+about: A fugue for only two, walking in crotchets. Whenever the opening tune appears, whoever has it should come forward a little and the other should make room.
+about.es: Una fuga para dos nada más, que camina en negras. Cuando aparezca el tema del principio, quien lo tenga que dé un paso al frente y la otra que le haga sitio.
+rights: Work in the public domain, from the pieces for two flutes without bass of 1711. Edition by Franz-Rudolf Kuhnen (noten.kuhnen-musik.de), CC BY-SA 3.0, brought into this app under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 76
+beat: 2
+key: B minor
+colours: #3a2c4d #a58bb8 #fbe9d0
+mood: fireflies

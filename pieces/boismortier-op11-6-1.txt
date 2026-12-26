@@ -1,0 +1,17 @@
+title: Suite, Op. 11 No. 6
+title.es: Suite, op. 11 n.º 6
+subtitle: C major · Prélude
+subtitle.es: Do mayor · Preludio
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: A noble opening in dotted notes; the second flute answers a bar later from a fourth below. Tongue the short note with the long one that follows it, not with the one before.
+about.es: Un comienzo noble con puntillos; la segunda flauta contesta un compás después, una cuarta más abajo. Piensa la nota corta con la larga que viene, no con la anterior.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 44
+beat: 2
+key: C major
+colours: #27503a #86ad6a #fff0c2
+mood: petals

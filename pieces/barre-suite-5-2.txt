@@ -1,0 +1,17 @@
+title: Suite No. 5
+title.es: Suite n.º 5
+subtitle: G minor · Allemande
+subtitle.es: Sol menor · Alemanda
+composer: Michel de La Barre
+collection: Flute duets
+about: The second flute chases the first one bar behind, so whoever goes first sets the pace for both. The last two bars are played twice at the very end: make them an echo.
+about.es: La segunda flauta persigue a la primera un compás por detrás, así que quien va delante marca el paso de las dos. Los dos últimos compases se tocan otra vez al final del todo: que sean un eco.
+rights: Work in the public domain, from the pieces for two flutes without bass of 1711. Edition by Franz-Rudolf Kuhnen (noten.kuhnen-musik.de), CC BY-SA 3.0, brought into this app under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 76
+beat: 1
+key: G minor
+colours: #1f3d3a #7fae9b #f8ecc8
+mood: stars

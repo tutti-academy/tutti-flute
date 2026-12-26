@@ -1,0 +1,17 @@
+title: Suite, Op. 17 No. 6
+title.es: Suite, op. 17 n.º 6
+subtitle: G major · Menuets
+subtitle.es: Sol mayor · Minuetos
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: The last word of the book, both minuets in G major. The first strides in crotchets on one note; the second is all scales in twos. Then the first again, without repeats.
+about.es: La última palabra del libro, dos minuetos en Sol mayor. El primero avanza a zancadas sobre una nota; el segundo son todo escalas de dos en dos. Y luego el primero otra vez, sin repeticiones.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 126
+beat: 1
+key: G major
+colours: #27503a #86ad6a #fff0c2
+mood: petals

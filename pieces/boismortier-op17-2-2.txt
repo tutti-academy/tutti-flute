@@ -1,0 +1,17 @@
+title: Suite, Op. 17 No. 2
+title.es: Suite, op. 17 n.º 2
+subtitle: G major · Gigue
+subtitle.es: Sol mayor · Giga
+composer: Joseph Bodin de Boismortier
+collection: Flute duets
+about: It bounces from low G up to the D of the fourth line and sits there for almost a whole bar while the other flute takes the tune. Count the long notes in twos and you will never come off them late.
+about.es: Salta del Sol grave al Re de la cuarta línea y se queda ahí casi un compás entero mientras la otra flauta toma la melodía. Cuenta las notas largas de dos en dos y nunca saldrás tarde.
+rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 80
+beat: 1.5
+key: G major
+colours: #4b2140 #c9668a #ffe6c9
+mood: fireflies
