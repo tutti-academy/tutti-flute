@@ -1,4 +1,4 @@
-"""Makes a library of pieces for BackingTrainer. This single file is all you need, with Python 3.10 or later: nothing else to install.
+"""Makes a library of pieces for First Flute. This single file is all you need, with Python 3.10 or later: nothing else to install.
 
     python library.py new my-library     starts a folder with everything explained inside
     python library.py build              turns your scores into the folder `site`, ready to publish
@@ -6,7 +6,7 @@
     python library.py check ADDRESS      looks at it once published, as the app will (or at a folder)
 
 Without anything after the name (or with a double click) it starts a library, or builds the one it is in.
-The guide, step by step: docs/make-a-library.md in https://github.com/spheras/backingtrainer"""
+The guide, step by step: docs/make-a-library.md in https://github.com/spheras/firstflute"""
 
 import copy
 import datetime
@@ -29,9 +29,9 @@ import zipfile
 from fractions import Fraction as F
 from pathlib import Path
 
-APP = "https://spheras.github.io/backingtrainer/v2/"
+APP = "https://spheras.github.io/firstflute/"
 OURS = {
-    "btmusicbooks": "spheras/backingtrainer-music"
+    "btmusicbooks": "spheras/firstflute-music"
 }  # an id that may get copied with our example, and where it is right
 SCHEMA = 1  # goes up only when the apps already out there could not read what is new
 
@@ -1128,7 +1128,7 @@ def page_of(head, cards):
 <html lang="{head["languages"][0]}">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(head["name"])} · BackingTrainer</title>
+<title>{e(head["name"])} · First Flute</title>
 <style>
 body {{ margin: 0; background: #0c2027; color: #f7f0e1; font: 18px/1.5 system-ui, sans-serif; }}
 header {{ padding: 12vh 24px 40px; background: linear-gradient({c[0]}, {c[1]}); }}
@@ -1143,7 +1143,7 @@ a {{ color: #ffb454; }}
 </style>
 <header><h1>{e(head["name"])}</h1><p>{e(head.get("about", ""))}</p></header>
 <main>
-<p>This is a library of pieces for <a href="{APP}">BackingTrainer</a>. To play them, open the app, go to Settings, Libraries, Add a library, and write this address:</p>
+<p>This is a library of pieces for <a href="{APP}">First Flute</a>. To play them, open the app, go to Settings, Libraries, Add a library, and write this address:</p>
 <code id="a">the address of this page</code>
 <ul>{by}</ul>
 <p><small>{len(cards)} pieces. {e(head["by"])} answers for them: {e(head["contact"])}. Licence: {e(head["licence"])}, unless the piece says otherwise.</small></p>
