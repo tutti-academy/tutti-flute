@@ -1,0 +1,17 @@
+title: Duets in B flat major
+title.es: Dúos en Si bemol mayor
+subtitle: New Method, 1794 · No. 18, Menuet
+subtitle.es: Nuevo método, 1794 · N.º 18, Minueto
+composer: François Devienne
+collection: Flute duets
+about: Two minuets: the first in B flat, a second one in E flat with triplets, and then the first again, this time without repeats. The return is written out here.
+about.es: Dos minuetos: el primero en Si bemol, otro en Mi bemol con tresillos y de nuevo el primero, esta vez sin repeticiones. La vuelta está escrita entera.
+rights: Work in the public domain. Public domain transcription in the PDMX collection, compared bar by bar for this app with an old German edition of Devienne’s method (Bavarian State Library), which gives the slurs and the ornaments.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 126
+beat: 1
+key: B♭ major
+colours: #6b2f45 #d18a86 #ffeed4
+mood: stars

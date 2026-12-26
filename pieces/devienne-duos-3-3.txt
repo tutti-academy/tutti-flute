@@ -1,0 +1,17 @@
+title: Duets in D major
+title.es: Dúos en Re mayor
+subtitle: New Method, 1794 · No. 9, Allegretto
+subtitle.es: Nuevo método, 1794 · N.º 9, Allegretto
+composer: François Devienne
+collection: Flute duets
+about: An echo game in semiquavers: when one flute stops, the other answers. Practise it slowly until each answer comes in without a gap.
+about.es: Un juego de ecos en semicorcheas: cuando una flauta para, la otra contesta. Estúdialo despacio hasta que cada respuesta entre sin hueco.
+rights: Work in the public domain. Public domain transcription in the PDMX collection, compared bar by bar for this app with an old German edition of Devienne’s method (Bavarian State Library), which gives the slurs and the ornaments.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 80
+beat: 1
+key: D major
+colours: #7a3b2e #d99a5b #ffe9c2
+mood: stars

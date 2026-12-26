@@ -1,0 +1,17 @@
+title: Duets in F major
+title.es: Dúos en Fa mayor
+subtitle: New Method, 1794 · No. 13, Moderato
+subtitle.es: Nuevo método, 1794 · N.º 13, Moderato
+composer: François Devienne
+collection: Flute duets
+about: It comes in like a small overture. In the middle the first flute begins alone and the second joins a bar later: do not lose the count in that silence.
+about.es: Entra como una pequeña obertura. En el centro empieza sola la primera flauta y la segunda se une un compás después: no pierdas la cuenta en ese silencio.
+rights: Work in the public domain. Public domain transcription in the PDMX collection, compared bar by bar for this app with an old German edition of Devienne’s method (Bavarian State Library), which gives the slurs and the ornaments.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 66
+beat: 2
+key: F major
+colours: #24505a #7fb8a8 #fdf0c8
+mood: petals

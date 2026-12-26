@@ -1,0 +1,17 @@
+title: Canonic Sonata No. 2
+title.es: Sonata canónica n.º 2
+subtitle: G minor · Vivace
+subtitle.es: Sol menor · Vivace
+composer: Georg Philipp Telemann
+collection: Flute duets
+about: A quick dance of three quavers felt in one. Look for the bars with one short note and two slurred ones: that small push is what makes it dance.
+about.es: Una danza rápida de tres corcheas que se sienten a uno. Busca los compases con una nota corta y dos ligadas: ese pequeño empujón es el que la hace bailar.
+rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 64
+beat: 1.5
+key: G minor
+colours: #2d2f55 #8387bd #f6e6d8
+mood: fireflies

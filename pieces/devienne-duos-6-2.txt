@@ -1,0 +1,17 @@
+title: Duets in B flat major
+title.es: Dúos en Si bemol mayor
+subtitle: New Method, 1794 · No. 17, Andante
+subtitle.es: Nuevo método, 1794 · N.º 17, Andante
+composer: François Devienne
+collection: Flute duets
+about: G minor, and heartfelt. The slurs are long and full of small notes: breathe after them, at the rests, and never in the middle.
+about.es: Sol menor, y muy sentido. Las ligaduras son largas y están llenas de notas pequeñas: respira detrás de ellas, en los silencios, y nunca en medio.
+rights: Work in the public domain. Public domain transcription in the PDMX collection, compared bar by bar for this app with an old German edition of Devienne’s method (Bavarian State Library), which gives the slurs and the ornaments.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 50
+beat: 1.5
+key: G minor
+colours: #6b2f45 #d18a86 #ffeed4
+mood: stars

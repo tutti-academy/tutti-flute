@@ -1,0 +1,17 @@
+title: Duets in C major
+title.es: Dúos en Do mayor
+subtitle: New Method, 1794 · No. 3, Allegretto
+subtitle.es: Nuevo método, 1794 · N.º 3, Allegretto
+composer: François Devienne
+collection: Flute duets
+about: A lullaby that decided to skip. Feel two beats in the bar, not six; the small note before the last one of each half is the expressive one.
+about.es: Una nana que decidió dar saltitos. Siente dos pulsos por compás, no seis; la nota pequeña que hay antes de la última de cada mitad es la expresiva.
+rights: Work in the public domain. Public domain transcription in the PDMX collection, compared bar by bar for this app with an old German edition of Devienne’s method (Bavarian State Library), which gives the slurs and the ornaments.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 72
+beat: 1.5
+key: C major
+colours: #2b4a6b #8fb7c9 #ffedc4
+mood: confetti

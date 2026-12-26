@@ -1,0 +1,17 @@
+title: Canonic Sonata No. 3
+title.es: Sonata canónica n.º 3
+subtitle: A major · Larghetto
+subtitle.es: La mayor · Larghetto
+composer: Georg Philipp Telemann
+collection: Flute duets
+about: A gentle song in A major. The rests at the start of the bar are part of the tune: they are the places where the other flute says something.
+about.es: Una canción tranquila en La mayor. Los silencios al principio del compás son parte de la melodía: en ellos la otra flauta dice algo.
+rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 40
+beat: 1.5
+key: A major
+colours: #7d3f21 #e0a24f #fff0c9
+mood: confetti

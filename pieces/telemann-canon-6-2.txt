@@ -1,0 +1,17 @@
+title: Canonic Sonata No. 6
+title.es: Sonata canónica n.º 6
+subtitle: B♭ major · Soave
+subtitle.es: Si bemol mayor · Soave
+composer: Georg Philipp Telemann
+collection: Flute duets
+about: Sweetly, in B flat major. Waves of semiquavers slurred in pairs over a slow swing of four beats. It has the only p and f that Telemann wrote in the whole book.
+about.es: Con dulzura, en Si bemol mayor. Olas de semicorcheas ligadas de dos en dos sobre un balanceo lento de cuatro pulsos. Tiene los únicos p y f que Telemann escribió en todo el libro.
+rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 44
+beat: 1.5
+key: B♭ major
+colours: #5a2638 #c27a6a #ffe8cd
+mood: stars

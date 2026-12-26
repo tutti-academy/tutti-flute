@@ -1,0 +1,47 @@
+# This page says who the library is. The lines that begin with # are explanations: the program does not read them.
+# To make a library of your own, do not copy this page (its id is taken): python library.py new my-library
+
+# Never changes: the progress of the people who practise with these pieces hangs from it.
+id: btmusicbooks
+
+name: BackingTrainer Music
+about: Whole books for the flute: methods, studies, duets and works for flute alone, copied from old editions.
+
+# Who answers for it, and where to write if something is wrong
+by: BackingTrainer
+contact: https://github.com/spheras/backingtrainer-music/issues
+
+# The language of the texts. The pieces also have them in Spanish: title.es, about.es…
+language: en
+
+# The licence of what does not say another. Each piece says its own.
+licence: GPL-3.0-only
+
+# The instrument of the pieces that do not say another
+instrument: Flute
+
+# What is said of a whole work, for the ones in several movements
+work.telemann-canon-1: One part for two flutes: the second plays the same as the first, one bar later. Telemann had six sonatas like this printed in Paris in 1738, and this is the clearest of them to begin with.
+work.telemann-canon-1.es: Una sola parte para dos flautas: la segunda toca lo mismo que la primera, un compás después. Telemann hizo imprimir seis sonatas así en París en 1738, y esta es la más clara para empezar.
+work.telemann-canon-2: A canon at a distance: in the Presto the second flute waits three bars, and in the other two movements, two. G minor, with a Largo in B flat in the middle.
+work.telemann-canon-2.es: Un canon a distancia: en el Presto la segunda flauta espera tres compases, y en los otros dos movimientos, dos. Sol menor, con un Largo en Si bemol en medio.
+work.telemann-canon-3: The most brilliant of the six canonic sonatas, in D major. The two flutes go only one bar apart, so there is always something happening and nowhere to hide.
+work.telemann-canon-3.es: La más brillante de las seis sonatas canónicas, en Re mayor. Las dos flautas van a solo un compás de distancia: siempre pasa algo y no hay dónde esconderse.
+work.telemann-canon-4: D minor, with a very ornate slow movement and a Presto that brightens up in the middle. The slurs and small notes are those of the 1738 edition: they are half of the music.
+work.telemann-canon-4.es: Re menor, con un movimiento lento muy adornado y un Presto que se ilumina a la mitad. Las ligaduras y las notas pequeñas son las de la edición de 1738: son la mitad de la música.
+work.telemann-canon-5: The longest of the six canonic sonatas, in A major: a Vivace that trips across the beat, a song in B minor and a joke in 6/8 to finish.
+work.telemann-canon-5.es: La más larga de las seis sonatas canónicas, en La mayor: un Vivace que tropieza con el pulso, una canción en Si menor y una broma en 6/8 para acabar.
+work.telemann-canon-6: The last of the six canonic sonatas, in A minor, full of silences that the other flute fills. In the middle, a Soave that rocks the two together.
+work.telemann-canon-6.es: La última de las seis sonatas canónicas, en La menor, llena de silencios que rellena la otra flauta. En medio, un Soave que mece a las dos juntas.
+work.devienne-duos-1: The first three of the eighteen duets in the method of Devienne, one of the first flute teachers of the Paris Conservatoire. Fast, minor and playful: the easiest place to start playing with somebody else.
+work.devienne-duos-1.es: Los tres primeros de los dieciocho dúos del método de Devienne, uno de los primeros profesores de flauta del Conservatorio de París. Rápido, menor y juguetón: la manera más fácil de empezar a tocar con alguien.
+work.devienne-duos-2: Three duets from Devienne’s method, in G major and E minor. An Allegro slurred two by two, a small minuet and a clockwork toy where each flute fills the rests of the other.
+work.devienne-duos-2.es: Tres dúos del método de Devienne, en Sol mayor y Mi menor. Un Allegro ligado de dos en dos, un pequeño minueto y un juguete de cuerda en el que cada flauta llena los silencios de la otra.
+work.devienne-duos-3: Three duets from Devienne’s method, in D major and B minor, the friendliest keys on the flute. In the last one, the two parts answer each other in semiquavers.
+work.devienne-duos-3.es: Tres dúos del método de Devienne, en Re mayor y Si menor, las tonalidades más amables de la flauta. En el último, las dos voces se contestan en semicorcheas.
+work.devienne-duos-4: Three duets from Devienne’s method, in A major and F sharp minor. The sharps arrive here, with dotted rhythms, triplets and an Adagio worth taking time over.
+work.devienne-duos-4.es: Tres dúos del método de Devienne, en La mayor y Fa sostenido menor. Aquí llegan los sostenidos, con puntillos, tresillos y un Adagio que merece tiempo.
+work.devienne-duos-5: Three duets from Devienne’s method, in F major and D minor: a Moderato with its little surprises, an Andante and a Presto that is over in half a minute.
+work.devienne-duos-5.es: Tres dúos del método de Devienne, en Fa mayor y Re menor: un Moderato con sus pequeñas sorpresas, un Andante y un Presto que se acaba en medio minuto.
+work.devienne-duos-6: The last three duets of Devienne’s method, in B flat major and G minor. The longest ones, with a song in the middle and a pair of minuets to finish.
+work.devienne-duos-6.es: Los tres últimos dúos del método de Devienne, en Si bemol mayor y Sol menor. Los más largos, con una canción en medio y una pareja de minuetos para acabar.

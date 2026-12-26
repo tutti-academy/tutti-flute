@@ -1,0 +1,17 @@
+title: Canonic Sonata No. 5
+title.es: Sonata canónica n.º 5
+subtitle: A major · Vivace
+subtitle.es: La mayor · Vivace
+composer: Georg Philipp Telemann
+collection: Flute duets
+about: The tune slurs across the beat, as if it tripped on purpose. The second flute comes in three bars later; from then on it is a conversation at full speed.
+about.es: La melodía liga por encima del pulso, como si tropezara a propósito. La segunda flauta entra tres compases después y a partir de ahí es una conversación a toda velocidad.
+rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 96
+beat: 1
+key: A major
+colours: #2c5b32 #93c06a #fff4c4
+mood: petals

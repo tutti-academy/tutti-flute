@@ -1,0 +1,24 @@
+name: Something is wrong in a piece
+description: A note, a slur, a tempo, a text, or a doubt about rights
+labels: [piece]
+body:
+  - type: input
+    id: piece
+    attributes:
+      label: Which piece?
+      placeholder: Canonic Sonata No. 4, second movement
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Which bar?
+      description: The app shows its number under the score.
+      placeholder: Bar 26, last beat, first flute
+  - type: textarea
+    id: what
+    attributes:
+      label: What is there, and what should there be?
+      description: If you can, say in which edition you have seen it, with a link.
+    validations:
+      required: true

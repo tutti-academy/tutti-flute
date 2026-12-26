@@ -1,0 +1,17 @@
+title: Duets in D major
+title.es: Dúos en Re mayor
+subtitle: New Method, 1794 · No. 8, Grazioso
+subtitle.es: Nuevo método, 1794 · N.º 8, Grazioso
+composer: François Devienne
+collection: Flute duets
+about: B minor, with long low notes in the second part while the first comes down in quavers over them. Watch the A sharps: they are what gives the piece its colour.
+about.es: Si menor, con notas graves y largas en la segunda voz mientras la primera baja en corcheas por encima. Cuida los La sostenidos: son los que dan color a la pieza.
+rights: Work in the public domain. Public domain transcription in the PDMX collection, compared bar by bar for this app with an old German edition of Devienne’s method (Bavarian State Library), which gives the slurs and the ornaments.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 108
+beat: 1
+key: B minor
+colours: #7a3b2e #d99a5b #ffe9c2
+mood: stars

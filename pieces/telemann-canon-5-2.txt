@@ -1,0 +1,17 @@
+title: Canonic Sonata No. 5
+title.es: Sonata canónica n.º 5
+subtitle: B minor · Cantabile
+subtitle.es: Si menor · Cantabile
+composer: Georg Philipp Telemann
+collection: Flute duets
+about: To be sung, in B minor. Each phrase starts just before the bar and rests on a long note; the trills belong to the tune and should not hurry it.
+about.es: Para cantarlo, en Si menor. Cada frase empieza justo antes del compás y descansa en una nota larga; los trinos son parte de la melodía y no deben apurarla.
+rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 60
+beat: 1
+key: B minor
+colours: #2c5b32 #93c06a #fff4c4
+mood: petals

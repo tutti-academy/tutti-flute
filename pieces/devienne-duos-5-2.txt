@@ -1,0 +1,17 @@
+title: Duets in F major
+title.es: Dúos en Fa mayor
+subtitle: New Method, 1794 · No. 14, Andante
+subtitle.es: Nuevo método, 1794 · N.º 14, Andante
+composer: François Devienne
+collection: Flute duets
+about: D minor. Quaver, crotchet, quaver: the long note falls off the beat and has to sing. In the second half, small questions with a rest after each one.
+about.es: Re menor. Corchea, negra, corchea: la nota larga cae fuera del pulso y tiene que cantar. En la segunda parte, pequeñas preguntas con un silencio detrás de cada una.
+rights: Work in the public domain. Public domain transcription in the PDMX collection, compared bar by bar for this app with an old German edition of Devienne’s method (Bavarian State Library), which gives the slurs and the ornaments.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 63
+beat: 1
+key: D minor
+colours: #24505a #7fb8a8 #fdf0c8
+mood: petals

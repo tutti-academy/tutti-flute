@@ -1,0 +1,17 @@
+title: Duets in B flat major
+title.es: Dúos en Si bemol mayor
+subtitle: New Method, 1794 · No. 16, Allegro
+subtitle.es: Nuevo método, 1794 · N.º 16, Allegro
+composer: François Devienne
+collection: Flute duets
+about: The longest of these Allegros, almost a sonata movement: a theme in crotchets, triplets that light up the end of each half, and trills to close.
+about.es: El más largo de estos Allegros, casi un movimiento de sonata: un tema en negras, tresillos que iluminan el final de cada mitad y trinos para cerrar.
+rights: Work in the public domain. Public domain transcription in the PDMX collection, compared bar by bar for this app with an old German edition of Devienne’s method (Bavarian State Library), which gives the slurs and the ornaments.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 69
+beat: 2
+key: B♭ major
+colours: #6b2f45 #d18a86 #ffeed4
+mood: stars

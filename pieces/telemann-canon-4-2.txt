@@ -1,0 +1,17 @@
+title: Canonic Sonata No. 4
+title.es: Sonata canónica n.º 4
+subtitle: G minor · Piacevole non largo
+subtitle.es: Sol menor · Piacevole non largo
+composer: Georg Philipp Telemann
+collection: Flute duets
+about: Pleasant and not too slow, in G minor. It is the most ornate of the slow movements: count in quavers at first, so that the small values fall where they should.
+about.es: Agradable y no muy lento, en Sol menor. Es el más adornado de los movimientos lentos: cuenta primero en corcheas para que los valores pequeños caigan donde deben.
+rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 60
+beat: 1
+key: G minor
+colours: #3b2a3f #a5718a #f8e3cf
+mood: fireflies

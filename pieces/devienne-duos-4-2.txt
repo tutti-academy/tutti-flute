@@ -1,0 +1,17 @@
+title: Duets in A major
+title.es: Dúos en La mayor
+subtitle: New Method, 1794 · No. 11, Adagio
+subtitle.es: Nuevo método, 1794 · N.º 11, Adagio
+composer: François Devienne
+collection: Flute duets
+about: F sharp minor, slow and serious. The tune climbs to the high notes softly; the lower part rocks in quavers slurred two by two and carries the time.
+about.es: Fa sostenido menor, lento y serio. La melodía sube con suavidad a los agudos; la voz de abajo se mece en corcheas ligadas de dos en dos y lleva el tiempo.
+rights: Work in the public domain. Public domain transcription in the PDMX collection, compared bar by bar for this app with an old German edition of Devienne’s method (Bavarian State Library), which gives the slurs and the ornaments.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 60
+beat: 1
+key: F♯ minor
+colours: #54306b #b08ac9 #ffe6d6
+mood: fireflies

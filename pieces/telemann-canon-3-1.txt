@@ -1,0 +1,17 @@
+title: Canonic Sonata No. 3
+title.es: Sonata canónica n.º 3
+subtitle: D major · Spirituoso
+subtitle.es: Re mayor · Spirituoso
+composer: Georg Philipp Telemann
+collection: Flute duets
+about: It opens like a trumpet call, and one bar later the second flute repeats it. There are repeated notes, long scales and trills: do not start faster than you can play the semiquavers.
+about.es: Empieza como un toque de trompeta, y un compás después la segunda flauta lo repite. Hay notas repetidas, escalas largas y trinos: no empieces más deprisa de lo que puedas tocar las semicorcheas.
+rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 88
+beat: 1
+key: D major
+colours: #7d3f21 #e0a24f #fff0c9
+mood: confetti

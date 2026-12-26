@@ -1,0 +1,17 @@
+title: Duets in G major
+title.es: Dúos en Sol mayor
+subtitle: New Method, 1794 · No. 5, Grazioso
+subtitle.es: Nuevo método, 1794 · N.º 5, Grazioso
+composer: François Devienne
+collection: Flute duets
+about: A minuet in E minor full of sighs: two slurred notes and a short one. In the second half the tune darkens for a moment with an F natural and an E flat.
+about.es: Un minueto en Mi menor lleno de suspiros: dos notas ligadas y una corta. En la segunda parte la melodía se oscurece un momento con un Fa natural y un Mi bemol.
+rights: Work in the public domain. Public domain transcription in the PDMX collection, compared bar by bar for this app with an old German edition of Devienne’s method (Bavarian State Library), which gives the slurs and the ornaments.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 108
+beat: 1
+key: E minor
+colours: #2f5a3c #9dbd6f #fff3c9
+mood: petals

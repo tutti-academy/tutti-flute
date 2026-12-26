@@ -1,0 +1,17 @@
+title: Duets in D major
+title.es: Dúos en Re mayor
+subtitle: New Method, 1794 · No. 7, Allegro
+subtitle.es: Nuevo método, 1794 · N.º 7, Allegro
+composer: François Devienne
+collection: Flute duets
+about: Both flutes run together, a third apart, like two friends arm in arm. The dots ask for a clear tongue without cutting the note too short.
+about.es: Las dos flautas corren juntas, a distancia de tercera, como dos amigos del brazo. Los puntos piden una lengua clara, sin cortar demasiado la nota.
+rights: Work in the public domain. Public domain transcription in the PDMX collection, compared bar by bar for this app with an old German edition of Devienne’s method (Bavarian State Library), which gives the slurs and the ornaments.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 72
+beat: 2
+key: D major
+colours: #7a3b2e #d99a5b #ffe9c2
+mood: stars

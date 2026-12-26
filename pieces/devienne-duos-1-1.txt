@@ -1,0 +1,17 @@
+title: Duets in C major
+title.es: Dúos en Do mayor
+subtitle: New Method, 1794 · No. 1, Allegro
+subtitle.es: Nuevo método, 1794 · N.º 1, Allegro
+composer: François Devienne
+collection: Flute duets
+about: Two slurred, two short: that is the whole duet, and the two flutes take turns at it. Keep the short notes light and it dances by itself.
+about.es: Dos ligadas y dos cortas: eso es todo el dúo, y las dos flautas se lo van turnando. Toca ligeras las cortas y bailará solo.
+rights: Work in the public domain. Public domain transcription in the PDMX collection, compared bar by bar for this app with an old German edition of Devienne’s method (Bavarian State Library), which gives the slurs and the ornaments.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 76
+beat: 2
+key: C major
+colours: #2b4a6b #8fb7c9 #ffedc4
+mood: confetti

@@ -1,0 +1,17 @@
+title: Canonic Sonata No. 1
+title.es: Sonata canónica n.º 1
+subtitle: G major · Vivace
+subtitle.es: Sol mayor · Vivace
+composer: Georg Philipp Telemann
+collection: Flute duets
+about: The second flute plays exactly the same as the first, one bar later. Two big beats in the bar: hold the tied note without counting it, and the runs will fall into place.
+about.es: La segunda flauta toca exactamente lo mismo que la primera, un compás después. Siente dos pulsos grandes por compás: sostén la nota ligada sin contarla y las carreras caerán en su sitio.
+rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 112
+beat: 1
+key: G major
+colours: #1f4a4a #6fb0a0 #ffeec2
+mood: stars

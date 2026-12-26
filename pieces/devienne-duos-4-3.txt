@@ -1,0 +1,17 @@
+title: Duets in A major
+title.es: Dúos en La mayor
+subtitle: New Method, 1794 · No. 12, Allegretto
+subtitle.es: Nuevo método, 1794 · N.º 12, Allegretto
+composer: François Devienne
+collection: Flute duets
+about: An easy tune above, and a second flute that never sits still. It is well worth learning the lower part: it is the study hidden in the duet.
+about.es: Una melodía fácil arriba y una segunda flauta que no se está quieta. Merece la pena aprender la voz de abajo: es el estudio escondido en el dúo.
+rights: Work in the public domain. Public domain transcription in the PDMX collection, compared bar by bar for this app with an old German edition of Devienne’s method (Bavarian State Library), which gives the slurs and the ornaments.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 84
+beat: 1
+key: A major
+colours: #54306b #b08ac9 #ffe6d6
+mood: fireflies
