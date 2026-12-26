@@ -1,8 +1,8 @@
 <img src="docs/icon.png" alt="" width="120" align="right">
 
-# First Flute Music
+# Tutti Flute
 
-Sheet music that plays along with you. This is a **library** for [First Flute](https://spheras.github.io/firstflute/), a free app to practise the flute from the score while the accompaniment sounds.
+Sheet music that plays along with you. This is a **library** for [Tutti Academy](https://tutti-academy.github.io/), a free app to practise the flute from the score while the accompaniment sounds.
 
 The pieces that come with the app are to play. **Here go the whole books, to study**: methods, studies, duets and works for flute alone, copied note by note from old editions, and compared with them.
 
@@ -10,7 +10,7 @@ It is also the living example of [how to make a library of your own](#make-your-
 
 ## Play it
 
-1. Open [First Flute](https://spheras.github.io/firstflute/) on your phone, tablet or computer. There is nothing to install and no account.
+1. Open [Tutti Academy](https://tutti-academy.github.io/) on your phone, tablet or computer. There is nothing to install and no account.
 2. Look for *Studies* or *Flute duets* in the library.
 
 That is all: this library comes with the app. You can switch it off in *Settings*, *Libraries*, and its pieces work without a connection once you have played them.
@@ -30,7 +30,7 @@ That is all: this library comes with the app. You can switch it off in *Settings
 
 In a duet you choose a voice, and the app plays the other. More books are on their way.
 
-The complete list, with what each piece says of itself, is at <https://spheras.github.io/firstflute-music/>.
+The complete list, with what each piece says of itself, is at <https://tutti-academy.github.io/tutti-flute/>.
 
 ## How it is made
 
@@ -61,7 +61,7 @@ When a change reaches the branch `main`, [GitHub builds the library and publishe
 
 ## Make your own library
 
-You have scores and want other people to play them with First Flute: your arrangements, the pieces of your music school, the tunes of your region… Put them on a web page of yours, and tell people the address. You do not need permission from anybody, nor to know how to program.
+You have scores and want other people to play them with Tutti Academy: your arrangements, the pieces of your music school, the tunes of your region… Put them on a web page of yours, and tell people the address. You do not need permission from anybody, nor to know how to program.
 
 **[Make a library of pieces, step by step](docs/make-a-library.md)**
 
@@ -69,11 +69,11 @@ In short: download [library.py](library.py), run `python library.py new my-libra
 
 Please do not copy this whole repository to begin yours: its `id` belongs to it, and the app would take one for the other. `new` gives you one that nobody has.
 
-Each library answers for what it publishes. First Flute does not host them, nor review them, nor choose who may make one.
+Each library answers for what it publishes. Tutti Academy does not host them, nor review them, nor choose who may make one.
 
 ## Is there a wrong note?
 
-[Tell us](https://github.com/spheras/firstflute-music/issues/new/choose) which piece, which bar, and what it should say. If you can correct the `.musicxml` or the `.txt` yourself, send a pull request: GitHub will check it like the rest.
+[Tell us](https://github.com/tutti-academy/tutti-flute/issues/new/choose) which piece, which bar, and what it should say. If you can correct the `.musicxml` or the `.txt` yourself, send a pull request: GitHub will check it like the rest.
 
 New pieces are welcome too if they are **whole works** (not the famous bit), worth playing, and free to publish: the author has been dead for more than eighty years, and the edition is an old one or your own copy of it. Say where it comes from.
 
@@ -83,4 +83,4 @@ New pieces are welcome too if they are **whole works** (not the famous bit), wor
 - **Our arrangements, recordings, texts and `library.py`** are under the [GPL-3.0](LICENSE).
 - **Sounds:** Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
 
-The app and its code are at <https://github.com/spheras/firstflute>.
+The app and its code are at <https://github.com/tutti-academy/tutti-academy.github.io>.

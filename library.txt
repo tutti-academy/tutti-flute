@@ -4,12 +4,12 @@
 # Never changes: the progress of the people who practise with these pieces hangs from it.
 id: btmusicbooks
 
-name: First Flute Music
+name: Tutti Flute
 about: Whole books for the flute: methods, studies, duets and works for flute alone, copied note by note from old editions.
 
 # Who answers for it, and where to write if something is wrong
-by: First Flute
-contact: https://github.com/spheras/firstflute-music/issues
+by: Tutti Academy
+contact: https://github.com/tutti-academy/tutti-flute/issues
 
 # The language of the texts. The pieces also have them in Spanish: title.es, about.es…
 language: en
