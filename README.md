@@ -6,11 +6,21 @@
 
 This is the home of **Aurelia**, who teaches the transverse flute in [Tutti Academy](https://tutti-academy.github.io/), a free app to learn an instrument with a teacher, reading the score while the accompaniment plays.
 
-Here is all that is hers: her face, what she says, her course of forty-one units, her lessons about each note of the flute, her exercises, and the music that is only for the flute, from the first studies to Bach’s partita. The app only knows how to listen, to play along and to turn the page.
+Here is all that is hers: her face, what she says, her course of forty-one units, her lessons, her exercises, and the music that is only for the flute, from the first studies to Bach’s partita. The app only knows how to listen, to play along and to turn the page.
 
 It is also the living example of [how to make a library](#make-your-own), with or without a teacher: everything is done as anybody can do it, and nothing in it is a program.
 
 <br clear="left">
+
+## Her lessons
+
+Seventy-two, from the first sound with the head alone to the highest C. They are done, not read: each page asks for one small thing, with the flute, with the fingers on the drawing, with the ears or by tapping, and nearly all of them end in music.
+
+- **To begin**: the head alone and its two sounds, putting the flute together, holding it on three points, each finger on its key, the first note, drying it, long and short, the tongue, reading.
+- **The notes**: each one in the unit that needs it, with its fingers, the mistake that everybody makes with it, and a tune to use it in.
+- **The sound**: long notes, the two octaves with the same fingers, low notes that ring, harmonics, soft high notes, colours.
+- **The craft**: breathing, leaks, tuning, rhythm and metre, slurs, staccato, trills and appoggiaturas, vibrato, double tongue, the three B flats.
+- **Being a musician**: practising one bar, learning by heart, giving shape to a phrase, playing for others, nerves.
 
 ## Play it
 
@@ -41,7 +51,7 @@ library.txt          who makes the library, its name and its licence
 teacher/             Aurelia
    teacher.json      her instrument, her course, her lessons, her exercises and what she says
    es.json           the same in Spanish
-   ….webp            her drawings
+   ….webp            her drawings; those of the lessons are called lesson-….webp
    voice.mp3         a few notes of a flute, for the guide of the app
 pieces/              the music: this is what people write
    ….musicxml        the score
