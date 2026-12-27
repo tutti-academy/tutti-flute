@@ -1,0 +1,18 @@
+title: Primeiro amor
+title.es: Primeiro amor
+subtitle: First love · Waltz op. 4
+subtitle.es: Vals op. 4
+composer: Pattápio Silva
+collection: Repertoire
+about: A Brazilian waltz of the time when the choro was young, and still a favourite of flautists there. The notes with a line are the tune, and all the others are its accompaniment: first play only the ones with a line, slowly, as a song; then let the rest fall in between, light and even. The part in B minor flies up to the highest B: open the throat and do not squeeze.
+about.es: Un vals brasileño de cuando el choro era joven, y todavía hoy uno de los preferidos de los flautistas de allí. Las notas con raya son la melodía, y todas las demás, su acompañamiento: toca primero solo las de la raya, despacio, como una canción; después deja que el resto caiga en medio, ligero e igual. La parte en Si menor sube volando hasta el Si más agudo: abre la garganta y no aprietes.
+rights: Work in the public domain, copied note by note for this app from an old edition: Vieira Machado & C., Rio de Janeiro, 1913 (plate V. M. & Co. 1519), in the Petrucci Music Library (IMSLP 606274).
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 152
+beat: 1
+key: D major
+colours: #6b2d3e #d98c7a #fbe6c8
+mood: petals
+with: Piano

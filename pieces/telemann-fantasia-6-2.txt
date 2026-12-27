@@ -1,0 +1,17 @@
+title: Fantasia No. 6
+title.es: Fantasía n.º 6
+subtitle: D minor · Allegro
+subtitle.es: Re menor · Allegro
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: A fugue for a single flute. The theme is the first six notes: each time it comes back, high or low, let it be recognised.
+about.es: Una fuga para una sola flauta. El tema son las seis primeras notas: cada vez que vuelva, arriba o abajo, que se reconozca.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 92
+beat: 1
+key: D minor
+colours: #3a1a1a #b0603f #ffe7bf
+mood: petals

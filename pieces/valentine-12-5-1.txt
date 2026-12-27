@@ -1,0 +1,18 @@
+title: Sonata in E minor
+title.es: Sonata en Mi menor
+subtitle: Op. 12 No. 5 · Adagio
+subtitle.es: Op. 12 n.º 5 · Adagio
+composer: Robert Valentine
+collection: Sonatas
+about: A sad and noble song. The two small notes before many of the beats belong to the beat: play them on it and without hurry. The last bars are marked piano, and end on a question.
+about.es: Un canto triste y noble. Las dos notas pequeñas que hay delante de muchos pulsos son parte del pulso: tócalas sobre él y sin prisa. Los últimos compases van en piano y terminan en una pregunta.
+rights: Work in the public domain. Flute and bass from the edition by Richard Shann (denemo.org), licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Our own keyboard part, worked out from the composer’s figures, and our own recording, under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 3
+bpm: 46
+beat: 1
+key: E minor
+colours: #1f2d3d #6f8fa6 #f7e3c0
+mood: stars
+with: Piano, Cellos

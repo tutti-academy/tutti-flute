@@ -1,0 +1,18 @@
+title: Dance of the Blessed Spirits
+title.es: Danza de los espíritus bienaventurados
+subtitle: Orphée et Eurydice · Solo in D minor
+subtitle.es: Orphée et Eurydice · Solo en Re menor
+composer: Christoph Willibald Gluck
+collection: Repertoire
+about: One of the first great solos that an opera gave to the flute, written for Paris in 1774. The strings murmur and you lament above them: count in quavers, and do not hurry the little notes nor the rests.
+about.es: Uno de los primeros grandes solos que una ópera dio a la flauta, escrito para París en 1774. La cuerda murmura y tú te lamentas por encima: cuenta en corcheas y no te comas las notas pequeñas ni los silencios.
+rights: Work in the public domain, copied note by note for this app from an old edition: the full score of Orpheus edited by Alfred Dörffel (1821–1905), Peters, Leipzig, in the Internet Archive.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 48
+beat: 1
+key: D minor
+colours: #26324f #8fa3c4 #fbeed3
+mood: petals
+with: Violins, Violas, Cellos, Double basses

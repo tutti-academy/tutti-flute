@@ -1,0 +1,17 @@
+title: Fantasia No. 8
+title.es: Fantasía n.º 8
+subtitle: E minor · Largo
+subtitle.es: Mi menor · Largo
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: Two voices answering each other in leaps. Practise only the low notes, then only the high ones, and put them together at the end. The bars marked piano are an echo.
+about.es: Dos voces que se contestan a saltos. Practica solo las notas graves, luego solo las agudas, y júntalas al final. Los compases marcados piano son un eco.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 46
+beat: 1
+key: E minor
+colours: #132f3a #4f93a0 #f6e6c2
+mood: fireflies

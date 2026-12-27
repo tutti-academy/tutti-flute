@@ -1,0 +1,17 @@
+title: Study No. 3
+title.es: Estudio n.º 3
+subtitle: G major · Andantino
+subtitle.es: Sol mayor · Andantino
+composer: Joachim Andersen
+collection: Studies
+about: All in triplets, each under one wide arc. The bottom note is the bass: lean on it and let the top one come out by itself, without squeezing the lips.
+about.es: Todo en tresillos, con un arco grande en cada uno. La nota de abajo es el bajo: apóyala y deja que la de arriba salga sola, sin apretar los labios.
+rights: Old edition in the public domain: 18 Small Studies op. 41 by Joachim Andersen (Leichssenring, Hamburg), copied note by note for this app from the one in the Royal Danish Library.
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 80
+beat: 1
+key: G major
+colours: #1d3b34 #6fa58c #fbeecb
+mood: petals

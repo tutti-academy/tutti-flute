@@ -1,0 +1,18 @@
+title: Sicilienne
+title.es: Siciliana
+subtitle: Op. 78
+subtitle.es: Op. 78
+composer: Gabriel Fauré
+collection: Repertoire
+about: A dance that sways, from the music for Pelléas et Mélisande. Essential flute repertoire.
+about.es: Una danza que se balancea, de la música para Pelléas et Mélisande. Imprescindible en el repertorio de flauta.
+rights: Work in the public domain. Transcribed by Mike Magatagan.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 60
+beat: 1.5
+key: G minor
+colours: #12343b #2c7a7b #ffd9a0
+mood: fireflies
+with: Piano

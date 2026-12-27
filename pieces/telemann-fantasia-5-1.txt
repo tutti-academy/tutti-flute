@@ -1,0 +1,17 @@
+title: Fantasia No. 5
+title.es: Fantasía n.º 5
+subtitle: C major · Presto and Largo
+subtitle.es: Do mayor · Presto y Largo
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: Two characters take turns: a Presto that climbs step by step over a note that never moves, and a wide, singing Largo. The two small notes before the long ones are light and come before the beat.
+about.es: Dos personajes se turnan: un Presto que sube paso a paso sobre una nota que no se mueve, y un Largo ancho y cantable. Las dos notas pequeñas que van delante de las largas son ligeras y se tocan antes del tiempo.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 138
+beat: 1
+key: C major
+colours: #2b3a1e #93a95a #fff3cf
+mood: sparks

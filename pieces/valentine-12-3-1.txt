@@ -1,0 +1,18 @@
+title: Sonata in G
+title.es: Sonata en Sol
+subtitle: Op. 12 No. 3 · Adagio
+subtitle.es: Op. 12 n.º 3 · Adagio
+composer: Robert Valentine
+collection: Sonatas
+about: Garlands of small notes over a bass that keeps walking. They are ornaments that the composer wrote down for you, so play them freely, but let the main notes be heard.
+about.es: Guirnaldas de notas pequeñas sobre un bajo que no deja de caminar. Son adornos que el compositor escribió para ti: tócalos con libertad, pero que se oigan las notas principales.
+rights: Work in the public domain. Flute and bass from the edition by Richard Shann (denemo.org), licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Our own keyboard part, worked out from the composer’s figures, and our own recording, under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 48
+beat: 1
+key: G major
+colours: #2c4a2e #a3b86c #fff3cf
+mood: petals
+with: Piano, Cellos

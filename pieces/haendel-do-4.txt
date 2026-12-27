@@ -1,0 +1,18 @@
+title: Sonata in C
+title.es: Sonata en Do
+subtitle: HWV 365 · Tempo di Gavotta
+subtitle.es: HWV 365 · Tempo di Gavotta
+composer: George Frideric Handel
+collection: Sonatas
+about: A dance for two, with repeats. Even, light quavers; the second time, try giving each part another colour.
+about.es: Un baile a dos, con repeticiones. Corcheas iguales y ligeras; la segunda vez, prueba a tocar cada parte con otro color.
+rights: Work in the public domain. Flute and bass from the edition by Björn Sothmann at Mutopia, after Chrysander’s (1879), CC BY-SA 4.0. Our own keyboard part, CC BY-SA 4.0.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 76
+beat: 2
+key: C major
+colours: #4a2a12 #c08a3e #fff1cc
+mood: petals
+with: Piano, Bassoon

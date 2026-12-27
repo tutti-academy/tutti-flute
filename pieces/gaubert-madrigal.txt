@@ -1,0 +1,18 @@
+title: Madrigal
+title.es: Madrigal
+subtitle: For flute and piano · 1908
+subtitle.es: Para flauta y piano
+composer: Philippe Gaubert
+collection: Repertoire
+about: A love song without words by a flautist who knew what the flute does best: sing. The piano ripples and you float above it, so think of long arches and not of beats. The middle runs in semiquavers, but it is still a song: let them flow without counting them. Take your time in the little cadenza, and let the last high B vanish.
+about.es: Una canción de amor sin palabras, de un flautista que sabía lo que mejor hace la flauta: cantar. El piano ondula y tú flotas por encima, así que piensa en arcos largos y no en pulsos. El centro corre en semicorcheas, pero sigue siendo una canción: déjalas fluir sin contarlas. Tómate tu tiempo en la pequeña cadencia y deja que el último Si agudo se desvanezca.
+rights: Work in the public domain, copied note by note for this app from an old edition: Madrigal for flute and piano, a later printing of the edition of 1908, in the Petrucci Music Library (IMSLP 468067).
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 72
+beat: 1
+key: G major
+colours: #3d2f5c #b58fb8 #f9e3cf
+mood: petals
+with: Piano

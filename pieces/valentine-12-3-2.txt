@@ -1,0 +1,18 @@
+title: Sonata in G
+title.es: Sonata en Sol
+subtitle: Op. 12 No. 3 · Allegro
+subtitle.es: Op. 12 n.º 3 · Allegro
+composer: Robert Valentine
+collection: Sonatas
+about: The flute asks from the second half of the beat and the bass answers. In the passages that keep coming back to the same note, lean on the one that changes.
+about.es: La flauta pregunta desde la segunda mitad del pulso y el bajo contesta. En los pasajes que vuelven siempre a la misma nota, apóyate en la que cambia.
+rights: Work in the public domain. Flute and bass from the edition by Richard Shann (denemo.org), licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Our own keyboard part, worked out from the composer’s figures, and our own recording, under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 100
+beat: 1
+key: G major
+colours: #2c4a2e #a3b86c #fff3cf
+mood: petals
+with: Piano, Bassoon

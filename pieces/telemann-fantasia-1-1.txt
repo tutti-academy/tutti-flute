@@ -1,0 +1,17 @@
+title: Fantasia No. 1
+title.es: Fantasía n.º 1
+subtitle: A major · Vivace and Adagio
+subtitle.es: La mayor · Vivace y Adagio
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: The door to the twelve fantasias. After bar 26 slow and fast alternate within the same bar: hold the long note calmly, let the triplets fall, and play their echo softly.
+about.es: La puerta de las doce fantasías. Después del compás 26, lento y rápido se alternan dentro del mismo compás: sostén con calma la nota larga, deja caer los tresillos y toca suave su eco.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 88
+beat: 1
+key: A major
+colours: #17364a #5fa3a8 #fff0c4
+mood: petals

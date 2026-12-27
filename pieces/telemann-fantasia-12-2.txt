@@ -1,0 +1,17 @@
+title: Fantasia No. 12
+title.es: Fantasía n.º 12
+subtitle: G minor · Presto
+subtitle.es: Sol menor · Presto
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: A country dance in G minor with a middle part in G major, full of repeated notes that ask for a light tongue. The beginning returns at the end, as Telemann asks, now without repeats.
+about.es: Un baile campesino en Sol menor con una parte central en Sol mayor, llena de notas repetidas que piden una lengua ligera. Al final vuelve el principio, como pide Telemann, ya sin repeticiones.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 92
+beat: 2
+key: G minor
+colours: #1c1f33 #8a5f78 #ffd9b0
+mood: snow

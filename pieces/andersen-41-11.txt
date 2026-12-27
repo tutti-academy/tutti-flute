@@ -1,0 +1,17 @@
+title: Study No. 11
+title.es: Estudio n.º 11
+subtitle: F major · Moderato
+subtitle.es: Fa mayor · Moderato
+composer: Joachim Andersen
+collection: Studies
+about: Only short quavers, but the harmony moves at every step. Practise it slurred two by two first, to hear the intervals; then give each note its own little push of air.
+about.es: Solo corcheas cortas, pero la armonía se mueve a cada paso. Practícalo antes ligado de dos en dos, para oír los intervalos; después dale a cada nota su propio empujoncito de aire.
+rights: Old edition in the public domain: 18 Small Studies op. 41 by Joachim Andersen (Leichssenring, Hamburg), copied note by note for this app from the one in the Royal Danish Library.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 96
+beat: 1
+key: F major
+colours: #1d3b34 #6fa58c #fbeecb
+mood: petals

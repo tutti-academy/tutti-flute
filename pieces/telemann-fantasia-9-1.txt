@@ -1,0 +1,17 @@
+title: Fantasia No. 9
+title.es: Fantasía n.º 9
+subtitle: E major · Affettuoso
+subtitle.es: Mi mayor · Affettuoso
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: A slow song in a key with four sharps, rising from a low E. Low notes carry the harmony and the long ones above them sing: join them in your head, although the breath has to be short.
+about.es: Una canción lenta en una tonalidad con cuatro sostenidos, que sube desde un Mi grave. Las notas graves llevan la armonía y las largas de arriba cantan: únelas en la cabeza aunque tengas que respirar deprisa.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 58
+beat: 1
+key: E major
+colours: #123a3a #58a08a #fbe7c6
+mood: stars

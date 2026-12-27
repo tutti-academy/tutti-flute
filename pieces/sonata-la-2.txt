@@ -1,0 +1,18 @@
+title: Sonata in A
+title.es: Sonata en La
+subtitle: BWV 1015 · Allegro assai
+subtitle.es: BWV 1015 · Allegro assai
+composer: Johann Sebastian Bach
+collection: Repertoire
+about: Busy fingers and little rest. Begin slowly and work it up.
+about.es: Mucho dedo y poco descanso. Empieza despacio y ve subiendo.
+rights: Work in the public domain. Transcribed by Mike Magatagan.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 105
+beat: 1
+key: A major
+colours: #4a2a12 #c08a3e #fff1cc
+mood: petals
+with: Piano

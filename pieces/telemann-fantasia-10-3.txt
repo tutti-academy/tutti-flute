@@ -1,0 +1,17 @@
+title: Fantasia No. 10
+title.es: Fantasía n.º 10
+subtitle: F sharp minor · Moderato
+subtitle.es: Fa sostenido menor · Moderato
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: Little more than a minute, delicate and a little sad. The trills on the crotchets are short; the ones that close each part may last longer. Three sharps, but the notes are not many.
+about.es: Poco más de un minuto, delicado y un poco triste. Los trinos de las negras son cortos; los que cierran cada parte pueden durar más. Tres sostenidos, pero no son muchas notas.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 108
+beat: 0.5
+key: F♯ minor
+colours: #2a1c3d #7c68b8 #ffdfc0
+mood: petals

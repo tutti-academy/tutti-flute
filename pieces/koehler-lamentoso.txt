@@ -1,0 +1,17 @@
+title: Andantino lamentoso
+title.es: Andantino lamentoso
+subtitle: Duet No. 22, Op. 55
+subtitle.es: Dúo n.º 22, op. 55
+composer: Ernesto Köhler
+collection: Flute duets
+about: The most expressive of the set. The first voice sighs two by two; in the middle section the second runs in semiquavers slurred in sixes. No rushing.
+about.es: El más expresivo de la colección. La primera voz suspira de dos en dos; en la parte central, la segunda va en semicorcheas ligadas de seis en seis. Sin correr.
+rights: Old edition in the public domain: 40 Progressive Duets op. 55 by Ernesto Köhler (Zimmermann, Leipzig), copied note by note for this app from the one in the Sibley Library (University of Rochester).
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 52
+beat: 1.5
+key: D minor
+colours: #101f3d #5b78b5 #f8dcc0
+mood: stars

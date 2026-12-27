@@ -5,7 +5,7 @@
 id: btmusicbooks
 
 name: Tutti Flute
-about: Whole books for the flute: methods, studies, duets and works for flute alone, copied note by note from old editions.
+about: Aurelia, who teaches the transverse flute, with her course and her music: studies, sonatas, duets, works for flute alone and the pieces every flautist plays.
 
 # Who answers for it, and where to write if something is wrong
 by: Tutti Academy
@@ -75,3 +75,47 @@ work.barre-suite-5: From the same book of 1711, in G minor. The two flutes follo
 work.barre-suite-5.es: Del mismo libro de 1711, en Sol menor. Las dos flautas se siguen como una persona y su sombra, y la Zarabanda del centro es la pieza para empezar.
 work.barre-suite-7: A suite of 1713 in A major, a bright key for the wooden flute of the time. It goes from the slowest piece to the lightest, and it ends with a Gavotte that everybody hums.
 work.barre-suite-7.es: Una suite de 1713 en La mayor, tonalidad luminosa para la flauta de madera de entonces. Va de la pieza más lenta a la más ligera y termina con una Gavota que todo el mundo tararea.
+work.bach-partita: The great Baroque work for flute alone: four dances and not a single bar of accompaniment. It asks for breath and patience. The Sarabande is the way in.
+work.bach-partita.es: La gran obra para flauta sola del Barroco: cuatro danzas y ni un solo compás de acompañamiento. Exige aire y paciencia. La Sarabande es la puerta de entrada.
+work.boismortier-44-2: Boismortier lived from selling music to the flute players of Paris, and he knew what they liked. This sonata of 1733 has it all: an elegant beginning, a chase between flute and bass, a tender song that keeps coming back, and a gigue.
+work.boismortier-44-2.es: Boismortier vivía de vender música a los flautistas de París, y sabía lo que les gustaba. Esta sonata de 1733 lo tiene todo: un comienzo elegante, una persecución entre la flauta y el bajo, una canción tierna que vuelve una y otra vez y una giga.
+work.concierto-sol: A concerto that Bach arranged to play on his own at the keyboard, with the leading part for the flute. Two lively movements and a short Adagio in between.
+work.concierto-sol.es: Un concierto que Bach adaptó para tocarlo él solo al teclado, con la voz principal para la flauta. Dos movimientos vivos y un Adagio corto en medio.
+work.gluck-orphee: The two dances that open the scene of the Elysian Fields: a minuet of great calm and the solo in D minor that every flautist dreams of. In the theatre the minuet comes back after the solo: play them 1, 2, 1. Begin with the minuet, which is much easier.
+work.gluck-orphee.es: Las dos danzas que abren la escena de los Campos Elíseos: un minueto de una calma enorme y el solo en Re menor con el que sueña todo flautista. En el teatro el minueto vuelve después del solo: tócalos 1, 2, 1. Empieza por el minueto, que es mucho más fácil.
+work.haendel-do: A sonata for flute and bass of the kind every music school plays: five movements that take turns to sing and to dance. To begin studying it, the third: few notes, and the loveliest of all.
+work.haendel-do.es: Una sonata para flauta y bajo de las que se tocan en todos los conservatorios: cinco movimientos que alternan canto y danza. Para empezar a estudiarla, el tercero: tiene pocas notas y es el más bonito.
+work.marcello-2-10: The young Benedetto Marcello, a Venetian nobleman, printed twelve sonatas for the recorder in 1712, and they fit the flute as they are. This is the most passionate: a proud Largo, a fiery Allegro, a slow song with hardly any notes, and two dances.
+work.marcello-2-10.es: El joven Benedetto Marcello, noble veneciano, imprimió en 1712 doce sonatas para flauta de pico, y a la travesera le van tal cual. Esta es la más apasionada: un Largo orgulloso, un Allegro con fuego, un canto lento de poquísimas notas y dos danzas.
+work.philidor-re: A complete sonata from Philidor’s first book, printed in Paris in 1712: two songs that sigh, two fugues and a Courante. Philidor wrote it for the recorder, so it never goes below F and sits very well on the flute. The keyboard follows the figures he left over the bass.
+work.philidor-re.es: Una sonata completa del primer libro de Philidor, impreso en París en 1712: dos cantos que suspiran, dos fugas y una Courante. La escribió para la flauta de pico, así que nunca baja del fa y le sienta muy bien a la travesera. El teclado sigue las cifras que él dejó sobre el bajo.
+work.sonata-la: A sonata by Bach for violin and keyboard that suits the flute as well. Slow, fast, slow, fast: in the third, the two parts chase each other and never meet.
+work.sonata-la.es: Una sonata de Bach para violín y teclado que también le sienta bien a la flauta. Lento, rápido, lento, rápido: en el tercero las dos voces se persiguen sin alcanzarse.
+work.telemann-fantasia-1: The first of the twelve fantasias for flute alone, clear and sunny. An opening like a peal of bells, a few free bars in which slow and fast take turns, and a short dance. A good one to begin with.
+work.telemann-fantasia-1.es: La primera de las doce fantasías para flauta sola, clara y luminosa. Un comienzo que parece un repique de campanas, unos compases libres en los que lento y rápido se turnan, y una danza corta. Buena para empezar.
+work.telemann-fantasia-10: In F sharp minor, dark and elegant. It goes from more notes to fewer: a flow of broken chords, a fast dance of springy crotchets and a brief Moderato to say goodbye. You can study it from the end backwards.
+work.telemann-fantasia-10.es: En Fa sostenido menor, oscura y elegante. Va de más notas a menos: un fluir de acordes desplegados, una danza rápida de negras elásticas y un Moderato breve para despedirse. Puedes estudiarla empezando por el final.
+work.telemann-fantasia-11: G major and a great wish to move. A toccata in semiquavers, a fugue behind a curtain of slow notes and a gigue that swings in two. Ideal for making the fingers even.
+work.telemann-fantasia-11.es: Sol mayor y muchas ganas de moverse. Una tocata en semicorcheas, una fuga tras un telón de notas lentas y una giga que se mece a dos. Ideal para igualar los dedos.
+work.telemann-fantasia-12: The last of the twelve and one of the most dramatic: grave bars that break into a run, twice over, a sweet pause and, to finish, a country dance with a bright middle part.
+work.telemann-fantasia-12.es: La última de las doce y una de las más dramáticas: compases graves que rompen a correr, dos veces, una pausa dulce y, para terminar, un baile campesino con una parte central luminosa.
+work.telemann-fantasia-2: The second of the twelve fantasias that Telemann wrote for flute alone. A solemn opening that breaks into a run, a one-minute Adagio and a dance with its repeats.
+work.telemann-fantasia-2.es: La segunda de las doce fantasías que Telemann escribió para flauta sola. Un comienzo solemne que rompe a correr, un Adagio de un minuto y una danza con sus repeticiones.
+work.telemann-fantasia-3: One flute that asks and answers itself in B minor. Slow and fast alternate in the first movement; the second is a gigue in even quavers. It asks for quick fingers and a clear head.
+work.telemann-fantasia-3.es: Una flauta que se pregunta y se responde sola, en Si menor. En el primer movimiento alternan lento y rápido; el segundo es una giga en corcheas iguales. Pide dedos ágiles y la cabeza clara.
+work.telemann-fantasia-4: A warm fantasia in B flat major, in three movements: a slow one full of sighs, a lively one of leaps and scales and, as the easy way in, a light dance that ends as it began.
+work.telemann-fantasia-4.es: Una fantasía cálida en Si bemol mayor, en tres movimientos: uno lento lleno de suspiros, uno vivo de saltos y escalas y, para entrar por lo más fácil, una danza ligera que al final repite su comienzo.
+work.telemann-fantasia-5: The most playful of the twelve, in C major. A Presto and a Largo that interrupt each other, an Allegro built over the same nine notes in the bass, and a hopping gigue to finish. Begin with the gigue.
+work.telemann-fantasia-5.es: La más juguetona de las doce, en Do mayor. Un Presto y un Largo que se interrumpen, un Allegro construido sobre las mismas nueve notas del bajo y una giga a saltitos para acabar. Empieza por la giga.
+work.telemann-fantasia-6: The most singing of the twelve fantasias for flute alone. Begin with the third movement, a cheerful dance with a refrain; the second, a fugue in two parts for a single flautist, is the hard one.
+work.telemann-fantasia-6.es: La más cantable de las doce fantasías para flauta sola. Empieza por el tercer movimiento, un baile alegre con estribillo; el segundo, una fuga a dos voces para un solo flautista, es el difícil.
+work.telemann-fantasia-7: A French overture, the music that opened operas and royal feasts, for a single flute. After its long and solemn first movement comes a rondo that is easy to remember; begin with it.
+work.telemann-fantasia-7.es: Una obertura francesa, la música que abría las óperas y las fiestas de la corte, para una sola flauta. Tras su primer movimiento, largo y solemne, viene un rondó que se recuerda enseguida; empieza por él.
+work.telemann-fantasia-8: One flute that sounds like two: the low notes are the bass and the high ones sing. A Largo, a fast and brilliant movement and a short dance to finish.
+work.telemann-fantasia-8.es: Una flauta que parece dos: las notas graves hacen de bajo y las agudas cantan. Un Largo, un movimiento rápido y brillante y una danza corta para acabar.
+work.telemann-fantasia-9: Four sharps and a warm, noble sound. A slow song, a fugue full of snapped rhythms and, after four broad bars, a merry dance, which is the easiest part.
+work.telemann-fantasia-9.es: Cuatro sostenidos y un sonido cálido y noble. Una canción lenta, una fuga llena de ritmos con chasquido y, tras cuatro compases anchos, una danza alegre, que es lo más fácil.
+work.valentine-12-3: A sunny sonata in four short scenes, by an Englishman who lived and played in Rome. For a first complete baroque sonata it is a good choice: it lies well under the fingers, and ends in a country gigue.
+work.valentine-12-3.es: Una sonata luminosa en cuatro escenas cortas, de un inglés que vivió y tocó en Roma. Buena elección como primera sonata barroca completa: cae bien bajo los dedos y acaba en una giga campesina.
+work.valentine-12-5: The gem of a book that an English flautist printed in Rome in 1730: a noble song, a dance that leaps, a Largo over a bass that beats like a heart, and a finale with a snap in its step. Written for the flute, and never too hard.
+work.valentine-12-5.es: La joya de un libro que un flautista inglés imprimió en Roma en 1730: un canto noble, una danza que salta, un Largo sobre un bajo que late como un corazón y un final de paso vivo. Escrita para la flauta, y nunca demasiado difícil.

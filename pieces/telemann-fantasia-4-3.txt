@@ -1,0 +1,17 @@
+title: Fantasia No. 4
+title.es: Fantasía n.º 4
+subtitle: B flat major · Presto
+subtitle.es: Si bemol mayor · Presto
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: A light dance that begins again at the end, as Telemann asks. Quavers slurred two by two, and a clean tongue for the crotchets. What is marked piano answers from the next room.
+about.es: Una danza ligera que al final vuelve a empezar, como pide Telemann. Las corcheas, ligadas de dos en dos; las negras, con la lengua limpia. Lo que está marcado piano contesta desde la habitación de al lado.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 3
+bpm: 76
+beat: 2
+key: B♭ major
+colours: #3a2440 #b07a9c #ffe9cf
+mood: fireflies

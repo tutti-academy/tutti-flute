@@ -1,0 +1,17 @@
+title: Fantasia No. 11
+title.es: Fantasía n.º 11
+subtitle: G major · Allegro
+subtitle.es: Sol mayor · Allegro
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: Semiquavers from beginning to end over chords that change slowly. The fingers must be even: a splendid study that is also music. Breathe at the rests; there are few.
+about.es: Semicorcheas de principio a fin sobre acordes que cambian despacio. Los dedos han de ir iguales: un estudio espléndido que además es música. Respira en los silencios, que hay pocos.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 88
+beat: 1
+key: G major
+colours: #1d3d2a #7fb06a #fff2c9
+mood: bubbles

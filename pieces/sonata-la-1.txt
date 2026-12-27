@@ -1,0 +1,18 @@
+title: Sonata in A
+title.es: Sonata en La
+subtitle: BWV 1015 · Andante
+subtitle.es: BWV 1015 · Andante
+composer: Johann Sebastian Bach
+collection: Repertoire
+about: A quiet conversation between the flute and the pianist’s two hands.
+about.es: Una conversación tranquila entre la flauta y las dos manos del piano.
+rights: Work in the public domain. Transcribed by Mike Magatagan.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 33.3333
+beat: 1.5
+key: A major
+colours: #4a2a12 #c08a3e #fff1cc
+mood: petals
+with: Piano

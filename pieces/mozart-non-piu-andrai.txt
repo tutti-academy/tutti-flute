@@ -1,0 +1,17 @@
+title: Non più andrai
+title.es: Non più andrai
+subtitle: The Marriage of Figaro, as a duet
+subtitle.es: Las bodas de Fígaro, a dúo
+composer: Wolfgang Amadeus Mozart
+collection: Flute duets
+about: The aria in which Figaro packs young Cherubino off to war, arranged for two flutes by Köhler. March time: dotted rhythms well marked and light triplets.
+about.es: El aria con la que Fígaro manda al joven Cherubino a la guerra, arreglada para dos flautas por Köhler. Ritmo de marcha: los puntillos bien marcados y los tresillos ligeros.
+rights: Old edition in the public domain: 40 Progressive Duets op. 55 by Ernesto Köhler (Zimmermann, Leipzig), copied note by note for this app from the one in the Sibley Library (University of Rochester).
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 112
+beat: 1
+key: C major
+colours: #5a1f28 #c2714f #ffe9b8
+mood: confetti

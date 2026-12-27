@@ -1,0 +1,17 @@
+title: Mazurka
+title.es: Mazurca
+subtitle: Op. 7 No. 1, as a duet
+subtitle.es: Op. 7 n.º 1, a dúo
+composer: Frédéric Chopin
+collection: Flute duets
+about: Chopin’s most famous mazurka for two flutes, in C major. Lively dotted rhythms, a light triplet and the weight on the second or third beat, as in the dance.
+about.es: La mazurca más famosa de Chopin para dos flautas, en Do mayor. Puntillos con brío, tresillo ligero y el peso en el segundo o el tercer tiempo, como en el baile.
+rights: Old edition in the public domain: 40 Progressive Duets op. 55 by Ernesto Köhler (Zimmermann, Leipzig), copied note by note for this app from the one in the Sibley Library (University of Rochester).
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 152
+beat: 1
+key: C major
+colours: #4b2140 #c9668a #ffe6c9
+mood: petals

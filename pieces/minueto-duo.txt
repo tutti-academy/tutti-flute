@@ -1,0 +1,18 @@
+title: Minuet in F
+title.es: Minueto en Fa
+subtitle: In two voices
+subtitle.es: A dos voces
+composer: Christian Petzold
+collection: Repertoire
+about: The minuet from Anna Magdalena Bach’s notebook as a duet: you take the tune and the clarinet the bass. With its repeats.
+about.es: El minueto del cuaderno de Anna Magdalena Bach en dúo: tú llevas la melodía y el clarinete, el bajo. Con sus repeticiones.
+rights: Work in the public domain. Score from the 2017 catalogue.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 120
+beat: 1
+key: F major
+colours: #4a2f1b #b98b4e #fff0cf
+mood: petals
+with: Clarinet

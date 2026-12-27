@@ -1,0 +1,17 @@
+title: Partita in A minor
+title.es: Partita en La menor
+subtitle: BWV 1013 · Corrente
+subtitle.es: BWV 1013 · Corrente
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: It runs, as its name says, but in three. The leaps hide two or three voices: play only the first note of each group first, and you will hear the tune.
+about.es: Corre, como dice su nombre, pero en tres. Los saltos esconden dos o tres voces: toca primero solo la primera nota de cada grupo y oirás la melodía.
+rights: Work in the public domain. Edition by Jacob Shapiro at Mutopia from the manuscript, CC0.
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 84
+beat: 1
+key: A minor
+colours: #3b2a1a #a98550 #fff0d0
+mood: fireflies

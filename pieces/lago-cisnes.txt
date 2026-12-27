@@ -1,0 +1,18 @@
+title: Swan Lake
+title.es: El lago de los cisnes
+subtitle: Scene, Act II
+subtitle.es: Escena, acto II
+composer: Pyotr Ilyich Tchaikovsky
+collection: Repertoire
+about: The oboe theme that opens the swans’ act, over the harp’s arpeggios.
+about.es: El tema del oboe que abre el acto de los cisnes, sobre los arpegios del arpa.
+rights: Work in the public domain. Score from the 2017 catalogue.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 80
+beat: 1
+key: B minor
+colours: #0b3350 #3d7fa6 #fff0c8
+mood: snow
+with: Harp

@@ -1,0 +1,17 @@
+title: Study No. 1
+title.es: Estudio n.º 1
+subtitle: C major · Moderato
+subtitle.es: Do mayor · Moderato
+composer: Joachim Andersen
+collection: Studies
+about: Scales that rise like a sigh and come down in one go. Make all sixteen semiquavers sound alike; if some of them trip, lower the speed and then bring it back up five by five.
+about.es: Escalas que suben como un suspiro y bajan de un tirón. Busca que las dieciséis semicorcheas suenen iguales; si alguna se atropella, baja la velocidad y sube después de cinco en cinco.
+rights: Old edition in the public domain: 18 Small Studies op. 41 by Joachim Andersen (Leichssenring, Hamburg), copied note by note for this app from the one in the Royal Danish Library.
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 76
+beat: 1
+key: C major
+colours: #1d3b34 #6fa58c #fbeecb
+mood: petals

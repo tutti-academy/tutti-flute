@@ -1,0 +1,18 @@
+title: Fugue in G minor
+title.es: Fuga en sol menor
+subtitle: BWV 1000
+subtitle.es: BWV 1000
+composer: Johann Sebastian Bach
+collection: Repertoire
+about: Written for the lute, here played by a harp, and very demanding: many repeated notes and few places to breathe.
+about.es: Escrita para laúd, que aquí es un arpa, y muy exigente: muchas notas repetidas y pocas pausas para respirar.
+rights: Work in the public domain. Transcribed by Mike Magatagan.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 75
+beat: 1
+key: G minor
+colours: #3a1d1d #a5583f #ffe7c2
+mood: fireflies
+with: Harp

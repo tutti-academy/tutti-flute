@@ -1,0 +1,18 @@
+title: Dance of the Blessed Spirits
+title.es: Danza de los espíritus bienaventurados
+subtitle: Orphée et Eurydice · Minuet
+subtitle.es: Orphée et Eurydice · Minueto
+composer: Christoph Willibald Gluck
+collection: Repertoire
+about: Orpheus reaches the Elysian Fields and everything is calm. You have the tune of the first violins: lean on the small note of the fourth bar, which takes half of the long one, and let the repeats be softer.
+about.es: Orfeo llega a los Campos Elíseos y todo está en calma. Tú llevas la melodía de los primeros violines: apóyate en la nota pequeña del cuarto compás, que se queda con la mitad de la larga, y haz más suaves las repeticiones.
+rights: Work in the public domain, copied note by note for this app from an old edition: the full score of Orpheus edited by Alfred Dörffel (1821–1905), Peters, Leipzig, in the Internet Archive.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 3
+bpm: 63
+beat: 1
+key: F major
+colours: #26324f #8fa3c4 #fbeed3
+mood: petals
+with: Violins, Violas, Cellos, Double basses

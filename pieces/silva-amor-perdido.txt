@@ -1,0 +1,18 @@
+title: Amor perdido
+title.es: Amor perdido
+subtitle: Lost love · Waltz op. 9
+subtitle.es: Vals op. 9
+composer: Pattápio Silva
+collection: Repertoire
+about: The sad sister of “Primeiro amor”: a tune in D minor that sighs downwards, says it all again an octave higher, and lets out its complaint in the part of the quavers. The Trio, in F major, remembers the good days: long notes, all in one breath of four bars. In the high octave, keep the lips small and the air fast, so that the high A sings and does not shout.
+about.es: La hermana triste de «Primeiro amor»: una melodía en Re menor que suspira hacia abajo, lo repite todo una octava más arriba y suelta su queja en la parte de las corcheas. El trío, en Fa mayor, recuerda los días buenos: notas largas, cuatro compases en un solo aire. En la octava aguda, labios pequeños y aire rápido, para que el La agudo cante y no grite.
+rights: Work in the public domain, copied note by note for this app from an old edition: Vieira Machado & C., Rio de Janeiro, 1913 (plate V. M. & Co. 1517), in the Petrucci Music Library (IMSLP 606272).
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 138
+beat: 1
+key: D minor
+colours: #2f3a4f #8f9fb5 #eddcc8
+mood: petals
+with: Piano

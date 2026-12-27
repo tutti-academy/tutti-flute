@@ -1,0 +1,18 @@
+title: Pachelbel’s Canon
+title.es: Canon de Pachelbel
+subtitle: In D, complete and with strings
+subtitle.es: En Re, completo y con cuerda
+composer: Johann Pachelbel
+collection: Repertoire
+about: The whole canon: each voice repeats what you play two bars later, over the cello’s eight notes.
+about.es: El canon entero: cada voz repite lo que tú tocas dos compases después, sobre las ocho notas del violonchelo.
+rights: Work in the public domain. Score from the 2017 catalogue.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 48
+beat: 1
+key: D major
+colours: #1f3a5a #7fa8c9 #fff2d0
+mood: petals
+with: Violin, Violins, Cellos

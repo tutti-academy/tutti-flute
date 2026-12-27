@@ -1,0 +1,18 @@
+title: Fugue in F sharp minor
+title.es: Fuga en fa sostenido menor
+subtitle: BWV 859
+subtitle.es: BWV 859
+composer: Johann Sebastian Bach
+collection: Repertoire
+about: From the first book of The Well-Tempered Clavier, in four voices. The flute comes in last: count your rests carefully.
+about.es: Del primer libro del Clave bien temperado, a cuatro voces. La flauta entra la última: cuenta bien los compases de espera.
+rights: Work in the public domain. Transcribed by Mike Magatagan.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 125
+beat: 1
+key: F♯ minor
+colours: #2b1d33 #7b5c8f #f3e3cf
+mood: snow
+with: Clarinet, Horn, Bassoon

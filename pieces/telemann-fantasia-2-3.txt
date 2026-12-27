@@ -1,0 +1,17 @@
+title: Fantasia No. 2
+title.es: Fantasía n.º 2
+subtitle: A minor · Allegro
+subtitle.es: La menor · Allegro
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: A dance with both its repeats. Look for the low notes that act as a bass and lean on them; keep everything else light.
+about.es: Una danza con sus dos repeticiones. Busca las notas graves que hacen de bajo y apóyate en ellas; lo demás, ligero.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 88
+beat: 1
+key: A minor
+colours: #26203f #8a6fa8 #ffe2c4
+mood: stars

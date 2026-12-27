@@ -1,0 +1,18 @@
+title: Concerto in G
+title.es: Concierto en Sol
+subtitle: BWV 986 · Allegro
+subtitle.es: BWV 986 · Allegro
+composer: Johann Sebastian Bach
+collection: Repertoire
+about: The first movement of the concerto Bach arranged for keyboard. Here the harp plays the guitar part of the arrangement.
+about.es: Primer movimiento del concierto que Bach arregló para teclado. Aquí el arpa hace la guitarra del arreglo.
+rights: Work in the public domain. Transcribed by Mike Magatagan.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 90
+beat: 1
+key: G major
+colours: #17414a #4f9a8c #fff0bf
+mood: petals
+with: Harp

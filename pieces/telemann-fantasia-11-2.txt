@@ -1,0 +1,17 @@
+title: Fantasia No. 11
+title.es: Fantasía n.º 11
+subtitle: G major · Adagio and Vivace
+subtitle.es: Sol mayor · Adagio y Vivace
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: A few long notes serve as a curtain, and behind it comes a fugue. Its theme starts after a rest and leaps up to three equal notes: whenever you find them, lift the sound a little.
+about.es: Unas notas largas hacen de telón y detrás aparece una fuga. Su tema empieza después de un silencio y salta a tres notas iguales: cada vez que las encuentres, levanta un poco el sonido.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 50
+beat: 1
+key: G major
+colours: #1d3d2a #7fb06a #fff2c9
+mood: bubbles

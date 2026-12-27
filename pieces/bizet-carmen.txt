@@ -1,0 +1,18 @@
+title: Entr'acte from Carmen
+title.es: Entreacto de Carmen
+subtitle: Carmen · Intermezzo before Act III
+subtitle.es: Carmen · Intermedio antes del acto III
+composer: Georges Bizet
+collection: Repertoire
+about: The most famous flute solo of French opera: night in the mountains, over a harp that here is a piano. Take real breaths where the slurs end, float the high notes without pushing, and from the thirteenth bar let the piano sing the tune while you weave above it.
+about.es: El solo de flauta más famoso de la ópera francesa: la noche en la montaña, sobre un arpa que aquí es un piano. Respira de verdad donde acaban las ligaduras, deja flotar los agudos sin empujar y, desde el compás trece, deja que el piano cante la melodía mientras tú tejes por encima.
+rights: Work in the public domain, copied note by note for this app from an old edition: Bizet's own vocal score of Carmen, Choudens, Paris. Scan: Internet Archive.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 88
+beat: 1
+key: E♭ major
+colours: #1f3550 #6f8fae #f6d9a8
+mood: stars
+with: Piano

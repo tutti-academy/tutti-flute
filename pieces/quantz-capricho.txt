@@ -1,0 +1,17 @@
+title: Capriccio in D
+title.es: Capricho en Re
+subtitle: For flute alone
+subtitle.es: Para flauta sola
+composer: Johann Joachim Quantz
+collection: Solo flute
+about: By Frederick the Great’s flute teacher. Scales and arpeggios in D major, the most comfortable key on the instrument: a luxury warm-up.
+about.es: Del maestro de flauta de Federico el Grande. Escalas y arpegios en Re mayor, la tonalidad más cómoda del instrumento: un calentamiento de lujo.
+rights: Work in the public domain. Edition by Björn Sothmann at Mutopia from the Copenhagen manuscript, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 84
+beat: 1
+key: D major
+colours: #20304f #7f93c7 #ffe9c0
+mood: petals

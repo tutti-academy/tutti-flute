@@ -1,0 +1,18 @@
+title: Dance of the Little Swans
+title.es: Danza de los pequeños cisnes
+subtitle: Swan Lake
+subtitle.es: El lago de los cisnes
+composer: Pyotr Ilyich Tchaikovsky
+collection: Repertoire
+about: Four dancers holding hands. Short, even tonguing, and no rushing.
+about.es: Cuatro bailarinas cogidas de las manos. Picado corto, igual y sin correr.
+rights: Work in the public domain. Score from the 2017 catalogue.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 100
+beat: 1
+key: G minor
+colours: #2b2050 #7a8fd4 #ffe9f0
+mood: bubbles
+with: Violins, Violas

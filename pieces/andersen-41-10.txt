@@ -1,0 +1,17 @@
+title: Study No. 10
+title.es: Estudio n.º 10
+subtitle: C sharp minor · Adagio
+subtitle.es: Do sostenido menor · Adagio
+composer: Joachim Andersen
+collection: Studies
+about: The most singing of the eighteen. The slurs go over the bar line, so nothing should show where the bar begins; lean gently on the accents instead, for they draw the melody. The first part returns at the end.
+about.es: El más cantable de los dieciocho. Las ligaduras pasan por encima de la barra, así que no debe notarse dónde empieza el compás; apóyate con suavidad en los acentos, que dibujan la melodía. La primera parte vuelve al final.
+rights: Old edition in the public domain: 18 Small Studies op. 41 by Joachim Andersen (Leichssenring, Hamburg), copied note by note for this app from the one in the Royal Danish Library.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 46
+beat: 1.5
+key: C♯ minor
+colours: #1d3b34 #6fa58c #fbeecb
+mood: petals

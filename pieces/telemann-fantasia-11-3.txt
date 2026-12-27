@@ -1,0 +1,17 @@
+title: Fantasia No. 11
+title.es: Fantasía n.º 11
+subtitle: G major · Allegro
+subtitle.es: Sol mayor · Allegro
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: A gigue that swings in two: do not count six crotchets, but two wide beats. The two long notes in the second bar, well apart from each other, are its smile. With both its repeats, and comfortable for the fingers.
+about.es: Una giga que se mece a dos: no cuentes seis negras, sino dos pulsos anchos. Las dos notas largas del segundo compás, bien separadas, son su sonrisa. Con sus dos repeticiones, y cómoda para los dedos.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 68
+beat: 3
+key: G major
+colours: #1d3d2a #7fb06a #fff2c9
+mood: bubbles

@@ -1,0 +1,18 @@
+title: Sonata in B minor
+title.es: Sonata en Si menor
+subtitle: Op. 44 No. 2 · Aria
+subtitle.es: Op. 44 n.º 2 · Aria
+composer: Joseph Bodin de Boismortier
+collection: Sonatas
+about: Affettuoso: with feeling. The same tender tune comes back after each new idea, here written out as it is played. Low notes jump to high ones: do not press, let the air carry them. The last time, almost a whisper.
+about.es: Affettuoso: con sentimiento. La misma melodía tierna vuelve después de cada idea nueva, y aquí está escrita tal como se toca. De las notas graves se salta a las agudas: no aprietes, deja que las lleve el aire. La última vez, casi un susurro.
+rights: Work in the public domain. Flute and bass, corrected with the print of 1733, from the edition by Richard Shann (denemo.org), licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0: not to be sold). Our own keyboard part, worked out from the composer’s figures, and our own recording, under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 3
+bpm: 96
+beat: 0.5
+key: B minor
+colours: #3b2340 #a86f8f #f6dcc4
+mood: petals
+with: Piano, Cellos

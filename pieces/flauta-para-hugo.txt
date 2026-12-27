@@ -1,0 +1,16 @@
+title: Flute for Hugo
+title.es: Flauta para Hugo
+subtitle: Waltz
+subtitle.es: Vals
+composer: José Amuedo
+collection: Repertoire
+about: A waltz written for solo flute. At the end it changes to four-four: don’t get caught out.
+about.es: Un vals escrito para flauta sola. Al final cambia a cuatro por cuatro: que no te pille.
+rights: Work by José Amuedo, under the CC BY-SA licence.
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 120
+beat: 1
+key: C major
+colours: #0f3d4c #3aa0a0 #ffe2a8
+mood: fireflies

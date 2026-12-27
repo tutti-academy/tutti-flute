@@ -1,0 +1,17 @@
+title: Fantasia No. 9
+title.es: Fantasía n.º 9
+subtitle: E major · Grave and Vivace
+subtitle.es: Mi mayor · Grave y Vivace
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: Four broad bars that stay hanging on a trill, and then a merry dance with both its repeats. The dance is the easiest part of this fantasia and a good way to get used to E major.
+about.es: Cuatro compases anchos que se quedan colgados de un trino y, después, una danza alegre con sus dos repeticiones. La danza es lo más fácil de esta fantasía y una buena manera de acostumbrarse a Mi mayor.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 66
+beat: 1
+key: E major
+colours: #123a3a #58a08a #fbe7c6
+mood: stars

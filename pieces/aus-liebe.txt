@@ -1,0 +1,18 @@
+title: Aus Liebe
+title.es: Aus Liebe
+subtitle: St Matthew Passion, No. 49
+subtitle.es: Pasión según san Mateo, n.º 49
+composer: Johann Sebastian Bach
+collection: Repertoire
+about: One of the most beautiful arias with flute ever written. Very long phrases over an accompaniment that barely touches the ground.
+about.es: Una de las arias con flauta más hermosas que existen. Frases larguísimas sobre un acompañamiento que apenas pisa.
+rights: Work in the public domain. Transcribed by Mike Magatagan.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 48
+beat: 1
+key: A minor
+colours: #1c2b3a #5f8191 #f6e7c8
+mood: fireflies
+with: Harp

@@ -1,0 +1,18 @@
+title: Sonata in G
+title.es: Sonata en Sol
+subtitle: Op. 12 No. 3 · Allegro
+subtitle.es: Op. 12 n.º 3 · Allegro
+composer: Robert Valentine
+collection: Sonatas
+about: A country gigue to finish, with its repeats. Two swings in a bar, each of a crotchet and a quaver or of three equal quavers: lean a little on the first note and let the rest skip.
+about.es: Una giga campesina para terminar, con sus repeticiones. Dos balanceos por compás, cada uno de una negra y una corchea o de tres corcheas iguales: apóyate un poco en la primera nota y deja que las demás salten.
+rights: Work in the public domain. Flute and bass from the edition by Richard Shann (denemo.org), licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Our own keyboard part, worked out from the composer’s figures, and our own recording, under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 78
+beat: 1.5
+key: G major
+colours: #2c4a2e #a3b86c #fff3cf
+mood: petals
+with: Piano, Bassoon

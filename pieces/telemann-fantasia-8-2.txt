@@ -1,0 +1,17 @@
+title: Fantasia No. 8
+title.es: Fantasía n.º 8
+subtitle: E minor · Spirituoso
+subtitle.es: Mi menor · Spirituoso
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: A gigue, always in threes. The first two notes, short and firm, announce the theme each time it returns. Decide beforehand where you will breathe.
+about.es: Una giga, siempre de tres en tres. Las dos primeras notas, cortas y firmes, anuncian el tema cada vez que vuelve. Decide de antemano dónde respiras.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 80
+beat: 1.5
+key: E minor
+colours: #132f3a #4f93a0 #f6e6c2
+mood: fireflies

@@ -1,0 +1,17 @@
+title: Fantasia No. 3
+title.es: Fantasía n.º 3
+subtitle: B minor · Largo and Vivace
+subtitle.es: Si menor · Largo y Vivace
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: Two slow bars ask a question and the Vivace runs off with the answer; in the middle it all happens again. In the fast part, the notes that open each group make two voices: let both be heard.
+about.es: Dos compases lentos hacen una pregunta y el Vivace sale corriendo con la respuesta; a la mitad todo ocurre otra vez. En lo rápido, las notas que abren cada grupo forman dos voces: que se oigan las dos.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 46
+beat: 1
+key: B minor
+colours: #1b2338 #6d7fb0 #f7dcc8
+mood: snow

@@ -1,0 +1,1277 @@
+{
+  "name": "Aurelia",
+  "says": "A clear sound, short exercises and music worth playing.",
+  "voice": {
+    "who": "woman"
+  },
+  "instrument": {
+    "id": "flute",
+    "name": "Flute",
+    "title": "Transverse flute",
+    "transpose": 0,
+    "low": 60,
+    "high": 93,
+    "fingerings": [
+      {
+        "notes": [70, 82],
+        "names": ["thumb", "1 + 1", "lever"]
+      },
+      {
+        "notes": [66, 78, 90],
+        "names": ["ring finger", "middle finger"]
+      }
+    ],
+    "tones": [
+      {
+        "midi": 61.87,
+        "at": 0.2,
+        "loop": [1.18921, 1.99],
+        "atk": 0.1076
+      },
+      {
+        "midi": 68.94,
+        "at": 2.32,
+        "loop": [1.24145, 2.2],
+        "atk": 0.0865
+      },
+      {
+        "midi": 74.05,
+        "at": 4.65,
+        "loop": [1.71134, 3.12],
+        "atk": 0.0485
+      },
+      {
+        "midi": 80.27,
+        "at": 7.9,
+        "loop": [2.43893, 3.24],
+        "atk": 0.0405
+      },
+      {
+        "midi": 86.35,
+        "at": 11.27,
+        "loop": [1.44333, 2.6],
+        "atk": 0.0506
+      },
+      {
+        "midi": 93.48,
+        "at": 14,
+        "loop": [0.80884, 1.88],
+        "atk": 0.0322
+      }
+    ]
+  },
+  "rules": {
+    "share": {
+      "sound": 1,
+      "technique": 1.4,
+      "study": 2.2,
+      "work": 3.6,
+      "friend": 1.4
+    },
+    "room": {
+      "sound": 0,
+      "technique": 15,
+      "study": 25,
+      "work": 0,
+      "friend": 15
+    },
+    "clean": 0.9,
+    "cleanStudy": 0.8,
+    "enough": 0.6,
+    "times": 3,
+    "slowest": 0.5,
+    "tasks": 2,
+    "handed": 60
+  },
+  "words": {
+    "introduce": [
+      "Hello, {0}. I am {1}, and I would like to be your teacher: I would prepare your classes, listen to you and set you homework. How long do you usually have to play?"
+    ],
+    "level": ["Hello, {0}! I am {1}. How far have you got with the flute? Do not be modest, nor brave: I will adjust it as we go."],
+    "ear": ["May I listen to you? That way I can tell you which notes did not come out."],
+    "begin": [
+      "Each day I will have a class of {0} minutes ready: I listen to you, tell you what to repeat and set you homework. And the library is yours. Shall we begin?"
+    ],
+    "first": ["This is your place: a class made for you every day. Shall we begin?"],
+    "empty": ["There is nothing here to prepare a class with yet. Look in the library."],
+    "over": ["That is all for today."],
+    "rest": ["What you have practised settles while you sleep. See you tomorrow."],
+    "tasks": ["I leave you some homework. See you tomorrow."],
+    "one": ["Only one thing left."],
+    "left": ["There are {0} things left."],
+    "now": ["Now, “{0}”."],
+    "handed": ["Homework done: well done."],
+    "owed": ["Your homework is still there: five minutes, and we get it out of the way."],
+    "then": ["Then, the class."],
+    "unit": ["Today we begin something new: {0}."],
+    "last": ["Last time you played “{0}”."],
+    "back": ["Good to hear you."],
+    "calm": ["Let us begin calmly."],
+    "end": ["From here on I choose for you among all there is in the library."],
+    "sound": ["We begin with the sound."],
+    "technique": ["Now, the fingers."],
+    "study": ["Time for the study."],
+    "work": ["And now, the work."],
+    "friend": ["And something you already know, to enjoy it."],
+    "bar": ["Bar {0} put up a fight last time: look at it before you begin."],
+    "bars": ["Bars {0} to {1} put up a fight last time: look at them before you begin."],
+    "signs": ["Look at the key signature before you begin: {0}."],
+    "top": ["The highest note is {0}, in bar {1}: have the air ready for it."],
+    "low": ["In bar {1} you go down to {0}: slow air, and do not push."],
+    "breath": ["From bar {1} on there are {0} seconds without a rest: decide now where you will breathe."],
+    "fast": ["Where it runs is bar {0}: choose the speed for that one, and not for the first."],
+    "good": ["Very good: that is how it goes."],
+    "on": ["We go on."],
+    "enough": ["Enough of this for today: tomorrow it will come out better."],
+    "given": ["It goes into your homework."],
+    "only": ["It gets stuck in bar {0}. Only that one, at {1}%, round and round until it comes out."],
+    "some": ["It gets stuck between bars {0} and {1}. Only those, at {2}%, round and round until they come out."],
+    "faster": ["Clean. Now a touch faster: at {0}%."],
+    "same": ["Nearly there. Once more, just the same, and listen to yourself."],
+    "slower": ["Too much at once. Slower, at {0}%, and let the notes come."],
+    "neat": ["Even and calm. Tomorrow, in another key."],
+    "again": ["Slower, and only one thing in mind: that all the notes are alike."],
+    "learnt": ["This one is yours now. I will bring it back in a few days, so that it stays."],
+    "clean": ["Clean. When it comes out twice in a row, we go up a little."],
+    "quick": ["Clean and at speed. One more day like that and you have learnt it."],
+    "slips": ["Nearly there. Look where the slips are: they are usually always in the same place."],
+    "nearly": ["Nearly there. Do not repeat it whole: go to the bar that failed."],
+    "lost": ["Too much at once. Take four bars, slowly, and forget the rest for today."]
+  },
+  "course": [
+    {
+      "id": "first-notes",
+      "level": 1,
+      "title": "The first five notes",
+      "aim": "You play from G to D with a steady sound, and start each note with the tongue.",
+      "listen": "Listen to the end of each note: it should stop, not fall.",
+      "sound": ["x.long.G.major.5.tongued"],
+      "technique": ["x.scale.G.major.5.tongued", "x.scale.G.major.5.legato"],
+      "studies": [],
+      "works": ["tres-notas", "cucu", "abejita", "adios-invierno"]
+    },
+    {
+      "id": "b-flat",
+      "level": 1,
+      "title": "B flat and low F",
+      "aim": "You play in F major, with a B flat as clear as the notes next to it.",
+      "listen": "Listen whether B flat comes out as open as A, or a little covered.",
+      "sound": ["x.long.F.major.5.tongued"],
+      "technique": ["x.scale.F.major.5.tongued", "x.scale.F.major.5.slur2"],
+      "studies": [],
+      "works": ["hansel-gretel", "atardecer", "cuco-burro", "fuente-clara"]
+    },
+    {
+      "id": "the-break",
+      "level": 1,
+      "title": "From C to D: the break",
+      "aim": "You go from C to D and back without a bump, although nearly every finger moves.",
+      "listen": "Listen between C and D: there should be no third note in the middle.",
+      "sound": ["x.long.A.major.5.tongued", "x.semitones.G.chromatic.5.legato"],
+      "technique": ["x.scale.C.major.5.tongued", "x.scale.C.major.5.slur2", "x.scale.A.minor.5.legato"],
+      "studies": [],
+      "works": ["estrellita", "pajarito", "lavanda"]
+    },
+    {
+      "id": "low-d",
+      "level": 1,
+      "title": "Down to low E and D",
+      "aim": "You go down to low D without the sound fading on the way.",
+      "listen": "Listen to low E and low D: they should be wide and calm, never blown harder.",
+      "sound": ["x.long.D.major.1.tongued"],
+      "technique": ["x.scale.D.major.1.tongued", "x.scale.D.major.1.legato"],
+      "studies": [],
+      "works": ["claro-de-luna", "ye-banks", "arirang", "oda-alegria", "hejo"]
+    },
+    {
+      "id": "one-octave",
+      "level": 2,
+      "title": "From one G to the next",
+      "aim": "You jump from one G to the next with the air, and the high one is not louder than the low one.",
+      "listen": "Listen to the high G just as it begins: is it there at once, or does the low one sound first?",
+      "sound": ["x.long.G.major.1.tongued"],
+      "technique": ["x.scale.G.major.1.tongued", "x.scale.G.major.1.legato", "x.arpeggio.G.major.1.tongued"],
+      "studies": ["notas-largas"],
+      "works": ["largo-nuevo-mundo", "nana-brahms", "agur-jaunak", "amazing-grace"],
+      "duet": "boismortier-op11-2-5"
+    },
+    {
+      "id": "above-the-stave",
+      "level": 2,
+      "title": "Above the stave: A, B and C",
+      "aim": "You reach high B and C with fast air and loose lips.",
+      "listen": "Listen to the highest note of each phrase: it should sing, not whistle.",
+      "sound": ["x.long.A.minor.1.tongued"],
+      "technique": ["x.scale.A.minor.1.legato", "x.threes.G.major.1.tongued", "x.broken.G.major.1.slur3"],
+      "studies": ["gariboldi-30-1"],
+      "works": ["planxty-irwin", "varmland", "londonderry"],
+      "duet": "boismortier-op11-1-5"
+    },
+    {
+      "id": "long-phrases",
+      "level": 2,
+      "title": "Long phrases, few breaths",
+      "aim": "You decide where to breathe before you start, and reach the end of the phrase with air to spare.",
+      "listen": "Listen to the last note of each phrase: it tells you whether you shared out the air well.",
+      "sound": ["x.swell.G.major.1.tongued"],
+      "technique": ["x.scale.G.pentatonic.1.legato", "x.fours.G.major.1.legato"],
+      "studies": ["gariboldi-30-3"],
+      "works": ["si-amas-belleza", "acorde-perdido", "aloha-oe", "nana-arroyo", "hector"],
+      "duet": "boismortier-op11-6-7"
+    },
+    {
+      "id": "six-eight",
+      "level": 2,
+      "title": "Six-eight, and D major",
+      "aim": "You feel two beats in each bar of six quavers, and you play F sharp and C sharp without thinking.",
+      "listen": "Listen to the third quaver of each group: it should be light, and never late.",
+      "sound": ["x.swell.D.major.1.tongued"],
+      "technique": ["x.arpeggio.D.major.1.legato", "x.broken.D.major.1.tongued", "x.threes.D.major.1.slur3"],
+      "studies": ["gariboldi-30-8"],
+      "works": ["nana-cornelius", "flores-primavera", "pastoral-haydn"],
+      "duet": "devienne-duos-1-3"
+    },
+    {
+      "id": "dotted-notes",
+      "level": 2,
+      "title": "Dotted notes and upbeats",
+      "aim": "You give the dot its full length, and the short note belongs to the one that follows.",
+      "listen": "Listen to the short note after the dot: is it really short, or has it turned into a triplet?",
+      "sound": ["x.swell.F.major.1.tongued"],
+      "technique": ["x.scale.F.major.1.slur2", "x.arpeggio.F.major.1.legato", "x.turns.D.major.1.tongued", "x.thirds.G.major.1.tongued"],
+      "studies": ["gariboldi-30-12"],
+      "works": ["trucha", "santa-lucia", "scotland-brave"],
+      "duet": "boismortier-op11-5-4"
+    },
+    {
+      "id": "minor",
+      "level": 2,
+      "title": "E minor and its D sharp",
+      "aim": "You hear at once whether a tune is in minor, and you know when the seventh note goes up.",
+      "listen": "Listen to D sharp: it wants to go up to E, so let it lean that way.",
+      "sound": ["x.long.E.minor.1.tongued"],
+      "technique": ["x.scale.E.harmonic.1.tongued", "x.arpeggio.E.minor.1.slur2", "x.scale.D.melodic.1.legato"],
+      "studies": ["gariboldi-30-21"],
+      "works": ["golondrinas-brahms", "stella-splendens", "agujero-muro"],
+      "duet": "devienne-duos-2-2"
+    },
+    {
+      "id": "two-flats",
+      "level": 2,
+      "title": "Two flats: E flat joins in",
+      "aim": "You play in B flat major and in G minor, and E flat no longer takes you by surprise.",
+      "listen": "Listen to middle E flat: if it sounds stuffy, the left first finger has not lifted.",
+      "sound": ["x.long.G.minor.1.tongued"],
+      "technique": ["x.scale.G.minor.1.slur2", "x.arpeggio.G.minor.1.legato", "x.scale.Eb.major.1.legato"],
+      "studies": ["gariboldi-30-9"],
+      "works": ["saludo-manana", "korobushka", "lorelei"],
+      "duet": "boismortier-op17-6-6"
+    },
+    {
+      "id": "slurs-and-tongue",
+      "level": 3,
+      "title": "Slurred or tongued",
+      "aim": "You play the slurs exactly as they are written, and you can choose good ones when there are none.",
+      "listen": "Listen to the last note under each slur: it should be light, but not cut short.",
+      "sound": ["x.semitones.D.chromatic.1.legato"],
+      "technique": ["x.scale.C.major.1.legato", "x.turns.G.major.1.two2", "x.turns.G.major.1.all"],
+      "studies": ["gariboldi-30-4", "gariboldi-30-11", "gariboldi-30-16"],
+      "works": ["jesus-alegria", "gluck-orphee-1", "cancion-pastor"],
+      "duet": "devienne-duos-1-1"
+    },
+    {
+      "id": "low-c",
+      "level": 3,
+      "title": "The very bottom: low C",
+      "aim": "You go down to low C and it speaks at once, softly too.",
+      "listen": "Listen to the start of low C: if it takes a moment to come, use slower air, not more of it.",
+      "sound": ["x.long.C.major.2.tongued"],
+      "technique": ["x.scale.C.major.2.tongued", "x.arpeggio.C.dom7.1.tongued", "x.scale.E.minor.1.slur2"],
+      "studies": ["gariboldi-30-10"],
+      "works": ["boda-mairi", "fado-coimbra", "je-te-veux"]
+    },
+    {
+      "id": "singing-line",
+      "level": 3,
+      "title": "Singing like a voice",
+      "aim": "You play a song so that one can almost understand the words.",
+      "listen": "Listen to the repeated notes: a singer would never give two of them the same weight.",
+      "sound": ["x.swell.C.major.1.tongued"],
+      "technique": ["x.arpeggio.Eb.major.1.legato", "x.scale.Bb.major.1.legato", "x.fives.G.major.1.legato"],
+      "studies": ["gariboldi-30-6"],
+      "works": ["eres-el-reposo", "a-la-musica", "suenos-wagner", "no-guardo-rencor"],
+      "duet": "devienne-duos-5-2"
+    },
+    {
+      "id": "triplets",
+      "level": 3,
+      "title": "Three against two",
+      "aim": "You change from two notes in a beat to three and back without the beat moving.",
+      "listen": "Listen to the second note of each triplet: it is the one that always runs.",
+      "sound": ["x.swell.D.minor.1.tongued"],
+      "technique": ["x.threes.D.melodic.1.slur3", "x.broken.D.minor.1.slur3", "x.scale.D.harmonic.1.legato"],
+      "studies": ["gariboldi-30-23"],
+      "works": ["tras-un-sueno", "serenata-schubert", "cancion-mayo"]
+    },
+    {
+      "id": "up-to-high-e",
+      "level": 3,
+      "title": "The third octave: D, E flat and E",
+      "aim": "You go through high D up to E without squeezing, and come back down just as easily.",
+      "listen": "Listen to high E: if it is hard or cracks, there is too much lip and too little air.",
+      "sound": ["x.octaves.G.major.5.legato", "x.long.G.major.2.tongued"],
+      "technique": ["x.scale.E.minor.2.legato", "x.thirds.C.major.1.slur2", "x.arpeggio.E.minor.2.legato"],
+      "studies": ["gariboldi-131-4", "gariboldi-30-5", "gariboldi-131-1"],
+      "works": ["koehler-op30-3", "nielsen-taagen", "greensleeves"],
+      "duet": "koehler-andante"
+    },
+    {
+      "id": "off-the-beat",
+      "level": 3,
+      "title": "Off the beat",
+      "aim": "You place the notes that fall between the beats, with the foot quiet and sure below.",
+      "listen": "Listen to the silence on the beat: it has to be as exact as a note.",
+      "sound": ["x.semitones.G.chromatic.1.legato"],
+      "technique": ["x.scale.G.blues.1.tongued", "x.turns.G.major.1.off", "x.arpeggio.G.dom7.1.off"],
+      "studies": ["gariboldi-131-3", "gariboldi-30-26"],
+      "works": ["trigueira", "when-the-saints", "diva-imperio", "escalera-swing"]
+    },
+    {
+      "id": "baroque-ornaments",
+      "level": 3,
+      "title": "Trills and leaning notes",
+      "aim": "You begin a baroque trill from the note above, and lean on the appoggiaturas before you let them go.",
+      "listen": "Listen to the first note of the trill: it clashes with the bass, and that is the beauty of it.",
+      "sound": ["x.semitones.C.chromatic.1.legato"],
+      "technique": ["x.turns.Bb.major.1.legato", "x.turns.D.minor.1.legato", "x.scale.G.melodic.1.slur2"],
+      "studies": ["gariboldi-30-14"],
+      "works": ["philidor-re-1", "valentine-12-3-3", "haendel-do-1", "boismortier-44-2-3"],
+      "duet": "barre-suite-5-3"
+    },
+    {
+      "id": "a-minor",
+      "level": 3,
+      "title": "A minor and its G sharp",
+      "aim": "You go through F and G sharp with calm fingers, and play a slow and a quick movement of the same sonata.",
+      "listen": "Listen to the step from F to G sharp: it is wide, but it must not sound like a jump.",
+      "sound": ["x.swell.A.minor.1.tongued"],
+      "technique": ["x.scale.A.harmonic.1.legato", "x.scale.A.melodic.1.legato", "x.arpeggio.E.dom7.1.legato"],
+      "studies": ["gariboldi-30-17", "gariboldi-131-19"],
+      "works": ["marcello-2-10-3", "haendel-do-3", "marcello-2-10-1", "para-elisa", "marcello-2-10-4"],
+      "duet": "devienne-duos-1-2"
+    },
+    {
+      "id": "dance-steps",
+      "level": 3,
+      "title": "Minuets and jigs",
+      "aim": "You make the first beat dance and let the others go, each dance with its own step.",
+      "listen": "Listen to the bar as a whole: if every beat weighs the same, nobody will dance.",
+      "sound": ["x.semitones.E.chromatic.1.legato"],
+      "technique": ["x.thirds.G.major.1.staccato", "x.broken.C.major.1.two1", "x.arpeggio.C.major.1.tongued"],
+      "studies": ["gariboldi-30-7"],
+      "works": ["minueto-sol", "musica-acuatica", "valentine-12-3-4", "haendel-do-5"],
+      "duet": "boismortier-op17-6-4"
+    },
+    {
+      "id": "playing-alone",
+      "level": 3,
+      "title": "Playing alone",
+      "aim": "You hold a whole piece on your own: the pulse, the harmony and the silences are yours.",
+      "listen": "Listen to the pulse during the long notes: nobody else is going to keep it for you.",
+      "sound": ["x.octaves.D.minor.1.legato"],
+      "technique": ["x.fours.C.major.1.one3", "x.sixths.D.minor.1.tongued", "x.fourths.G.harmonic.1.tongued"],
+      "studies": ["gariboldi-131-6", "kohler-33-1-1", "gariboldi-30-19"],
+      "works": ["flauta-para-hugo", "telemann-fantasia-6-3", "telemann-fantasia-5-3"]
+    },
+    {
+      "id": "trills-in-time",
+      "level": 4,
+      "title": "Trills that keep time",
+      "aim": "You play short trills in a quick movement without losing the beat.",
+      "listen": "Listen to the note after the trill: if it is late, the trill had one turn too many.",
+      "sound": ["x.semitones.Bb.chromatic.1.legato"],
+      "technique": ["x.turns.D.major.2.legato", "x.scale.E.harmonic.2.one3", "x.scale.D.minor.2.tongued"],
+      "studies": ["gariboldi-131-15", "gariboldi-131-20"],
+      "works": ["philidor-re-3", "philidor-re-2", "valentine-12-5-4"],
+      "duet": "barre-suite-5-4"
+    },
+    {
+      "id": "two-sharps",
+      "level": 4,
+      "title": "Two sharps: D major and B minor",
+      "aim": "You play in D major and in B minor through two octaves, and A sharp has its place in your hand.",
+      "listen": "Listen to A sharp before B: it should pull upwards without being out of tune.",
+      "sound": ["x.octaves.D.major.1.legato"],
+      "technique": ["x.scale.D.major.2.three1", "x.scale.B.melodic.1.legato", "x.arpeggio.B.minor.1.legato", "x.broken.D.major.2.two1"],
+      "studies": ["gariboldi-131-7", "gariboldi-30-22", "gariboldi-131-8"],
+      "works": ["boismortier-44-2-4", "rey-montana", "boismortier-44-2-1"],
+      "duet": "devienne-duos-3-1"
+    },
+    {
+      "id": "two-voices",
+      "level": 4,
+      "title": "Two voices in one flute",
+      "aim": "You make the listener hear a bass and a melody where there is only one line.",
+      "listen": "Listen to the low notes one after another, as if someone else were playing them.",
+      "sound": ["x.octaves.E.minor.1.legato"],
+      "technique": ["x.sixths.F.major.1.slur2", "x.fourths.E.melodic.2.three1", "x.arpeggio.D.dim7.1.legato"],
+      "studies": ["andersen-41-3", "andersen-41-11"],
+      "works": ["bach-partita-3", "fuga-mi-menor", "telemann-fantasia-6-1", "telemann-fantasia-8-3"],
+      "duet": "telemann-canon-1-3"
+    },
+    {
+      "id": "many-sharps",
+      "level": 4,
+      "title": "Three sharps and more",
+      "aim": "You play in A and in E major, and the key signature stops being something to count.",
+      "listen": "Listen to G sharp and D sharp: the hand is ready for them before the note comes, or it is too late.",
+      "sound": ["x.octaves.E.major.1.legato"],
+      "technique": ["x.scale.A.major.2.slur2", "x.scale.E.major.2.slur2", "x.arpeggio.A.major.2.legato", "x.scale.B.major.1.legato"],
+      "studies": ["gariboldi-131-11", "andersen-41-8", "gariboldi-30-27"],
+      "works": ["ave-maria", "sonata-la-1", "telemann-fantasia-9-1", "fuga-fa-sostenido", "la-manana"],
+      "duet": "devienne-duos-4-1"
+    },
+    {
+      "id": "the-top",
+      "level": 4,
+      "title": "Singing in the high notes",
+      "aim": "You sing from high F up to A and B, and you can also do it softly.",
+      "listen": "Listen to the colour of the high notes: they should be the same voice, only higher.",
+      "sound": ["x.octaves.G.major.1.legato", "x.swell.G.major.2.tongued"],
+      "technique": ["x.scale.G.major.3.tongued", "x.arpeggio.A.minor.2.legato", "x.scale.D.major.3.legato"],
+      "studies": ["gariboldi-131-10", "gariboldi-30-24", "gariboldi-30-18"],
+      "works": ["lago-cisnes", "silva-serata", "massenet-meditation", "silva-amor-perdido"],
+      "duet": "koehler-cancion-alemana"
+    },
+    {
+      "id": "slow-movements",
+      "level": 4,
+      "title": "The great slow movements",
+      "aim": "You keep a slow melody alive from its first note to its last, with nothing to hide behind.",
+      "listen": "Listen to the long notes: each one should be going somewhere, even when nothing moves.",
+      "sound": ["x.swell.C.major.2.tongued"],
+      "technique": ["x.scale.C.major.2.legato", "x.fives.D.major.2.legato", "x.arpeggio.D.minor.2.legato"],
+      "studies": ["gariboldi-131-13", "gariboldi-30-29"],
+      "works": ["concierto-sol-2", "mozart-andante", "aus-liebe", "gluck-orphee-2", "koehler-op30-2"],
+      "duet": "koehler-lamentoso"
+    },
+    {
+      "id": "dance-tunes",
+      "level": 4,
+      "title": "Quick dances without a rest",
+      "aim": "You play a jig or a hornpipe up to speed and still have air at the end.",
+      "listen": "Listen to the pulse and not to the notes: the quavers should roll by themselves.",
+      "sound": ["x.long.D.major.2.tongued"],
+      "technique": ["x.broken.G.major.2.tongued", "x.fours.D.major.2.tongued", "x.thirds.G.major.2.slur2"],
+      "studies": ["kohler-33-1-4", "gariboldi-30-20", "gariboldi-131-16"],
+      "works": ["pelirrojo", "alondra-manana", "hornpipe-marinero", "lavandera", "staten-island"],
+      "duet": "chopin-mazurca-duo"
+    },
+    {
+      "id": "light-staccato",
+      "level": 4,
+      "title": "A light staccato",
+      "aim": "You play short notes that ring, at any height, with the air never stopping behind them.",
+      "listen": "Listen to how each note ends: a small bell, not a dry knock.",
+      "sound": ["x.octaves.C.major.1.legato"],
+      "technique": ["x.scale.F.major.2.staccato", "x.turns.G.major.2.staccato", "x.arpeggio.C.major.2.staccato"],
+      "studies": ["gariboldi-131-14", "gariboldi-30-28", "andersen-41-2"],
+      "works": ["bizet-arlesienne", "habanera-viardot", "marcello-2-10-2", "haendel-do-4"],
+      "duet": "mozart-non-piu-andrai"
+    },
+    {
+      "id": "french-sound",
+      "level": 4,
+      "title": "The French sound",
+      "aim": "You change the colour of the sound without changing how loud it is, above all in the low notes.",
+      "listen": "Listen to the vowel inside the sound: first “ah”, then “oh”, then “oo”.",
+      "sound": ["x.swell.Eb.major.2.tongued"],
+      "technique": ["x.scale.Eb.major.2.slur2", "x.arpeggio.Eb.major.2.legato", "x.scale.G.melodic.2.legato", "x.scale.D.whole.1.legato"],
+      "studies": ["gariboldi-30-15", "andersen-41-15"],
+      "works": ["bizet-carmen", "faure-sicilienne", "gaubert-madrigal"]
+    },
+    {
+      "id": "double-tongue",
+      "level": 5,
+      "title": "Double tongue: t-k",
+      "aim": "You use “t-k” where a single tongue would arrive late, and nobody can tell which one it is.",
+      "listen": "Listen to the “k”: play a bar with nothing else, and make it sound like the “t”.",
+      "sound": ["x.long.F.major.2.tongued"],
+      "technique": ["x.turns.F.major.1.double", "x.turns.C.major.1.double", "x.turns.D.major.2.double"],
+      "studies": ["kohler-33-1-9", "andersen-41-16"],
+      "works": ["drowsy-maggie", "concierto-carolan", "pequenos-cisnes", "cosecha", "haste-wedding"]
+    },
+    {
+      "id": "bach-in-company",
+      "level": 5,
+      "title": "Bach, one voice among others",
+      "aim": "You keep your line going for pages, and you know when the tune is yours and when it is not.",
+      "listen": "Listen to the other parts: when they have the tune, give way without losing your sound.",
+      "sound": ["x.swell.G.minor.2.tongued"],
+      "technique": ["x.arpeggio.G.dim7.2.legato", "x.fours.A.major.2.one3", "x.scale.G.major.2.off"],
+      "studies": ["andersen-41-14", "kohler-33-1-10"],
+      "works": ["fuga-sol-menor", "concierto-sol-1", "concierto-sol-3"],
+      "duet": "telemann-canon-4-1"
+    },
+    {
+      "id": "alone-with-bach",
+      "level": 5,
+      "title": "Alone on a stage",
+      "aim": "You carry a great work for flute alone, and find in it where to breathe and where to wait.",
+      "listen": "Listen to where the harmony rests: that is where the breaths are, not where the air runs out.",
+      "sound": ["x.octaves.A.minor.1.legato"],
+      "technique": ["x.arpeggio.A.minor.3.legato", "x.scale.A.melodic.2.legato", "x.sixths.D.major.2.slur2"],
+      "studies": ["andersen-41-12", "kohler-33-2-4"],
+      "works": ["telemann-fantasia-12-1", "bach-partita-4", "bach-partita-1", "quantz-capricho"]
+    },
+    {
+      "id": "rubato",
+      "level": 5,
+      "title": "Stealing time and giving it back",
+      "aim": "You bend the time for the sake of the melody and still arrive together with the piano.",
+      "listen": "Listen to the bass of the piano: it walks steadily, and only you go early or late.",
+      "sound": ["x.octaves.Eb.major.1.legato"],
+      "technique": ["x.scale.Ab.major.2.legato", "x.arpeggio.Ab.major.3.legato", "x.scale.C.melodic.3.slur2"],
+      "studies": ["kohler-33-2-3", "kohler-33-2-10", "andersen-41-17"],
+      "works": ["chopin-nocturno", "vals-adios", "silva-sonho"]
+    },
+    {
+      "id": "whole-flute",
+      "level": 5,
+      "title": "The flute from end to end",
+      "aim": "You go from the bottom to the top at full speed, and there is no corner of the flute left to fear.",
+      "listen": "Listen to the joins between the octaves: the public should not notice that there are any.",
+      "sound": ["x.octaves.B.minor.1.legato"],
+      "technique": ["x.scale.C.major.3.legato", "x.scale.C.chromatic.3.legato", "x.scale.Fs.harmonic.3.legato", "x.turns.G.major.2.all"],
+      "studies": ["andersen-41-10", "andersen-41-7", "kohler-33-2-12"],
+      "works": ["sonata-la-2", "silva-primeiro-amor", "sonata-la-4"]
+    }
+  ],
+  "notes": {
+    "tres-notas": "The whole notes in bars 6 and 10 last four beats: count them all, and only then breathe.",
+    "cucu": "The cuckoo of bars 5 and 6 is short: two notes, and a whole beat of silence.",
+    "abejita": "In bars 9 to 12 the quavers fly on without a rest: breathe before bar 9.",
+    "adios-invierno": "Bars 10 and 12 are twins, one step apart: the pair of quavers is equally calm in both.",
+    "hansel-gretel": "The B flat of bar 14 lasts two beats: it is the place to check its sound.",
+    "atardecer": "From bar 17 there are four bars of low F: each one starts again as calm as the first.",
+    "cuco-burro": "In bar 6 the cuckoo leaves a hole before the last B flat: the silence is part of the joke.",
+    "fuente-clara": "The two semiquavers in bars 14 and 15 are only a passing sigh: do not hurry towards them.",
+    "estrellita": "Bar 3 jumps over the break, from G to D. If the high G of bar 25 does not come yet, stay on the low one.",
+    "pajarito": "Bar 7 ends on E and bar 8 falls on D: the left first finger is down for E and up for D.",
+    "lavanda": "In bar 7 the tune climbs a sixth, from G to E: the air gets there before the fingers do.",
+    "hejo": "Bars 9 and 10 repeat the same E over and over: the tongue taps, and the air never stops.",
+    "claro-de-luna": "Bars 13 and 14 walk down to low D: open the lips a little more with every step.",
+    "ye-banks": "Bar 10 goes down to low D and bar 11 climbs out of it: take the breath before, not there.",
+    "arirang": "The D of bar 13 is the top of the song, and it lasts the whole bar: give it time to open.",
+    "oda-alegria": "Bar 14 falls from A to low D: hold it for its two beats, and then the theme comes home.",
+    "notas-largas": "From bar 19 you go below G: slower air, and the same colour as in the notes above.",
+    "largo-nuevo-mundo": "Bars 11 and 15 go up to the high G: get there with the air, and do not make it louder.",
+    "nana-brahms": "Bar 12 whispers two low Gs and bar 13 opens an octave above: keep it a lullaby.",
+    "agur-jaunak": "Everything grows towards the high G in bar 26: until then, keep something back.",
+    "amazing-grace": "The D of bar 11 goes on into bar 12: it is the top of the verse, so let it grow.",
+    "gariboldi-30-1": "In bar 27 G drops to the G an octave below: the low one should sound as full as the high.",
+    "planxty-irwin": "Bars 21, 23 and 25 start on G, A and B: one climb in three steps, so save the best for the last.",
+    "varmland": "The G sharp in bar 4 goes straight to B: lean on it a little, it is what gives the song its colour.",
+    "londonderry": "The top of the tune is the B in bar 15: save the best air of the whole song for it.",
+    "gariboldi-30-3": "The breath in bar 14 is for the low D that follows: take it calmly, without raising the shoulders.",
+    "si-amas-belleza": "The song knocks three times on G in bar 3 and opens on the C of bar 4: sing towards it.",
+    "acorde-perdido": "The repeated Gs of bars 10 to 12 are somebody speaking: never two of them alike.",
+    "aloha-oe": "In bar 8 a G sharp slips in on the way back to A: lean on it a little.",
+    "nana-arroyo": "The A flat in bar 20 darkens the tune for a single beat: give it another colour.",
+    "hector": "Bars 38 and 46 both go up to G: make the second one different from the first.",
+    "gariboldi-30-8": "After so much legato, bars 44 and 45 are staccato: change the tongue, not the pulse.",
+    "nana-cornelius": "Bar 12 ends low, on E and D: keep air for the last word of the lullaby.",
+    "flores-primavera": "The C sharp in bar 11 lights up the phrase for a moment: go through it towards the D.",
+    "pastoral-haydn": "From bar 29 there are rests between the quavers: each one is short, but it still has a sound of its own.",
+    "gariboldi-30-12": "Bars 11 and 12 are the echo of 9 and 10, an octave higher: softer, but not flatter.",
+    "trucha": "The trout darts in the semiquavers of bar 4: light, and without running ahead of the piano.",
+    "santa-lucia": "In bar 10 F sharp slides down to F: there is the whole sigh of the boatman’s song.",
+    "scotland-brave": "If low C does not come yet in bars 4 and 36, play it an octave higher: the march begins in the next bar.",
+    "gariboldi-30-21": "In bars 1 and 2 the chord of D minor climbs with rests in between: the pulse lives in the rests.",
+    "golondrinas-brahms": "The F natural in bar 12 is the saddest note of the song: come down to it without hurry.",
+    "stella-splendens": "C is natural in bar 9 and sharp from bar 25: that change lights up the whole song.",
+    "agujero-muro": "In bar 20 D sharp leans on E, and in bar 22 too: play it close to E, almost too high.",
+    "gariboldi-30-9": "“Delicato” in bar 17 brings an A flat: change the colour there, not only the finger.",
+    "saludo-manana": "The triplet in bar 16 fills one beat and no more: three even steps down.",
+    "korobushka": "E flat arrives in bar 20 and the music opens: say it as an answer to the first part.",
+    "lorelei": "Bar 4 is nothing but C sharp: it is the rock of the story, so do not hurry to leave it.",
+    "gariboldi-30-4": "From the low D of bar 1 to the high D of bar 4: a single line, as if there were no octaves.",
+    "gariboldi-30-11": "From bar 13 the accent is on the low note: let it ring while you climb the arpeggio.",
+    "gariboldi-30-16": "In bar 6 the last three quavers have dots under a slur: separate them with the air, gently.",
+    "jesus-alegria": "There is no rest from beginning to end: breathe after the first quaver of a group, never before it.",
+    "gluck-orphee-1": "The long crescendo of bars 25 and 26 ends on high C: start it from nearly nothing.",
+    "cancion-pastor": "Nobody has written slurs here: try bar 3 in pairs, then in one breath, and choose.",
+    "gariboldi-30-5": "In bar 5 the opening comes back an octave lower: for low C, more room in the mouth, not more air.",
+    "gariboldi-30-10": "Bar 8 rests on low C after a long way down: the breath in bar 7 is for it.",
+    "boda-mairi": "The low C in bar 11 comes from E: slide the little finger there without squeezing.",
+    "fado-coimbra": "The low C in bar 14 is only a semiquaver: the little finger must already be on its way.",
+    "je-te-veux": "The low C of bar 36 ends a long phrase and rings for four beats: arrive softly and stay.",
+    "gariboldi-30-6": "The low C sharp in bar 6 comes after a wide fall: open the throat and let it come.",
+    "eres-el-reposo": "From bar 54 the tune climbs step by step up to bar 60: grow a little in each bar, not all at once.",
+    "a-la-musica": "The second verse, from bar 23, has the same notes and other words: let the sound change too.",
+    "suenos-wagner": "From bar 42 almost every note has an accidental: play it slowly as a scale, and then as a song.",
+    "no-guardo-rencor": "The song goes up to B only once, in bar 27: everything before it is on the way there.",
+    "gariboldi-30-23": "The F sharp of bar 20 falls an octave in bar 22: the low one comes in like an echo.",
+    "tras-un-sueno": "In bar 3 the triplets come after a tie: feel the beat inside the tie, or they will come late.",
+    "serenata-schubert": "In bar 5 the piano is the guitar and you are the voice: a light triplet, and then stay on the D.",
+    "cancion-mayo": "The first triplet of bar 9 begins on a tied note: feel that third without tonguing it.",
+    "gariboldi-131-1": "When the accents come, lean on the first of the two slurred notes, and let the next ones be light.",
+    "gariboldi-131-3": "The notes held over the bar line ask for patience: let them grow until they move.",
+    "gariboldi-131-4": "The high E in bar 9 comes after a G: the lips stay where they are, and the air goes faster.",
+    "koehler-op30-3": "The E in bar 39 is the top of the piece: broaden towards it from bar 38, as “allargando” asks.",
+    "nielsen-taagen": "The five repeated Gs in bar 3 are under one slur: a soft “du” for each, as if in the mist.",
+    "greensleeves": "From bar 21 the tune is dressed in semiquavers: keep singing bars 5 to 12 underneath.",
+    "gariboldi-30-26": "In bar 1 the crotchets fall between the beats: the accents are theirs, not the foot’s.",
+    "trigueira": "In bars 25 and 26 the long note falls off the beat: lean on it, and keep the foot honest.",
+    "when-the-saints": "The F natural in bar 30 and the E flat in bar 32 are the blue notes: lean on them with pleasure.",
+    "diva-imperio": "The G sharp in bar 31 is a wink: everybody should notice it, and nobody should hear an effort.",
+    "escalera-swing": "Each flight of stairs starts a note higher, in bars 5, 7, 9, 11 and 13: let the volume climb too.",
+    "gariboldi-30-14": "The trills of bars 1 and 2 end with two small notes that lead to the A above: do not stop there.",
+    "philidor-re-1": "The rest in bar 1 is already music: breathe in it, in time, and the phrase starts by itself.",
+    "valentine-12-3-3": "The very short pairs go on the beat, quick and light: the dotted note after them is the one that sings.",
+    "haendel-do-1": "Bars 1 and 2 come again in 3 and 4: the second time softer, or with a trill of your own.",
+    "boismortier-44-2-3": "In bar 2 low E answers high G: two voices are talking, so give each one its colour.",
+    "gariboldi-30-17": "The A of bar 47 is right at the top of the flute: if it does not come yet, play it an octave lower.",
+    "gariboldi-131-19": "From bar 32 the two semiquavers only adorn the E: the E has to sound through them.",
+    "marcello-2-10-3": "In bars 10 and 11 C goes to C sharp and D to D sharp: each step hurts a little more.",
+    "haendel-do-3": "It stops on E in bar 43 without closing: leave the door open for the next movement.",
+    "marcello-2-10-1": "In bars 15 to 17 the notes without a slur go down A, G, F: let them be heard, and the rest hangs from them.",
+    "para-elisa": "In bar 3 the arpeggio starts on low C: quiet air, or it will jump the octave.",
+    "marcello-2-10-4": "From bar 7 every answer comes after a silence on the beat: feel it in the foot, not in the throat.",
+    "gariboldi-30-7": "Slur two and let go of the third: in bars 1 to 3 that is the whole dance.",
+    "minueto-sol": "The C sharp in bar 24 takes you to D, and in bar 29 the way home begins: two different rooms.",
+    "musica-acuatica": "The tie into bar 42 shifts the weight: feel the beat under it without pushing the note.",
+    "valentine-12-3-4": "In bar 13 D jumps down an octave and back: the low one is a step of the dance, not an accident.",
+    "haendel-do-5": "From bar 33 the music goes to E minor: let it grow darker, and come back to the light in bar 65.",
+    "gariboldi-131-6": "In bar 33 D minor turns into D major: the same song with the window open.",
+    "kohler-33-1-1": "The scale that falls from bar 11 meets G sharp twice: the fingers lead, and the ear checks.",
+    "gariboldi-30-19": "Bar 32 is silent: count it, and start bar 33 as if the study began again.",
+    "flauta-para-hugo": "From bar 72 the dotted figure is all slurred: mark it with the air, not with the tongue.",
+    "telemann-fantasia-6-3": "The first six bars come back in 13, 25 and 37: each time you return from somewhere else.",
+    "telemann-fantasia-5-3": "The second bar repeats the first: play it as an echo, and the whole jig has found its key.",
+    "gariboldi-131-20": "The small pair in bar 1 is a turn around F: sing it calmly, inside the slur.",
+    "philidor-re-3": "The upbeat and the long A belong together: lean on it, and let the quavers walk away from it.",
+    "philidor-re-2": "The D trilled in bar 22 is tied to the one before: start the trill without tonguing again.",
+    "valentine-12-5-4": "In bar 7 the short notes come first: on the beat, quick, and then the dotted one sings.",
+    "gariboldi-131-7": "From bar 9 to the high G of bar 12 there is one line: grow without pushing the last note.",
+    "gariboldi-30-22": "The Cs are natural from bar 11 to 21, and sharp again in 22: say so aloud before playing it.",
+    "boismortier-44-2-4": "When the quavers fall to a low note again and again, that note is the bass: let it be heard.",
+    "rey-montana": "The tune of bar 3 never stops coming back: start almost in secret, and save the force for the end.",
+    "boismortier-44-2-1": "Where the triplets appear, the beat does not move: think of three a little before you get there.",
+    "andersen-41-3": "Play only the lowest note of each group first: that is the harmony to keep in your ear.",
+    "andersen-41-11": "Bar 1 is one chord broken into four leaps: hear it whole before you play it.",
+    "bach-partita-3": "The G sharps of bars 1 and 3 belong to a voice below the tune: place them, do not hit them.",
+    "fuga-mi-menor": "Bar 13 says the same as bar 12, one step lower: let it be softer.",
+    "telemann-fantasia-6-1": "The low notes that open the bars are a bass: lean on them, and the upper line will float.",
+    "telemann-fantasia-8-3": "In bars 1 to 3 the low notes walk down B, A, G, F sharp, E: that is the bass, so let it be heard.",
+    "gariboldi-131-11": "From bar 9 B flat and C natural change everything: go from warm to cold without slowing down.",
+    "andersen-41-8": "The B sharp at the end of bar 2 lives for the C sharp that follows: keep them close together.",
+    "gariboldi-30-27": "The trills of bars 26 to 28 end with two small notes: in time, and straight into the low E.",
+    "ave-maria": "The highest note, the F sharp in bar 22, is short: the weight is on the E that follows it.",
+    "fuga-fa-sostenido": "The theme climbs from the F sharp of bar 15 to the C sharp of bar 17: do not hurry the long notes on the way.",
+    "sonata-la-1": "The C natural in bar 34 darkens the whole movement for a moment: give it time.",
+    "telemann-fantasia-9-1": "It opens with a leap of a tenth, from low E to G sharp: the E is the floor from which you jump.",
+    "la-manana": "In bar 11 D and G turn natural: the sun goes behind a cloud until bar 15.",
+    "gariboldi-131-10": "Where high D falls to F sharp, keep the lips of the D: the lower note comes by itself.",
+    "gariboldi-30-24": "The semiquavers of bar 3 turn around F: play it plain first, and then dress it.",
+    "gariboldi-30-18": "From bar 40 the arpeggios jump off low D: the low note is the spring, so give it air.",
+    "lago-cisnes": "The C natural in bar 17 opens the way to the loud return of the theme: let it grow from there.",
+    "silva-serata": "At “lontano” there is a low B: if your flute ends on C, play that note an octave higher.",
+    "massenet-meditation": "Bar 3 falls from F sharp to low A and turns up again: one long sigh, triplet and all.",
+    "silva-amor-perdido": "The same waltz begins low in bar 2 and an octave higher in bar 18: first tell it, then sing it.",
+    "gariboldi-131-13": "From bar 16 the low G fades away: at “pp” the sound is thin, but still in tune.",
+    "gariboldi-30-29": "The trills of bars 23 to 26 last a whole bar each: start them slowly and share out the air.",
+    "concierto-sol-2": "There are only ten bars, and the last one waits on a low E: let it fade, do not cut it.",
+    "mozart-andante": "The pause in bar 92 asks for a cadenza: a short one, made of the tune you have just played.",
+    "aus-liebe": "The rest in bar 19 is the first real place to breathe: plan the small breaths before it.",
+    "gluck-orphee-2": "The run in bar 8 is a sigh that climbs to high F, not an exercise: start it slowly.",
+    "koehler-op30-2": "The theme comes back more than once: the time it goes up to high F is the one to wait for.",
+    "kohler-33-1-4": "The D sharp of bar 1 is only a bite under the E: the accent stays on the E.",
+    "gariboldi-30-20": "The six semiquavers of the upbeat run towards the next beat: the weight is there, not at the start.",
+    "gariboldi-131-16": "At “scherzando” the three small notes are a chuckle: very close to the note that follows.",
+    "pelirrojo": "The F natural in bar 8 is the wild note of the tune: give it all its length.",
+    "alondra-manana": "In bar 37 a crotchet D opens the group of quavers: there is where you may steal a breath.",
+    "hornpipe-marinero": "In bar 23 a C sharp gets into the arpeggio of bar 21: practise the two bars one after the other.",
+    "lavandera": "In bars 21 and 22 D keeps sounding under the tune: it is the drone of the pipes, so keep it soft.",
+    "staten-island": "C turns natural in bars 23 and 24: two rough, happy bars. Enjoy them.",
+    "gariboldi-131-14": "In bar 1 a rest cuts the semiquaver short: like a hiccup, always soft and in time.",
+    "gariboldi-30-28": "From bar 1 the notes go in twos: the second of each pair must be as clear as the first.",
+    "andersen-41-2": "It asks for “molto leggiero”: in bar 3, up at high A, the tongue gets even smaller.",
+    "bizet-arlesienne": "From bar 11 it is the same tune with more notes: keep hearing bars 3 to 6 inside it.",
+    "habanera-viardot": "The piano keeps its habanera under your triplet in bar 16: do not give in to it.",
+    "marcello-2-10-2": "Bars 13 and 14 say the same thing twice: an echo or an insistence. Choose, and make it clear.",
+    "haendel-do-4": "There are two beats in the bar, not four: count in two, and the quavers become light by themselves.",
+    "gariboldi-30-15": "Bar 1 climbs from low E flat: start it with a round “oh” and keep that colour up to G.",
+    "andersen-41-15": "In bar 1 every group falls from the top to a quaver, B flat: do not let it bump.",
+    "bizet-carmen": "It ends on a G held from bar 41 to 43, “ppp”: keep air and calm for it.",
+    "faure-sicilienne": "The E natural in bar 4 is the colour of the whole piece: look for it in the sound, not the volume.",
+    "gaubert-madrigal": "When the quavers walk down from G, one after another, it is a curtain falling: no accents.",
+    "kohler-33-1-9": "“Martellate”: from bar 1 each note is struck twice, and the “k” as hard as the “t”.",
+    "andersen-41-16": "Before double tonguing bar 1, play it all with “k”: what sounds worst there is what to practise.",
+    "drowsy-maggie": "The low E of bar 5 comes back between all the others: that is the drone, so let it growl.",
+    "concierto-carolan": "From bar 13 to 15 the lower notes walk down B, A, G: that is the line, and the rest is air.",
+    "pequenos-cisnes": "The repeated Ds of bar 10 are dancers hand in hand: none of them takes a step ahead.",
+    "cosecha": "The triplets on A in bar 21 are the place for “t-k-t”: light, and leaning forward.",
+    "haste-wedding": "The A in bar 22 is the top of the tune: get there with the air of the phrase, without a push.",
+    "andersen-41-14": "The high D of bar 1 is a pedal: keep it soft, and sing the notes that move below it.",
+    "kohler-33-1-10": "In bar 1 the pairs come down one step at a time: lean on the first of each, and a scale appears.",
+    "fuga-sol-menor": "The theme starts after a quaver of silence in bar 1: feel that rest, or the Ds will come early.",
+    "concierto-sol-1": "In bar 8 the first triplets arrive while the others go on in two: do not drag them along.",
+    "concierto-sol-3": "The only rest of the movement is in bar 29: mark all the breaths before the first rehearsal.",
+    "andersen-41-12": "In bar 1 the held D turns into an arpeggio without an accent: nobody should notice when.",
+    "kohler-33-2-4": "In bar 1 the pairs are slurred and the repeated notes tongued: calm fingers, small tongue.",
+    "telemann-fantasia-12-1": "“Grave” in bar 1 and “Allegro” in bar 5: two characters, not one at two speeds.",
+    "bach-partita-4": "The low E that keeps returning between the others is a drum: short, and always in its place.",
+    "bach-partita-1": "After the first semiquaver of bar 1 nobody gives you a rest: breathe after the first note of a beat.",
+    "quantz-capricho": "Bar 1 springs from low D to the D above and comes down: the low note holds up the whole scale.",
+    "kohler-33-2-3": "It is “like a cadenza”: in bar 1 the loud run asks, and the soft one answers from far away.",
+    "kohler-33-2-10": "The cadenza is in bar 45: learn it slowly and in time, and only then set it free.",
+    "andersen-41-17": "In bar 1 high E flat never leaves: keep it as a pedal, and sing A flat, B flat, A flat.",
+    "chopin-nocturno": "The left hand of the piano is the clock: fit the small notes between its beats, however many there are.",
+    "vals-adios": "The run in bar 28 fits no beat: start it calmly, and the piano will wait for you at the top.",
+    "silva-sonho": "Bar 20 is a cadenza: decide where it rests before you decide how fast it goes.",
+    "andersen-41-7": "Each of bars 1 to 3 starts with an accented A: the rest flies off from it, light and short.",
+    "kohler-33-2-12": "Bar 29 begins another piece, in A major and in two: change the pulse, and the smile too.",
+    "sonata-la-2": "The E of bar 12 is held up to bar 14 while the keyboard runs: listen to it, and leave the note with it.",
+    "silva-primeiro-amor": "From bar 3 the upper notes are the waltz and the others its orchestra: two voices, two sounds.",
+    "sonata-la-4": "The E of bar 12 goes on through bar 13 while the other parts run: wait in tempo, with the sound alive."
+  },
+  "path": {
+    "stages": [16, 23, 20, 29, 12],
+    "steps": [
+      {
+        "id": "x.long.G.major.5.tongued",
+        "title": "Your first five notes",
+        "purpose": "Hold each note as steady as a line drawn with a ruler, from beginning to end."
+      },
+      {
+        "id": "x.scale.G.major.5.tongued",
+        "title": "Five steps up, five steps down",
+        "purpose": "Start every note with the tongue and give them all the same length."
+      },
+      {
+        "id": "x.scale.G.major.5.legato",
+        "title": "The same steps in one breath",
+        "purpose": "Only the fingers move: the air goes on as if there were a single note."
+      },
+      {
+        "id": "x.long.F.major.5.tongued",
+        "title": "A little lower",
+        "purpose": "Lower notes want slow, wide air: let them open without pushing."
+      },
+      {
+        "id": "x.scale.F.major.5.tongued",
+        "title": "B flat joins in",
+        "purpose": "Find the fingering of B flat before you play, and bring it out like its neighbours."
+      },
+      {
+        "id": "x.scale.F.major.5.slur2",
+        "title": "Two by two",
+        "purpose": "The tongue on the first note of each pair; the second one falls by itself."
+      },
+      {
+        "id": "x.swell.G.major.5.tongued",
+        "title": "Grow and fade",
+        "purpose": "Go from very soft to full and back without the pitch moving with you."
+      },
+      {
+        "id": "x.scale.A.minor.5.legato",
+        "title": "Five notes in minor",
+        "purpose": "Listen to the third note: it is the one that makes the music darker."
+      },
+      {
+        "id": "x.scale.G.minor.5.tongued",
+        "title": "G, now in minor",
+        "purpose": "Compare it with the first scale: a single note has changed."
+      },
+      {
+        "id": "x.scale.C.major.5.tongued",
+        "title": "Crossing the break",
+        "purpose": "From C to D nearly every finger moves: make it sound like one small step."
+      },
+      {
+        "id": "x.scale.C.major.5.slur2",
+        "title": "The break, slurred",
+        "purpose": "Move all the fingers at once, so that no stray note slips in between."
+      },
+      {
+        "id": "x.semitones.G.chromatic.5.legato",
+        "title": "Down by semitones",
+        "purpose": "Come back to each note with exactly the sound you left it with."
+      },
+      {
+        "id": "x.scale.A.major.5.tongued",
+        "title": "The open C sharp",
+        "purpose": "C sharp has hardly any fingers and wants to go sharp: hold it with the air."
+      },
+      {
+        "id": "x.scale.G.major.5.staccato",
+        "title": "Short and light",
+        "purpose": "The tongue touches and goes; the air keeps waiting behind it."
+      },
+      {
+        "id": "x.swell.F.major.5.tongued",
+        "title": "A longer wave",
+        "purpose": "Keep some air for the way down: fading is harder than growing."
+      },
+      {
+        "id": "x.long.A.major.5.tongued",
+        "title": "From A to E",
+        "purpose": "Keep the same colour on both sides of the break."
+      },
+      {
+        "id": "x.scale.G.major.1.tongued",
+        "title": "A whole octave",
+        "purpose": "Think of the top note before you leave the bottom one."
+      },
+      {
+        "id": "x.scale.G.major.1.legato",
+        "title": "One octave, slurred",
+        "purpose": "Going up, let the air run faster; do not squeeze the lips."
+      },
+      {
+        "id": "x.long.G.major.1.tongued",
+        "title": "From the middle outwards",
+        "purpose": "Make the ends of the octave sound as easy as its centre."
+      },
+      {
+        "id": "x.arpeggio.G.major.1.tongued",
+        "title": "The chord of G",
+        "purpose": "Prepare the jump to the octave with the air, not with the tongue."
+      },
+      {
+        "id": "x.scale.F.major.1.slur2",
+        "title": "F major in pairs",
+        "purpose": "Both notes of each pair last the same: do not run to the next one."
+      },
+      {
+        "id": "x.arpeggio.F.major.1.legato",
+        "title": "The chord of F",
+        "purpose": "Join the notes as if the ones in between were there too."
+      },
+      {
+        "id": "x.scale.D.major.1.tongued",
+        "title": "Down to low D",
+        "purpose": "Close every key well before blaming the air."
+      },
+      {
+        "id": "x.long.D.major.1.tongued",
+        "title": "The bottom of the flute",
+        "purpose": "Lower the air stream a little and leave the throat open."
+      },
+      {
+        "id": "x.threes.G.major.1.tongued",
+        "title": "Three steps at a time",
+        "purpose": "Lean lightly on the first of every three."
+      },
+      {
+        "id": "x.thirds.G.major.1.tongued",
+        "title": "First thirds",
+        "purpose": "Hear the scale inside: the first notes of each pair climb it step by step."
+      },
+      {
+        "id": "x.scale.A.minor.1.legato",
+        "title": "A natural minor",
+        "purpose": "Nothing is raised here: enjoy the old, calm sound of the seventh note."
+      },
+      {
+        "id": "x.scale.E.harmonic.1.tongued",
+        "title": "The seventh that pulls",
+        "purpose": "The raised seventh wants to go home: place it close to the tonic."
+      },
+      {
+        "id": "x.scale.D.melodic.1.legato",
+        "title": "Two faces of D minor",
+        "purpose": "Up with two altered notes, down without them: hear the light change."
+      },
+      {
+        "id": "x.arpeggio.E.minor.1.slur2",
+        "title": "The chord of E minor",
+        "purpose": "Leave the pairs round, without a bump on the second note."
+      },
+      {
+        "id": "x.scale.G.pentatonic.1.legato",
+        "title": "Five notes that never clash",
+        "purpose": "Play it as a melody: any of its notes can follow any other."
+      },
+      {
+        "id": "x.semitones.C.chromatic.5.legato",
+        "title": "Semitones around the break",
+        "purpose": "Listen for the change of colour between D and D flat, and undo it."
+      },
+      {
+        "id": "x.fours.F.major.1.legato",
+        "title": "Groups of four",
+        "purpose": "The fingers fall in fours, but the line has a single slope."
+      },
+      {
+        "id": "x.turns.D.major.1.tongued",
+        "title": "A tongue like a clock",
+        "purpose": "Say a small “t” against the air, always in the same place."
+      },
+      {
+        "id": "x.arpeggio.C.dom7.1.tongued",
+        "title": "The chord that asks",
+        "purpose": "The dominant seventh leaves a question open; the last note answers it."
+      },
+      {
+        "id": "x.semitones.D.chromatic.1.legato",
+        "title": "An octave of semitones",
+        "purpose": "Twelve small steps with a single colour of sound."
+      },
+      {
+        "id": "x.broken.G.major.1.slur3",
+        "title": "A chord in waves",
+        "purpose": "Each wave begins a little higher and all of them weigh the same."
+      },
+      {
+        "id": "x.threes.D.melodic.1.slur3",
+        "title": "Threes in D minor",
+        "purpose": "Let the altered notes pass without slowing down."
+      },
+      {
+        "id": "x.scale.D.whole.1.legato",
+        "title": "A scale without a home",
+        "purpose": "There are no semitones here to guide you: trust your ear."
+      },
+      {
+        "id": "x.scale.Bb.major.1.legato",
+        "title": "B flat major",
+        "purpose": "Choose one fingering for B flat and keep it through the whole scale."
+      },
+      {
+        "id": "x.scale.C.major.1.legato",
+        "title": "C major, from the middle up",
+        "purpose": "From G upwards, aim the air a little higher instead of blowing harder."
+      },
+      {
+        "id": "x.scale.A.major.1.slur2",
+        "title": "Three sharps",
+        "purpose": "G sharp arrives twice in a hurry: have the little finger ready."
+      },
+      {
+        "id": "x.swell.C.major.1.tongued",
+        "title": "Swelling in the second octave",
+        "purpose": "High and soft goes flat: raise the air stream as you fade."
+      },
+      {
+        "id": "x.octaves.G.major.5.legato",
+        "title": "Octaves without a seam",
+        "purpose": "The lips come forward and the air speeds up: the fingers have little to do."
+      },
+      {
+        "id": "x.scale.D.chromatic.1.tongued",
+        "title": "All twelve notes",
+        "purpose": "Tongue slowly until no semitone is shorter than the others."
+      },
+      {
+        "id": "x.scale.G.chromatic.1.legato",
+        "title": "Chromatic, slurred",
+        "purpose": "Fingers close to the keys: the smaller the movement, the more even the scale."
+      },
+      {
+        "id": "x.scale.A.harmonic.1.legato",
+        "title": "The wide step",
+        "purpose": "Between F and G sharp there is a step and a half: do not let it sound like a jump."
+      },
+      {
+        "id": "x.scale.G.melodic.1.slur2",
+        "title": "G melodic minor",
+        "purpose": "Decide which way you are going before you reach the sixth note."
+      },
+      {
+        "id": "x.arpeggio.Bb.major.1.legato",
+        "title": "The chord of B flat",
+        "purpose": "Reach the top note with the air already there."
+      },
+      {
+        "id": "x.arpeggio.C.minor.1.three1",
+        "title": "C minor, three and one",
+        "purpose": "The note on its own is light: it leaves the way clear for the next three."
+      },
+      {
+        "id": "x.thirds.C.major.1.slur2",
+        "title": "Thirds, slurred in twos",
+        "purpose": "Do not cut the second note of the pair to get to the next one."
+      },
+      {
+        "id": "x.fourths.G.harmonic.1.tongued",
+        "title": "Fourths",
+        "purpose": "Sing each fourth inside before you play it."
+      },
+      {
+        "id": "x.fours.Bb.major.1.one3",
+        "title": "One alone and three together",
+        "purpose": "The short note gives the push and the slur takes it from there."
+      },
+      {
+        "id": "x.fives.G.major.1.legato",
+        "title": "Runs of five",
+        "purpose": "Run towards the long note, and rest on it."
+      },
+      {
+        "id": "x.turns.G.major.1.two2",
+        "title": "Two slurred, two tongued",
+        "purpose": "The most useful articulation there is: keep the two short ones as light as the slur."
+      },
+      {
+        "id": "x.turns.F.major.1.double",
+        "title": "First double tongue",
+        "purpose": "Slowly: “k” has to weigh as much as “t”."
+      },
+      {
+        "id": "x.turns.G.major.1.all",
+        "title": "Eight ways of saying it",
+        "purpose": "The notes repeat and the tongue changes: look at the slurs of the next phrase in good time."
+      },
+      {
+        "id": "x.scale.G.blues.1.tongued",
+        "title": "Blues in G",
+        "purpose": "Lean on the blue note and slide off it: it is only passing through."
+      },
+      {
+        "id": "x.long.G.major.2.tongued",
+        "title": "Two octaves from the centre",
+        "purpose": "The two ends must feel close to each other, and to the middle."
+      },
+      {
+        "id": "x.arpeggio.D.dim7.1.legato",
+        "title": "Four equal steps",
+        "purpose": "In a diminished seventh every step is a minor third: make them all alike."
+      },
+      {
+        "id": "x.scale.C.major.2.legato",
+        "title": "Two octaves of C",
+        "purpose": "From low C to high C with one idea of sound."
+      },
+      {
+        "id": "x.scale.G.major.2.slur2",
+        "title": "Two octaves of G",
+        "purpose": "Think of the high G while you are still in the middle."
+      },
+      {
+        "id": "x.scale.D.major.2.three1",
+        "title": "D major, three and one",
+        "purpose": "The high D changes register: get the air there first."
+      },
+      {
+        "id": "x.scale.F.major.2.staccato",
+        "title": "F major, staccato",
+        "purpose": "Short notes, long air: the support does not stop between them."
+      },
+      {
+        "id": "x.scale.Eb.major.2.slur2",
+        "title": "E flat major",
+        "purpose": "In the middle E flat the left first finger lifts: do not let the note sound covered."
+      },
+      {
+        "id": "x.scale.A.melodic.2.legato",
+        "title": "A melodic minor, two octaves",
+        "purpose": "High F sharp and G sharp are awkward together: take them apart slowly."
+      },
+      {
+        "id": "x.scale.E.harmonic.2.one3",
+        "title": "E harmonic minor",
+        "purpose": "Do not let the articulation hide the wide step."
+      },
+      {
+        "id": "x.scale.C.chromatic.2.legato",
+        "title": "Chromatic from low C",
+        "purpose": "Group it in fours in your head and it will stop feeling endless."
+      },
+      {
+        "id": "x.octaves.D.major.1.legato",
+        "title": "Octaves up to the third register",
+        "purpose": "Place the high note, do not hit it."
+      },
+      {
+        "id": "x.swell.G.major.2.tongued",
+        "title": "Swelling through two octaves",
+        "purpose": "The same wave at the bottom and at the top, and the pitch quite still."
+      },
+      {
+        "id": "x.arpeggio.C.major.2.tongued",
+        "title": "C major arpeggio, two octaves",
+        "purpose": "Four notes to a beam, three to a chord: count the beats, not the chord."
+      },
+      {
+        "id": "x.arpeggio.A.minor.2.legato",
+        "title": "A minor arpeggio, two octaves",
+        "purpose": "Keep the corners of the lips still as you go up."
+      },
+      {
+        "id": "x.arpeggio.F.dom7.2.slur2",
+        "title": "Dominant seventh of F, two octaves",
+        "purpose": "Hear where it is going from the very first note."
+      },
+      {
+        "id": "x.arpeggio.G.dim7.2.legato",
+        "title": "Diminished seventh, two octaves",
+        "purpose": "The same shape again and again: the fingers must not notice the octave."
+      },
+      {
+        "id": "x.broken.D.major.2.two1",
+        "title": "Broken chord in D",
+        "purpose": "Two slurred and one tongued, always with the same swing."
+      },
+      {
+        "id": "x.thirds.G.major.2.slur2",
+        "title": "Thirds through two octaves",
+        "purpose": "Keep the lower notes full: the higher ones look after themselves."
+      },
+      {
+        "id": "x.sixths.F.major.1.slur2",
+        "title": "Sixths",
+        "purpose": "Two voices at once: a low one and a high one, each with its own line."
+      },
+      {
+        "id": "x.fours.C.major.2.three1",
+        "title": "Fours through two octaves",
+        "purpose": "Give the tongued note the same length as the slurred ones."
+      },
+      {
+        "id": "x.fives.D.major.2.legato",
+        "title": "Runs of five through two octaves",
+        "purpose": "Breathe where it is marked, even if you could go on."
+      },
+      {
+        "id": "x.turns.Bb.major.1.off",
+        "title": "Slurs off the beat",
+        "purpose": "The foot goes with the beat and the slur against it: do not let either give way."
+      },
+      {
+        "id": "x.turns.C.major.1.double",
+        "title": "Double tongue across the break",
+        "purpose": "Fingers and tongue have to meet: if they do not, go slower."
+      },
+      {
+        "id": "x.scale.E.minorpent.2.legato",
+        "title": "Pentatonic from low E",
+        "purpose": "Fewer notes, wider steps: leave no holes between them."
+      },
+      {
+        "id": "x.scale.A.blues.2.slur2",
+        "title": "Blues, two octaves",
+        "purpose": "The same blue note in each octave, each time in a different voice."
+      },
+      {
+        "id": "x.scale.G.major.3.tongued",
+        "title": "The whole flute in G",
+        "purpose": "Up to high B and down to low D without leaving the key."
+      },
+      {
+        "id": "x.scale.E.major.2.slur2",
+        "title": "Four sharps, two octaves",
+        "purpose": "D sharp and G sharp: the two little fingers take turns."
+      },
+      {
+        "id": "x.sixths.D.major.2.slur2",
+        "title": "Sixths through two octaves",
+        "purpose": "Tune the high notes with the low ones, not on their own."
+      },
+      {
+        "id": "x.fourths.E.melodic.2.three1",
+        "title": "Fourths in E minor",
+        "purpose": "Leave the fingers down when the next note is going to need them."
+      },
+      {
+        "id": "x.thirds.Db.major.2.legato",
+        "title": "Thirds with five flats",
+        "purpose": "Read the key signature once and then listen."
+      },
+      {
+        "id": "x.scale.Bb.major.2.legato",
+        "title": "B flat major, two octaves",
+        "purpose": "Go through the high F without tightening the hands."
+      },
+      {
+        "id": "x.thirds.A.melodic.2.legato",
+        "title": "Thirds in A minor",
+        "purpose": "The altered notes change on the way down: look ahead."
+      },
+      {
+        "id": "x.scale.C.major.3.legato",
+        "title": "The whole flute in C",
+        "purpose": "From the first C to the last: the highest one wants fast air and calm hands."
+      },
+      {
+        "id": "x.scale.B.major.2.legato",
+        "title": "B major",
+        "purpose": "Five sharps lie well under the hand once the thumb stops worrying."
+      },
+      {
+        "id": "x.scale.Fs.harmonic.3.legato",
+        "title": "F sharp harmonic minor",
+        "purpose": "E sharp is F with another meaning: think of where it leads."
+      },
+      {
+        "id": "x.scale.C.melodic.3.slur2",
+        "title": "C melodic minor, the whole flute",
+        "purpose": "Know the way down as well as you know the way up."
+      },
+      {
+        "id": "x.scale.C.chromatic.3.legato",
+        "title": "Three octaves by semitones",
+        "purpose": "The third octave has its own fingerings: learn them in fours."
+      },
+      {
+        "id": "x.arpeggio.Ab.major.3.legato",
+        "title": "A flat, from end to end",
+        "purpose": "Big leaps, small movements."
+      },
+      {
+        "id": "x.arpeggio.E.dim7.3.slur2",
+        "title": "Diminished seventh, the whole flute",
+        "purpose": "Nothing tells you where you are except your ear."
+      },
+      {
+        "id": "x.turns.D.major.2.double",
+        "title": "Double tongue through two octaves",
+        "purpose": "The higher you go, the smaller the “k”."
+      },
+      {
+        "id": "x.turns.G.major.2.all",
+        "title": "Eight articulations, two octaves",
+        "purpose": "If you can tell them apart with your eyes closed, you have them."
+      },
+      {
+        "id": "x.scale.B.blues.3.off",
+        "title": "Blues from end to end",
+        "purpose": "Let the slurs swing against the beat."
+      }
+    ]
+  },
+  "places": {
+    "face": [0, 0, 100],
+    "down": [0, 0, 100],
+    "e": [27.955, 42.808, 43.93],
+    "a": [27.955, 42.808, 43.93],
+    "o": [27.955, 42.808, 43.93],
+    "happy": [23.962, 39.954, 51.917],
+    "lids": [23.962, 28.539, 51.917],
+    "eyes": [19.968, 22.831, 59.904],
+    "listen": [19.968, 17.123, 59.904],
+    "serious": [19.968, 17.123, 59.904],
+    "think": [19.968, 17.123, 59.904],
+    "surprise": [19.968, 17.123, 59.904],
+    "proud": [19.968, 17.123, 59.904],
+    "wait": [19.968, 17.123, 59.904],
+    "play": [0, 0, 100],
+    "play2": [0, 0, 100],
+    "hold.head": [24.197, -0.57, 51.48],
+    "hold": [0, 0, 100],
+    "hold2": [36.184, 11.628, 26.316],
+    "clap.head": [24.197, -0.57, 51.48],
+    "clap": [0, 0, 100],
+    "clap2": [6.579, 43.605, 85.526],
+    "mind.head": [23.842, 0.791, 52.304],
+    "mind": [0, 0, 100],
+    "mind2": [0, 0, 100],
+    "count.head": [24.197, -1.035, 51.48],
+    "count": [0, 0, 100],
+    "count2": [0, 0, 100],
+    "cross.head": [24.079, -0.116, 51.892],
+    "cross": [0, 0, 100],
+    "cross2": [26.316, 0, 49.342]
+  }
+}

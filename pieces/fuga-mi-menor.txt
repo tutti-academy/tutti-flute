@@ -1,0 +1,18 @@
+title: Fugue in E minor
+title.es: Fuga en mi menor
+subtitle: BWV 962
+subtitle.es: BWV 962
+composer: Attributed to J. S. Bach
+collection: Repertoire
+about: In three voices: you take one and the piano the other two. When the theme enters in another voice, make room for it.
+about.es: A tres voces: tú llevas una y el piano, las otras dos. Cuando entra el tema en otra voz, déjale sitio.
+rights: Work in the public domain. Transcribed by Mike Magatagan.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 75
+beat: 1
+key: E minor
+colours: #22301f #6f8f5a #f4ecc8
+mood: fireflies
+with: Piano

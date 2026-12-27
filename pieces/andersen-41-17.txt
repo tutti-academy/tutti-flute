@@ -1,0 +1,17 @@
+title: Study No. 17
+title.es: Estudio n.º 17
+subtitle: A flat major · Allegretto
+subtitle.es: La bemol mayor · Allegretto
+composer: Joachim Andersen
+collection: Studies
+about: Slurs of two notes between a voice that moves and a note that stays, the high E flat at first. Give a little weight to the one that moves and let the other one answer. Breathe every four bars.
+about.es: Ligaduras de dos notas entre una voz que se mueve y una nota que se queda, al principio el Mi bemol agudo. Dale un poco de peso a la que se mueve y deja que la otra responda. Respira cada cuatro compases.
+rights: Old edition in the public domain: 18 Small Studies op. 41 by Joachim Andersen (Leichssenring, Hamburg), copied note by note for this app from the one in the Royal Danish Library.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 144
+beat: 0.5
+key: A♭ major
+colours: #1d3b34 #6fa58c #fbeecb
+mood: petals

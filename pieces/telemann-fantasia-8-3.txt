@@ -1,0 +1,17 @@
+title: Fantasia No. 8
+title.es: Fantasía n.º 8
+subtitle: E minor · Allegro
+subtitle.es: Mi menor · Allegro
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: A dance on the wrong foot: the accent falls where you do not expect it, on the second quaver. Count the three beats well and let the long note push.
+about.es: Una danza a contrapié: el acento cae donde no se espera, en la segunda corchea. Cuenta bien los tres tiempos y deja que la nota larga empuje.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 104
+beat: 1
+key: E minor
+colours: #132f3a #4f93a0 #f6e6c2
+mood: fireflies

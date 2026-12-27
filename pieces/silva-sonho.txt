@@ -1,0 +1,18 @@
+title: Sonho
+title.es: Sonho
+subtitle: Dream · Romance-fantasia op. 5
+subtitle.es: Sueño · Romanza-fantasía op. 5
+composer: Pattápio Silva
+collection: Repertoire
+about: A dream in three scenes. First you sing: the seven quick notes are only a sigh between two long ones. After the cadenza, which is yours and nobody hurries you, the waves come: the first note of each group is the tune, let it ring in the ear while the other five murmur below it. The composer writes no rest there for fifty seconds: breathe quickly after a first note, where the slurs are cut. At the end the song returns and climbs to a high A that needs all your air: breathe well before the last run.
+about.es: Un sueño en tres escenas. Primero cantas: las siete notas rápidas son solo un suspiro entre dos largas. Después de la cadencia, que es tuya y en la que nadie te mete prisa, llegan las olas: la primera nota de cada grupo es la melodía; deja que suene en el oído mientras las otras cinco murmuran por debajo. El compositor no escribe ahí ni un silencio en cincuenta segundos: respira deprisa después de una primera nota, donde se cortan las ligaduras. Al final vuelve el canto y sube hasta un La agudo que pide todo tu aire: respira bien antes de la última carrera.
+rights: Work in the public domain, copied note by note for this app from an old edition: Vieira Machado & C., Rio de Janeiro, early 20th century (plate V. M. & C. 1326), in the Petrucci Music Library (IMSLP 606278).
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 72
+beat: 1
+key: F major
+colours: #2a2350 #8c7bb8 #f4dcc4
+mood: stars
+with: Piano

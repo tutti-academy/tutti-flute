@@ -1,0 +1,18 @@
+title: Sonata in A minor
+title.es: Sonata en La menor
+subtitle: Op. 2 No. 10 · Allegro
+subtitle.es: Op. 2 n.º 10 · Allegro
+composer: Benedetto Marcello
+collection: Sonatas
+about: Four swings in every bar, with the same little skipping step from start to finish. The old prints have no slurs: where a long note leans on a shorter one, try joining them. In the third bar the old print holds the silence: when you play alone, enjoy it.
+about.es: Cuatro balanceos en cada compás, con el mismo pasito saltado de principio a fin. Las ediciones antiguas no traen ligaduras: donde una nota larga se apoya en otra más corta, prueba a unirlas. En el tercer compás la edición antigua detiene el silencio: cuando toques a solas, disfrútalo.
+rights: Work in the public domain. Flute and bass, compared with two old prints, from the edition by Richard Shann (denemo.org), licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Our own keyboard part, worked out from the composer’s figures, and our own recording, under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 78
+beat: 1.5
+key: A minor
+colours: #1d3a3a #6d9a8b #f4e1b8
+mood: stars
+with: Piano, Bassoon

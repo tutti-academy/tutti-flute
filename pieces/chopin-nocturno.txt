@@ -1,0 +1,18 @@
+title: Nocturne
+title.es: Nocturno
+subtitle: Op. 9 No. 2
+subtitle.es: Op. 9 n.º 2
+composer: Frédéric Chopin
+collection: Repertoire
+about: Chopin’s best-known nocturne, with the harp in the piano’s place. The ornaments are yours: take your time.
+about.es: El nocturno más conocido de Chopin con el arpa en el papel del piano. Los adornos son tuyos: tómate tu tiempo.
+rights: Work in the public domain. Transcribed by Mike Magatagan.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 46.6667
+beat: 1.5
+key: E♭ major
+colours: #0b1f3a #4a5fa8 #ffe3a3
+mood: stars
+with: Harp

@@ -1,0 +1,17 @@
+title: Study No. 15
+title.es: Estudio n.º 15
+subtitle: E flat major · Lento
+subtitle.es: Mi bemol mayor · Lento
+composer: Joachim Andersen
+collection: Studies
+about: A slow arpeggio that climbs to a high note and drops an octave to rest, again and again, while the chords change below. Lean on the first note, which is the bass, and let each group ring like a harp. Breathe between groups, every two bars.
+about.es: Un arpegio lento que sube hasta una nota aguda y cae una octava para descansar, una y otra vez, mientras los acordes cambian por debajo. Apóyate en la primera nota, que es el bajo, y deja que cada grupo suene como un arpa. Respira entre grupo y grupo, cada dos compases.
+rights: Old edition in the public domain: 18 Small Studies op. 41 by Joachim Andersen (Leichssenring, Hamburg), copied note by note for this app from the one in the Royal Danish Library.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 40
+beat: 1.5
+key: E♭ major
+colours: #1d3b34 #6fa58c #fbeecb
+mood: petals

@@ -1,0 +1,17 @@
+title: Study No. 6
+title.es: Estudio n.º 6
+subtitle: B minor · Andantino
+subtitle.es: Si menor · Andantino
+composer: Joachim Andersen
+collection: Studies
+about: It rocks in two wide beats, and the notes keep turning round their neighbours. Sing the line first without the turns; then put them back in, soft and unhurried.
+about.es: Se mece en dos pulsos anchos, y las notas no dejan de girar alrededor de sus vecinas. Canta primero la línea sin los giros; después vuelve a ponerlos, suaves y sin prisa.
+rights: Old edition in the public domain: 18 Small Studies op. 41 by Joachim Andersen (Leichssenring, Hamburg), copied note by note for this app from the one in the Royal Danish Library.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 42
+beat: 1.5
+key: B minor
+colours: #1d3b34 #6fa58c #fbeecb
+mood: petals

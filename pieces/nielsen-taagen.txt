@@ -1,0 +1,18 @@
+title: The Fog Is Lifting
+title.es: La niebla se levanta
+subtitle: Taagen letter · from the play The Mother, op. 41
+subtitle.es: Taagen letter · de la obra de teatro La madre, op. 41
+composer: Carl Nielsen
+collection: Repertoire
+about: Flute and harp, two minutes of light. The harp hardly ever stops, and never hurries: lie on it as if you were floating. The repeated notes, with a dot under a line, are soft touches of the tongue on a single breath. In the middle the colours change with the flats; the trills all go up to the flat note, except the first.
+about.es: Flauta y arpa, dos minutos de luz. El arpa casi nunca se detiene, y no corre jamás: túmbate sobre ella como si flotaras. Las notas repetidas, con un punto bajo una raya, son toques suaves de lengua sobre un solo aire. En el centro los colores cambian con los bemoles; todos los trinos suben a la nota bemol, menos el primero.
+rights: Work in the public domain, copied note by note for this app from an old edition: Wilhelm Hansen, Copenhagen, 1921, University of North Carolina, in the Internet Archive.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 36
+beat: 1.5
+key: C major
+colours: #4a5d68 #a9bcc2 #f3e7cf
+mood: petals
+with: Harp

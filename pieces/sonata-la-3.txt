@@ -1,0 +1,18 @@
+title: Sonata in A
+title.es: Sonata en La
+subtitle: BWV 1015 · Andante un poco
+subtitle.es: BWV 1015 · Andante un poco
+composer: Johann Sebastian Bach
+collection: Repertoire
+about: A canon: the pianist’s right hand repeats what you play while the left never stops.
+about.es: Un canon: la mano derecha del piano repite lo que tú tocas mientras la izquierda no para.
+rights: Work in the public domain. Transcribed by Mike Magatagan.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 60
+beat: 1
+key: F♯ minor
+colours: #4a2a12 #c08a3e #fff1cc
+mood: petals
+with: Piano

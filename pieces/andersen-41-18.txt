@@ -1,0 +1,17 @@
+title: Study No. 18
+title.es: Estudio n.º 18
+subtitle: F minor · Allegro
+subtitle.es: Fa menor · Allegro
+composer: Joachim Andersen
+collection: Studies
+about: The farewell: staccato scales that grow from piano up to a forte. Count four wide beats and think of the note you are going to, not of the ones on the way. Breathe right after the first beat, before the piano. The first part returns at the end.
+about.es: La despedida: escalas picadas que crecen desde el piano hasta el forte. Cuenta cuatro pulsos anchos y piensa en la nota a la que vas, no en las del camino. Respira justo después del primer pulso, antes del piano. La primera parte vuelve al final.
+rights: Old edition in the public domain: 18 Small Studies op. 41 by Joachim Andersen (Leichssenring, Hamburg), copied note by note for this app from the one in the Royal Danish Library.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 96
+beat: 1.5
+key: F minor
+colours: #1d3b34 #6fa58c #fbeecb
+mood: petals

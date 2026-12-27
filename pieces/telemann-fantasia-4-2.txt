@@ -1,0 +1,17 @@
+title: Fantasia No. 4
+title.es: Fantasía n.º 4
+subtitle: B flat major · Allegro
+subtitle.es: Si bemol mayor · Allegro
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: The theme goes against the bar: a short note and then a long one. The bars of leaping quavers hide two voices, one below and one above; practise them apart.
+about.es: El tema va a contrapié: una nota corta y después una larga. Los compases de corcheas a saltos esconden dos voces, una abajo y otra arriba; estúdialas por separado.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 104
+beat: 1
+key: B♭ major
+colours: #3a2440 #b07a9c #ffe9cf
+mood: fireflies

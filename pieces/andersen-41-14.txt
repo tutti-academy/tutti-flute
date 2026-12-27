@@ -1,0 +1,17 @@
+title: Study No. 14
+title.es: Estudio n.º 14
+subtitle: G minor · Andante
+subtitle.es: Sol menor · Andante
+composer: Joachim Andersen
+collection: Studies
+about: The score asks for great calm. The high note, short, repeats like a small bell, and the melody goes underneath, slurred two by two: that is the one that has to be heard.
+about.es: La partitura pide mucha calma. La nota aguda, corta, se repite como una campanita, y la melodía va por debajo, ligada de dos en dos: esa es la que tiene que oírse.
+rights: Old edition in the public domain: 18 Small Studies op. 41 by Joachim Andersen (Leichssenring, Hamburg), copied note by note for this app from the one in the Royal Danish Library.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 72
+beat: 1
+key: G minor
+colours: #1d3b34 #6fa58c #fbeecb
+mood: petals

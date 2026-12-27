@@ -1,0 +1,17 @@
+title: German song
+title.es: Canción alemana
+subtitle: Duet No. 17, Op. 55
+subtitle.es: Dúo n.º 17, op. 55
+composer: Ernesto Köhler
+collection: Flute duets
+about: A folk tune with its variations, in waltz time. Halfway through the voices swap roles: the tune goes to the lower one and the other decorates above.
+about.es: Una melodía popular con sus variaciones, a ritmo de vals. En la mitad las voces se cambian los papeles: la melodía pasa a la grave y la otra adorna por arriba.
+rights: Old edition in the public domain: 40 Progressive Duets op. 55 by Ernesto Köhler (Zimmermann, Leipzig), copied note by note for this app from the one in the Sibley Library (University of Rochester).
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 3
+bpm: 112
+beat: 1
+key: G major
+colours: #27503a #86ad6a #fff0c2
+mood: petals

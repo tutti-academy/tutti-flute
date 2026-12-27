@@ -1,0 +1,18 @@
+title: Sonata in A
+title.es: Sonata en La
+subtitle: BWV 1015 · Presto
+subtitle.es: BWV 1015 · Presto
+composer: Johann Sebastian Bach
+collection: Repertoire
+about: The finale, fast and fugal. With the repeat written out.
+about.es: El final, rápido y fugado. Con la repetición escrita.
+rights: Work in the public domain. Transcribed by Mike Magatagan.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 90
+beat: 2
+key: A major
+colours: #4a2a12 #c08a3e #fff1cc
+mood: petals
+with: Piano

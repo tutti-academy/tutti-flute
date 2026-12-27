@@ -1,0 +1,17 @@
+title: Moderato con grazia
+title.es: Moderato con gracia
+subtitle: Duet No. 11, Op. 55
+subtitle.es: Dúo n.º 11, op. 55
+composer: Ernesto Köhler
+collection: Flute duets
+about: The two flutes chase each other: what one plays, the other repeats eight bars later. Watch the short notes between rests, and the natural after the ritardando.
+about.es: Las dos flautas se persiguen: lo que toca una lo repite la otra ocho compases después. Atención a las notas cortas entre silencios y al becuadro después del ritardando.
+rights: Old edition in the public domain: 40 Progressive Duets op. 55 by Ernesto Köhler (Zimmermann, Leipzig), copied note by note for this app from the one in the Sibley Library (University of Rochester).
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 3
+bpm: 100
+beat: 1
+key: D major
+colours: #3d2352 #a06fb0 #ffe3cf
+mood: fireflies

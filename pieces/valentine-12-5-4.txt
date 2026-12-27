@@ -1,0 +1,18 @@
+title: Sonata in E minor
+title.es: Sonata en Mi menor
+subtitle: Op. 12 No. 5 · Allegro
+subtitle.es: Op. 12 n.º 5 · Allegro
+composer: Robert Valentine
+collection: Sonatas
+about: A bold finale with both its repeats. The snap of two very short notes and a long one is all over the piece: begin it right on the beat and go straight to the long note.
+about.es: Un final decidido, con sus dos repeticiones. El latigazo de dos notas muy cortas y una larga recorre toda la pieza: empiézalo justo en el pulso y ve derecho a la nota larga.
+rights: Work in the public domain. Flute and bass from the edition by Richard Shann (denemo.org), licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Our own keyboard part, worked out from the composer’s figures, and our own recording, under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 80
+beat: 1
+key: E minor
+colours: #1f2d3d #6f8fa6 #f7e3c0
+mood: stars
+with: Piano, Bassoon

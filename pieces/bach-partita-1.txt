@@ -1,0 +1,17 @@
+title: Partita in A minor
+title.es: Partita en La menor
+subtitle: BWV 1013 · Allemande
+subtitle.es: BWV 1013 · Allemande
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: The great Baroque work for flute alone. There is not one place meant for breathing: pencil in your own before you start, always after a note of arrival.
+about.es: La gran obra para flauta sola del Barroco. No hay un solo sitio previsto para respirar: marca los tuyos con lápiz antes de empezar, siempre después de una nota de llegada.
+rights: Work in the public domain. Edition by Jacob Shapiro at Mutopia from the manuscript, CC0.
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 72
+beat: 1
+key: A minor
+colours: #3b2a1a #a98550 #fff0d0
+mood: fireflies

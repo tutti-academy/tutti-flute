@@ -1,0 +1,18 @@
+title: Sonata in B minor
+title.es: Sonata en Si menor
+subtitle: Op. 44 No. 2 · Vivace
+subtitle.es: Op. 44 n.º 2 · Vivace
+composer: Joseph Bodin de Boismortier
+collection: Sonatas
+about: Proud and lively, with its two repeats. Many notes are held over the beat: feel the beat inside the long note, and let the bass be heard under it. Three quavers and two take turns, always inside the same beat.
+about.es: Orgulloso y vivo, con sus dos repeticiones. Muchas notas se quedan sonando por encima del pulso: siente el pulso dentro de la nota larga y deja que se oiga el bajo por debajo. Grupos de tres y de dos corcheas se turnan, siempre dentro del mismo pulso.
+rights: Work in the public domain. Flute and bass, corrected with the print of 1733, from the edition by Richard Shann (denemo.org), licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0: not to be sold). Our own keyboard part, worked out from the composer’s figures, and our own recording, under the same licence.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 92
+beat: 1
+key: B minor
+colours: #3b2340 #a86f8f #f6dcc4
+mood: petals
+with: Piano, Cellos

@@ -1,0 +1,17 @@
+title: Study No. 16
+title.es: Estudio n.º 16
+subtitle: C minor · Moderato
+subtitle.es: Do menor · Moderato
+composer: Joachim Andersen
+collection: Studies
+about: For the tongue: repeated notes, all short and all the same. Use the tip, as if you said “ti” very softly, and do not let the notes that change come out louder. With all its repeats.
+about.es: Para la lengua: notas repetidas, todas cortas y todas iguales. Usa la punta, como si dijeras «ti» muy bajito, y que no salgan más fuertes las notas que cambian de sitio. Con todas sus repeticiones.
+rights: Old edition in the public domain: 18 Small Studies op. 41 by Joachim Andersen (Leichssenring, Hamburg), copied note by note for this app from the one in the Royal Danish Library.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 72
+beat: 1
+key: C minor
+colours: #1d3b34 #6fa58c #fbeecb
+mood: petals

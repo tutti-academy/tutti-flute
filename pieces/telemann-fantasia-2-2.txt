@@ -1,0 +1,17 @@
+title: Fantasia No. 2
+title.es: Fantasía n.º 2
+subtitle: A minor · Adagio
+subtitle.es: La menor · Adagio
+composer: Georg Philipp Telemann
+collection: Solo flute
+about: Nine bars in C major, full of written-out ornaments. Count in quavers at first: the triplets and the fast notes should sound improvised, yet land on time.
+about.es: Nueve compases en Do mayor, llenos de adornos escritos. Cuenta en corcheas al principio: los tresillos y las fusas han de sonar improvisados, pero caen a tiempo.
+rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 44
+beat: 1
+key: C major
+colours: #26203f #8a6fa8 #ffe2c4
+mood: stars

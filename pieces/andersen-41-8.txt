@@ -1,0 +1,17 @@
+title: Study No. 8
+title.es: Estudio n.º 8
+subtitle: F sharp minor · Allegretto
+subtitle.es: Fa sostenido menor · Allegretto
+composer: Joachim Andersen
+collection: Studies
+about: Almost a song without words. Three sharps and many accidentals that pull from one note to the next: listen to where they want to go.
+about.es: Casi una canción sin palabras. Tres sostenidos y muchos accidentales que tiran de una nota a la otra: escucha adónde quieren ir.
+rights: Old edition in the public domain: 18 Small Studies op. 41 by Joachim Andersen (Leichssenring, Hamburg), copied note by note for this app from the one in the Royal Danish Library.
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 3
+bpm: 100
+beat: 1
+key: F♯ minor
+colours: #1d3b34 #6fa58c #fbeecb
+mood: petals

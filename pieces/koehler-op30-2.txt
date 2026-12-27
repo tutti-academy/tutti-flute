@@ -1,0 +1,18 @@
+title: Berceuse
+title.es: Berceuse
+subtitle: Six characteristic pieces op. 30, no. 2
+subtitle.es: Seis piezas características op. 30, n.º 2
+composer: Ernesto Köhler
+collection: Repertoire
+about: A cradle song by a flautist for flautists. Feel two wide beats in the bar and rock them. The middle part grows restless and climbs to the loudest E: after it, give the slowing down all the time it needs. When the tune comes back the piano sings it, and your semiquavers are only the breeze around it.
+about.es: Una nana escrita por un flautista para flautistas. Siente dos pulsos anchos en cada compás y mécelos. El centro se inquieta y sube hasta el Mi más fuerte: después, dale al ritardando todo el tiempo que pida. Cuando vuelve la melodía la canta el piano, y tus semicorcheas son solo la brisa que la rodea.
+rights: Work in the public domain, copied note by note for this app from an old edition: Zimmermann, Leipzig, late 19th century (plate Z. 1134), Washington University in St. Louis, in the Internet Archive.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 52
+beat: 1.5
+key: F major
+colours: #2b2f55 #9aa2d0 #f8e6d2
+mood: stars
+with: Piano

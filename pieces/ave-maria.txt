@@ -1,0 +1,18 @@
+title: Ave Maria
+title.es: Ave María
+subtitle: Op. 52 No. 6
+subtitle.es: Op. 52 n.º 6
+composer: Franz Schubert
+collection: Repertoire
+about: Long notes over the piano’s constant arpeggio. It is all in the air and the sound.
+about.es: Notas largas sobre el arpegio constante del piano. Todo está en el aire y en el sonido.
+rights: Work in the public domain. Transcribed by Mike Magatagan.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 3
+bpm: 50
+beat: 1
+key: B major
+colours: #1b2a55 #7c8fd0 #fff0cc
+mood: stars
+with: Piano

@@ -1,0 +1,17 @@
+title: Study No. 2
+title.es: Estudio n.º 2
+subtitle: A minor · Animato
+subtitle.es: La menor · Animato
+composer: Joachim Andersen
+collection: Studies
+about: Broken chords in short quavers, up to the highest A and down again. Do not blow harder to reach it: aim the air a little higher and keep the tongue light.
+about.es: Acordes rotos en corcheas cortas, hasta el La más agudo y vuelta abajo. Para llegar no soples más fuerte: dirige el aire un poco más arriba y mantén la lengua ligera.
+rights: Old edition in the public domain: 18 Small Studies op. 41 by Joachim Andersen (Leichssenring, Hamburg), copied note by note for this app from the one in the Royal Danish Library.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 132
+beat: 1
+key: A minor
+colours: #1d3b34 #6fa58c #fbeecb
+mood: petals

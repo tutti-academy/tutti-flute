@@ -1,0 +1,18 @@
+title: Barcarole
+title.es: Barcarola
+subtitle: Six characteristic pieces op. 30, no. 3
+subtitle.es: Seis piezas características op. 30, n.º 3
+composer: Ernesto Köhler
+collection: Repertoire
+about: A song in a boat: the piano rows, always the same, and you sing long lines above it. Few notes, so everything is in the sound: join the wide steps as if they were neighbours and keep the air moving to the last note of each slur. In the middle the wind gets up; let it calm down little by little.
+about.es: Una canción en una barca: el piano rema, siempre igual, y tú cantas líneas largas por encima. Son pocas notas, así que todo está en el sonido: une los saltos anchos como si fueran notas vecinas y que el aire no se pare hasta la última nota de cada ligadura. En el centro se levanta el viento; deja que se calme poco a poco.
+rights: Work in the public domain, copied note by note for this app from an old edition: Zimmermann, Leipzig, late 19th century (plate Z. 108), Washington University in St. Louis, in the Internet Archive.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 3
+bpm: 72
+beat: 1
+key: G major
+colours: #17475a #74b3bd #f7ecd3
+mood: bubbles
+with: Piano

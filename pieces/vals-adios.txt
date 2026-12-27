@@ -1,0 +1,18 @@
+title: Farewell Waltz
+title.es: Vals del adiós
+subtitle: Op. 69 No. 1
+subtitle.es: Op. 69 n.º 1
+composer: Frédéric Chopin
+collection: Repertoire
+about: A wistful waltz that Chopin gave as a parting gift. Keep the ornaments light and unhurried.
+about.es: Un vals melancólico que Chopin regaló al despedirse. Los adornos, ligeros y sin prisa.
+rights: Work in the public domain. Transcribed by Mike Magatagan.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 120
+beat: 1
+key: A♭ major
+colours: #3a1f3d #a5678e #ffe6d0
+mood: petals
+with: Piano

@@ -1,0 +1,17 @@
+title: Study No. 5
+title.es: Estudio n.º 5
+subtitle: D major · Allegretto
+subtitle.es: Re mayor · Allegretto
+composer: Joachim Andersen
+collection: Studies
+about: Resolute: a long note, and then it bursts into semiquavers. Hold the long one with a full sound to its very end, and enter the scale without a gap or an accent.
+about.es: Resuelto: una nota larga que de pronto rompe en semicorcheas. Sostén la larga con sonido lleno hasta el final y entra en la escala sin hueco ni acento.
+rights: Old edition in the public domain: 18 Small Studies op. 41 by Joachim Andersen (Leichssenring, Hamburg), copied note by note for this app from the one in the Royal Danish Library.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 84
+beat: 1
+key: D major
+colours: #1d3b34 #6fa58c #fbeecb
+mood: petals

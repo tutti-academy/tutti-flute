@@ -1,0 +1,18 @@
+title: Concerto in G
+title.es: Concierto en Sol
+subtitle: BWV 986 · Allegro
+subtitle.es: BWV 986 · Allegro
+composer: Johann Sebastian Bach
+collection: Repertoire
+about: The finale, a jig: three notes to a beat and no rushing.
+about.es: El final, a ritmo de giga: tres notas por pulso y sin correr.
+rights: Work in the public domain. Transcribed by Mike Magatagan.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 70
+beat: 1.5
+key: G major
+colours: #17414a #4f9a8c #fff0bf
+mood: petals
+with: Harp

@@ -1,0 +1,17 @@
+title: Study No. 4
+title.es: Estudio n.º 4
+subtitle: E minor · Allegro animato
+subtitle.es: Mi menor · Allegro animato
+composer: Joachim Andersen
+collection: Studies
+about: Four tongued notes and a slurred answer, over and over. It is for the tongue: short, light and always in the same place.
+about.es: Cuatro notas picadas y una respuesta ligada, una y otra vez. Es para la lengua: corta, ligera y siempre en el mismo sitio.
+rights: Old edition in the public domain: 18 Small Studies op. 41 by Joachim Andersen (Leichssenring, Hamburg), copied note by note for this app from the one in the Royal Danish Library.
+licence: LicenseRef-Public-Domain
+credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 126
+beat: 1
+key: E minor
+colours: #1d3b34 #6fa58c #fbeecb
+mood: petals

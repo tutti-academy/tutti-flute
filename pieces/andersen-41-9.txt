@@ -1,0 +1,17 @@
+title: Study No. 9
+title.es: Estudio n.º 9
+subtitle: E major · Allegro
+subtitle.es: Mi mayor · Allegro
+composer: Joachim Andersen
+collection: Studies
+about: Broken chords, all slurred, from the first bar to the last. The tongue rests and the fingers do it all: keep them close to the keys, above all the ones for D sharp and G sharp. There is no rest until the end: breathe every four bars, before the slur.
+about.es: Acordes rotos, todos ligados, del primer compás al último. La lengua descansa y los dedos lo hacen todo: tenlos cerca de las llaves, sobre todo los del Re sostenido y el Sol sostenido. No hay silencios hasta el final: respira cada cuatro compases, antes de la ligadura.
+rights: Old edition in the public domain: 18 Small Studies op. 41 by Joachim Andersen (Leichssenring, Hamburg), copied note by note for this app from the one in the Royal Danish Library.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 88
+beat: 1
+key: E major
+colours: #1d3b34 #6fa58c #fbeecb
+mood: petals

@@ -1,0 +1,17 @@
+title: Study No. 12
+title.es: Estudio n.º 12
+subtitle: D minor · Andantino
+subtitle.es: Re menor · Andantino
+composer: Joachim Andersen
+collection: Studies
+about: Each bar is a long note that opens into an arpeggio. Let the long one grow and take the arpeggio out of that same air. In the middle part, start from almost nothing and climb.
+about.es: Cada compás es una nota larga que se abre en arpegio. Deja crecer la larga y saca el arpegio de ese mismo aire. En la parte central, empieza casi de la nada y sube.
+rights: Old edition in the public domain: 18 Small Studies op. 41 by Joachim Andersen (Leichssenring, Hamburg), copied note by note for this app from the one in the Royal Danish Library.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 72
+beat: 1
+key: D minor
+colours: #1d3b34 #6fa58c #fbeecb
+mood: petals

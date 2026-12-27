@@ -2,16 +2,20 @@
 
 # Tutti Flute
 
-Sheet music that plays along with you. This is a **library** for [Tutti Academy](https://tutti-academy.github.io/), a free app to practise the flute from the score while the accompaniment sounds.
+<img src="teacher/hold.webp" alt="Aurelia, with her flute" width="190" align="left">
 
-The pieces that come with the app are to play. **Here go the whole books, to study**: methods, studies, duets and works for flute alone, copied note by note from old editions, and compared with them.
+This is the home of **Aurelia**, who teaches the transverse flute in [Tutti Academy](https://tutti-academy.github.io/), a free app to learn an instrument with a teacher, reading the score while the accompaniment plays.
 
-It is also the living example of [how to make a library of your own](#make-your-own-library): everything is done as anybody can do it.
+Here is all that is hers: her face, what she says, her course of thirty-five units, her exercises, and the music that is only for the flute, from the first studies to Bach’s partita. The app only knows how to listen, to play along and to turn the page.
+
+It is also the living example of [how to make a library](#make-your-own), with or without a teacher: everything is done as anybody can do it, and nothing in it is a program.
+
+<br clear="left">
 
 ## Play it
 
 1. Open [Tutti Academy](https://tutti-academy.github.io/) on your phone, tablet or computer. There is nothing to install and no account.
-2. Look for *Studies* or *Flute duets* in the library.
+2. Tell Maestro Tutti, at the door, that you play the flute. Aurelia will be waiting for you.
 
 That is all: this library comes with the app. You can switch it off in *Settings*, *Libraries*, and its pieces work without a connection once you have played them.
 
@@ -19,16 +23,14 @@ That is all: this library comes with the app. You can switch it off in *Settings
 
 | | | Level (1–5) |
 |---|---|---|
-| **Gariboldi** | *Thirty easy and progressive studies*: the first book of studies after the method | 2–4 |
-| **Gariboldi** | The twenty *Études mignonnes*, op. 131 | 2–3 |
-| **Köhler** | *The Progress in Flute Playing*, op. 33: the fifteen easy exercises of book I and the twelve of book II | 3–5 |
-| **Devienne** | The eighteen duets of his *Nouvelle méthode théorique et pratique pour la flûte* (1794), in twelve keys | 2–4 |
-| **Telemann** | The six canonic sonatas, *XIIX Canons mélodieux* (Paris, 1738): both flutes read the same line, a bar or two apart | 4–5 |
-| **Boismortier** | The twelve suites for two flutes, op. 11 and op. 17 (Paris, 1727): 77 dances, preludes and rondeaux | 2–4 |
-| **La Barre** | Three suites for two flutes without bass (1711 and 1713), by the flautist of Louis XIV | 3–4 |
-| **The Water of Tyne** | A song with its band, to see how a piece with a recording is made | 1 |
+| **Studies** | *Gariboldi*, the thirty easy and progressive studies and the twenty *Études mignonnes*, op. 131. *Köhler*, op. 33, books I and II. *Andersen*, the eighteen small studies, op. 41 | 2–5 |
+| **Sonatas** | *Handel*, in C. *Marcello*, op. 2 no. 10. *Philidor*, in D minor. *Boismortier*, op. 44 no. 2. *Valentine*, op. 12 nos. 3 and 5 | 2–5 |
+| **Solo flute** | *Telemann*, the twelve fantasias. *Bach*, the partita. *Quantz*, a capriccio | 3–5 |
+| **Repertoire** | *Bach*, a sonata and a concerto; the solo from Gluck’s *Orphée*, Fauré’s *Sicilienne*, the entr’acte from *Carmen*, Mozart’s *Andante*, Gaubert, Köhler, Nielsen, Pattápio Silva… with their accompaniment | 3–5 |
+| **Duets** | *Devienne*, the eighteen of his method (1794). *Telemann*, the six canonic sonatas (1738). *Boismortier*, the twelve suites of op. 11 and op. 17 (1727). *La Barre*, three suites. *Köhler*, *Mozart*, *Chopin* | 2–5 |
+| **The Water of Tyne** | A song with its band: the example of the guide | 1 |
 
-In a duet you choose a voice, and the app plays the other. More books are on their way.
+In a duet you choose a voice, and the app plays the other.
 
 The complete list, with what each piece says of itself, is at <https://tutti-academy.github.io/tutti-flute/>.
 
@@ -36,6 +38,11 @@ The complete list, with what each piece says of itself, is at <https://tutti-aca
 
 ```
 library.txt          who makes the library, its name and its licence
+teacher/             Aurelia
+   teacher.json      her instrument, her course, her exercises and what she says
+   es.json           the same in Spanish
+   ….webp            her drawings
+   voice.mp3         a few notes of a flute, for the guide of the app
 pieces/              the music: this is what people write
    ….musicxml        the score
    ….2.musicxml      the second voice of a duet
@@ -44,7 +51,7 @@ pieces/              the music: this is what people write
    ….sample.mp3      a few seconds, to know what it is about
    ….more.json       for programs only: how it is played, note by note
 library.py           checks the pieces and turns them into what the app reads
-docs/                the guide
+docs/                the guides
 .github/workflows/   publishes the library by itself after each change
 ```
 
@@ -59,11 +66,13 @@ python library.py try       lends it to the app, on this computer, before publis
 
 When a change reaches the branch `main`, [GitHub builds the library and publishes it](.github/workflows/publish.yml). If something is wrong, it says in which piece and why, and what was published stays as it was.
 
-## Make your own library
+## Make your own
 
 You have scores and want other people to play them with Tutti Academy: your arrangements, the pieces of your music school, the tunes of your region… Put them on a web page of yours, and tell people the address. You do not need permission from anybody, nor to know how to program.
 
 **[Make a library of pieces, step by step](docs/make-a-library.md)**
+
+**[Make a teacher](docs/make-a-teacher.md)**: do you teach an instrument? A library can bring somebody who teaches it.
 
 In short: download [library.py](library.py), run `python library.py new my-library`, put your scores in, run `python library.py build` and upload the result to a repository of yours. If you know how to use git, copy also [publish.yml](.github/workflows/publish.yml), and it will publish itself like this one.
 
@@ -80,7 +89,7 @@ New pieces are welcome too if they are **whole works** (not the famous bit), wor
 ## Licence
 
 - **The music** is in the public domain unless its page says otherwise. Each piece says where its score comes from and its licence, and the app shows it.
-- **Our arrangements, recordings, texts and `library.py`** are under the [GPL-3.0](LICENSE).
+- **Our arrangements, recordings, drawings, texts and `library.py`** are under the [GPL-3.0](LICENSE).
 - **Sounds:** Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
 
 The app and its code are at <https://github.com/tutti-academy/tutti-academy.github.io>.

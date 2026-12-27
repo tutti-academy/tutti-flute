@@ -1,0 +1,18 @@
+title: Concerto in G
+title.es: Concierto en Sol
+subtitle: BWV 986 · Adagio
+subtitle.es: BWV 986 · Adagio
+composer: Johann Sebastian Bach
+collection: Repertoire
+about: The slow movement, very brief: time to make every note sing.
+about.es: El movimiento lento, muy breve: tiempo para cantar cada nota.
+rights: Work in the public domain. Transcribed by Mike Magatagan.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 35
+beat: 1
+key: G major
+colours: #17414a #4f9a8c #fff0bf
+mood: petals
+with: Harp

@@ -1,0 +1,18 @@
+title: Andante in C
+title.es: Andante en Do
+subtitle: K. 315
+subtitle.es: KV 315
+composer: Wolfgang Amadeus Mozart
+collection: Repertoire
+about: Written for flute and orchestra around 1778. Here the piano accompanies you, and the work is complete.
+about.es: Escrito para flauta y orquesta hacia 1778. Aquí te acompaña el piano, con la obra entera.
+rights: Work in the public domain. Score from the 2017 catalogue.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 38
+beat: 1
+key: C major
+colours: #174a3a #7a9b57 #ffe9b0
+mood: petals
+with: Piano
