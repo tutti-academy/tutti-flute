@@ -9,7 +9,7 @@ Open an [issue](https://github.com/tutti-academy/tutti-flute/issues) and tell it
 - [ ] **Fingerings** (`teacher/teacher.json`, `positions`): the thirty-seven notes from low C to the highest one. They come from the usual tables. Would you teach another one first, above all in the third octave?
 - [ ] **Advice on each note** (`says`, beside each position): is it what you would say to a student?
 - [ ] **The lessons** (`lessons`): putting the flute together, the first sound, holding it, the tongue, breathing, drying it, vibrato, double tongue. Is something said too early, too late or badly?
-- [ ] **The order of the course** (`course`): thirty-five units, from B, A and G to a whole partita. Is any step too high?
+- [ ] **The order of the course** (`course`): forty-one units, from B, A and G to a whole partita. Is any step too high?
 - [ ] **Advice on each piece** (`notes`): one sentence before playing it. Is that what one trips over?
 
 ## Pictures for the lessons
@@ -27,7 +27,8 @@ A drawing says in a moment what a sentence cannot. They would go in `teacher/` a
 - [ ] Low B, for flutes with a B foot, and the notes above high C
 - [ ] Fingerings for trills, one by one
 - [ ] Curved heads and small flutes, for children
-- [ ] Studies for the first year: what there is begins in the second
+- [ ] More studies for the first year: there are four of Popp, and none yet for low F, E and D
+- [ ] Lessons on phrasing, on tuning with somebody else, and on nerves
 - [ ] A recording of a real flute, played well and played badly, to check how the app listens
 - [ ] More languages: `teacher/es.json` is the Spanish one, and another is a file like it
 
@@ -35,6 +36,6 @@ A drawing says in a moment what a sentence cannot. They would go in `teacher/` a
 
 Only what is free to share: the composer, and whoever prepared the edition, died long enough ago, or have given their permission.
 
-- [ ] Köhler, op. 33, book III
-- [ ] Gariboldi, op. 132
+- [ ] Gariboldi, op. 132: we only know a modern edition that may not be changed
+- [ ] Soussmann, the first part of his method, for the first weeks
 - [ ] Altès, the studies of his method

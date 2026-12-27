@@ -7,7 +7,7 @@ collection: Sonatas
 about: Four quick notes climb and the top answers. After each run the bass falls silent and you are alone for a moment: keep the pulse there. The end is said again softly, like an echo.
 about.es: Cuatro notas rápidas suben y la de arriba contesta. Después de cada carrera el bajo se calla y te quedas a solas un momento: mantén ahí el pulso. El final se repite bajito, como un eco.
 rights: Work in the public domain. Flute and bass, compared with two old prints, from the edition by Richard Shann (denemo.org), licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Our own keyboard part, worked out from the composer’s figures, and our own recording, under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 4
 bpm: 92

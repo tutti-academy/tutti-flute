@@ -7,7 +7,7 @@ collection: Flute duets
 about: Two rondeaux, G major and G minor, and then the first once more. The print has few notes and many crosses: take the trills from the note above, and let the long D of the second flute hum like a hurdy-gurdy.
 about.es: Dos rondós, en Sol mayor y en Sol menor, y el primero otra vez. El grabado tiene pocas notas y muchas cruces: empieza los trinos por la nota de arriba, y deja que el Re largo de la segunda flauta zumbe como una zanfona.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 3
 bpm: 58

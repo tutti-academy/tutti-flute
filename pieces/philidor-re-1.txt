@@ -7,7 +7,7 @@ collection: Sonatas
 about: A slow song with silences in it: twice everybody stops together, so do not fill the hole. The small notes lean on the beat and take the weight of the note they lead to. The last five bars go slower still.
 about.es: Un canto lento con silencios dentro: dos veces se paran todos a la vez, así que no rellenes el hueco. Las notas pequeñas se apoyan en el pulso y se quedan con el peso de la nota a la que llevan. Los últimos cinco compases van aún más despacio.
 rights: Work in the public domain, from the first book of pieces of 1712. Flute and bass from the edition by Franz-Rudolf Kuhnen (noten.kuhnen-musik.de), CC BY-SA 3.0, compared note by note with the engraving of 1712 and corrected in four places. Our own keyboard part, after the composer’s figures, CC BY-SA 4.0.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 3
 bpm: 33

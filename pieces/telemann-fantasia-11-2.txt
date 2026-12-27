@@ -7,7 +7,7 @@ collection: Solo flute
 about: A few long notes serve as a curtain, and behind it comes a fugue. Its theme starts after a rest and leaps up to three equal notes: whenever you find them, lift the sound a little.
 about.es: Unas notas largas hacen de telón y detrás aparece una fuga. Su tema empieza después de un silencio y salta a tres notas iguales: cada vez que las encuentres, levanta un poco el sonido.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 5
 bpm: 50

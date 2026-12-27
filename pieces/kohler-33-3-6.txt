@@ -1,0 +1,14 @@
+title: Difficult exercise No. 6
+subtitle: C minor · Allegro · Op. 33, book III
+composer: Ernesto Köhler
+collection: Studies
+about: Two notes slurred, first inside the beat and, from bar 8, across it: the second note of each pair is said again by the tongue at the start of the next. Tap the beat with your foot, for the slurs will try to move it. In the sextuplets one note stays still while the others walk; let those be heard.
+rights: Old edition in the public domain: Eight difficult exercises, book III of The Progress in Flute Playing op. 33, by Ernesto Köhler (Carl Fischer, New York, 1905), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 84
+beat: 1
+key: C minor
+colours: #1f2a4d #c47a5a #ffe9c6
+mood: fireflies

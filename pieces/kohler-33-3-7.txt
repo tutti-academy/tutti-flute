@@ -1,0 +1,14 @@
+title: Difficult exercise No. 7
+subtitle: F sharp minor · Allegro spiritoso · Op. 33, book III
+composer: Ernesto Köhler
+collection: Studies
+about: Arpeggios that answer each other, one low and one high, with the accent on the note that changes. In the 3/8 one voice repeats and the other moves: play the moving one alone until you can sing it. Before the return, find the fingering of the high notes without the slur, one at a time.
+rights: Old edition in the public domain: Eight difficult exercises, book III of The Progress in Flute Playing op. 33, by Ernesto Köhler (Carl Fischer, New York, 1905), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 200
+beat: 0.5
+key: F♯ minor
+colours: #1f2a4d #c47a5a #ffe9c6
+mood: fireflies

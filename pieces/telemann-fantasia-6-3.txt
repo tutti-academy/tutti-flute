@@ -7,7 +7,7 @@ collection: Solo flute
 about: A rondo: the refrain always comes back the same, with three different walks in between. It is the way into these fantasias; start here.
 about.es: Un rondó: el estribillo vuelve siempre igual y entre medias hay tres paseos distintos. Es la puerta de entrada a estas fantasías; empieza por aquí.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 3
 bpm: 84

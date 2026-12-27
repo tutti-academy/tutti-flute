@@ -7,7 +7,7 @@ collection: Solo flute
 about: The way into the partita: slow, noble and very singable. The second beat weighs more than the first. With the repeats, so you can decorate a little the second time.
 about.es: La puerta de entrada a la partita: lenta, noble y muy cantable. El segundo tiempo pesa más que el primero. Con las repeticiones, para adornar un poco la segunda vez.
 rights: Work in the public domain. Edition by Jacob Shapiro at Mutopia from the manuscript, CC0.
-licence: LicenseRef-Public-Domain
+licence: CC0-1.0
 credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 4
 bpm: 56

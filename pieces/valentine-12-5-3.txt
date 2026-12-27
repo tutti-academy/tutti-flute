@@ -7,7 +7,7 @@ collection: Sonatas
 about: The heart of the sonata, over a bass that throbs like a pulse. Each phrase stops to breathe: let the silences last. The six last bars, soft and slower, have a tiny cadenza written out.
 about.es: El corazón de la sonata, sobre un bajo que late como un pulso. Cada frase se detiene a respirar: deja que los silencios duren. Los seis últimos compases, suaves y más lentos, llevan escrita una pequeña cadencia.
 rights: Work in the public domain. Flute and bass from the edition by Richard Shann (denemo.org), licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Our own keyboard part, worked out from the composer’s figures, and our own recording, under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 3
 bpm: 58

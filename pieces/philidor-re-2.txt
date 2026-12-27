@@ -7,7 +7,7 @@ collection: Sonatas
 about: The bass goes first with the tune and you answer it a bar later. The end comes twice, as composers in Paris liked: the second time, quietly, like an echo.
 about.es: El bajo sale primero con el tema y tú le contestas un compás después. El final suena dos veces, como gustaba en París: la segunda, bajito, como un eco.
 rights: Work in the public domain, from the first book of pieces of 1712. Flute and bass from the edition by Franz-Rudolf Kuhnen (noten.kuhnen-musik.de), CC BY-SA 3.0, compared note by note with the engraving of 1712 and corrected in four places. Our own keyboard part, after the composer’s figures, CC BY-SA 4.0.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 4
 bpm: 72

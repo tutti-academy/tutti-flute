@@ -7,7 +7,7 @@ collection: Solo flute
 about: A gigue, always in threes. The first two notes, short and firm, announce the theme each time it returns. Decide beforehand where you will breathe.
 about.es: Una giga, siempre de tres en tres. Las dos primeras notas, cortas y firmes, anuncian el tema cada vez que vuelve. Decide de antemano dónde respiras.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 5
 bpm: 80

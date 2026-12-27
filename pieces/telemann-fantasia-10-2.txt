@@ -7,7 +7,7 @@ collection: Solo flute
 about: Crotchets repeated two by two and then a long note: the theme always begins in the middle of the bar. Count two to a bar, and keep the crotchets short and springy.
 about.es: Negras repetidas de dos en dos y después una nota larga: el tema empieza siempre en la mitad del compás. Cuenta dos por compás y toca las negras cortas y elásticas.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 4
 bpm: 92

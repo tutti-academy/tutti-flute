@@ -7,7 +7,7 @@ collection: Sonatas
 about: In G minor, with few notes and long bows of breath. Near the end, flute and bass speak by turns: listen to the bass and answer it.
 about.es: En Sol menor, con pocas notas y frases de aliento largo. Cerca del final, la flauta y el bajo hablan por turnos: escucha al bajo y contéstale.
 rights: Work in the public domain. Flute and bass from the edition by Richard Shann (denemo.org), licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Our own keyboard part, worked out from the composer’s figures, and our own recording, under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 3
 bpm: 72

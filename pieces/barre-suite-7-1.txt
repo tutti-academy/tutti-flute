@@ -7,7 +7,7 @@ collection: Flute duets
 about: Only fourteen bars, made of long notes that rub against each other and give way. Enter without an accent and tune every clash before you leave it.
 about.es: Solo catorce compases, hechos de notas largas que se rozan y ceden. Entra sin acento y afina cada roce antes de soltarlo.
 rights: Work in the public domain, from the pieces for two flutes without bass of 1713. Edition by Franz-Rudolf Kuhnen (noten.kuhnen-musik.de), CC BY-SA 3.0, brought into this app under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-3.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 3
 bpm: 60

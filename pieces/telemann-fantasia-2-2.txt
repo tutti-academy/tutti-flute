@@ -7,7 +7,7 @@ collection: Solo flute
 about: Nine bars in C major, full of written-out ornaments. Count in quavers at first: the triplets and the fast notes should sound improvised, yet land on time.
 about.es: Nueve compases en Do mayor, llenos de adornos escritos. Cuenta en corcheas al principio: los tresillos y las fusas han de sonar improvisados, pero caen a tiempo.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 4
 bpm: 44

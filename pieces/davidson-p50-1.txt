@@ -1,0 +1,14 @@
+title: Oh, that I had wings like a dove
+subtitle: Duet from Davidson’s collection
+composer: James Kent
+collection: Flute duets
+about: A slow song in which the second flute begins and you answer two bars later. Count the minims, three to a bar, and breathe in the rests, which are where the words would end.
+rights: Old edition in the public domain: Davidson’s Musical Miracles, 84 Duets for a Shilling (London, about 1860), copied note by note for this app from the copy in the National Library of Scotland. The arranger is not named.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 1
+bpm: 66
+beat: 2
+key: G major
+colours: #1b2f52 #7f9fcf #fdeccb
+mood: stars

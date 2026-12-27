@@ -7,7 +7,7 @@ collection: Sonatas
 about: It walks with its head high: the short notes are sharp and close to the next one. In the quick groups, tongue the first note and slur the three that follow.
 about.es: Camina con la cabeza alta: las notas cortas son afiladas y van pegadas a la siguiente. En los grupos rápidos, ataca la primera nota y liga las tres que siguen.
 rights: Work in the public domain. Flute and bass, compared with two old prints, from the edition by Richard Shann (denemo.org), licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Our own keyboard part, worked out from the composer’s figures, and our own recording, under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 4
 bpm: 66

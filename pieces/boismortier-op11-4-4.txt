@@ -7,7 +7,7 @@ collection: Flute duets
 about: Another piece without a title: gently, and in three. The second flute follows two bars behind until both reach the same phrase; the end is said twice, the second time as an echo.
 about.es: Otra pieza sin título: con dulzura y a tres. La segunda flauta sigue dos compases por detrás hasta que las dos llegan a la misma frase; el final se dice dos veces: la segunda, como un eco.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 2
 bpm: 80

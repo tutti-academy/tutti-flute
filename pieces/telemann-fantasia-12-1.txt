@@ -7,7 +7,7 @@ collection: Solo flute
 about: The last fantasia, and it has everything: twice a Grave that breaks into an Allegro, then a few sweet bars of broken chords and a last dash. Change character, not only speed.
 about.es: La última fantasía, y lo tiene todo: dos veces un Grave que rompe en un Allegro, después unos compases dulces de acordes desplegados y una última carrera. Cambia de carácter, no solo de velocidad.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 5
 bpm: 66

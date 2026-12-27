@@ -1,0 +1,14 @@
+title: Difficult exercise No. 4
+subtitle: B minor · Moderato · Op. 33, book III
+composer: Ernesto Köhler
+collection: Studies
+about: Everything that is said very loud comes back as an echo: change the speed of the air and not the pitch. The sextuplets run on their own if you think of the first note of each. Where two notes are slurred and the others have dots, let the slur give the push and keep the tongue light.
+rights: Old edition in the public domain: Eight difficult exercises, book III of The Progress in Flute Playing op. 33, by Ernesto Köhler (Carl Fischer, New York, 1905), copied note by note for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 69
+beat: 1
+key: B minor
+colours: #1f2a4d #c47a5a #ffe9c6
+mood: fireflies

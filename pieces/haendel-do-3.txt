@@ -7,7 +7,7 @@ collection: Sonatas
 about: The heart of the sonata, in A minor. The cello repeats its steps and you sing above it with very few notes: it is all in the sound.
 about.es: El corazón de la sonata, en La menor. El violonchelo repite su paso y tú cantas encima, con muy pocas notas: todo está en el sonido.
 rights: Work in the public domain. Flute and bass from the edition by Björn Sothmann at Mutopia, after Chrysander’s (1879), CC BY-SA 4.0. Our own keyboard part, CC BY-SA 4.0.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 3
 bpm: 60

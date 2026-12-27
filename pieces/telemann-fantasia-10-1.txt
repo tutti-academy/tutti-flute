@@ -7,7 +7,7 @@ collection: Solo flute
 about: Broken chords in even quavers that draw a tune on top and a bass below. “A tempo giusto” means neither fast nor slow, and always the same. With both its repeats.
 about.es: Acordes desplegados en corcheas iguales que dibujan una melodía arriba y un bajo abajo. «A tempo giusto» quiere decir ni deprisa ni despacio, y siempre igual. Con sus dos repeticiones.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 4
 bpm: 112

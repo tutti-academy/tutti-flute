@@ -1,0 +1,14 @@
+title: Study around E
+subtitle: Op. 387, page 7, eighth tune
+composer: Wilhelm Popp
+collection: Studies
+about: Everything stays between C and high G, so D to C is the only hard step. Say the dotted beat of bar 4 aloud before you play it: one, two-and, three.
+rights: Old edition in the public domain: Erster Flötenunterricht op. 387 by Wilhelm Popp (Peters, Leipzig, 1887), copied note by note for this app from the scan at the Internet Archive.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 1
+bpm: 96
+beat: 1
+key: C major
+colours: #2a4a34 #87ae78 #fff0c8
+mood: petals

@@ -7,7 +7,7 @@ collection: Flute duets
 about: Dotted notes throughout: long and proud, short and late. In the second half the lower flute copies the upper one, a bar behind, before both walk home together.
 about.es: Puntillos de principio a fin: la larga, orgullosa; la corta, tarde. En la segunda mitad la flauta de abajo copia a la de arriba, un compás después, antes de volver juntas a casa.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 2
 bpm: 84

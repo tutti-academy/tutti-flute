@@ -7,7 +7,7 @@ collection: Flute duets
 about: An old processional dance, long out of fashion in 1727, treated here with good humour. Mind the two endings of each half: the second is the one that lets you go on.
 about.es: Una danza antigua de procesión, pasada de moda hacía mucho en 1727 y tratada aquí con buen humor. Cuidado con las dos casillas de cada mitad: la segunda es la que te deja seguir.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 2
 bpm: 60

@@ -7,7 +7,7 @@ collection: Flute duets
 about: Long notes tied over the beat, first in one flute and then in the other, make sweet collisions that melt a moment later. Swell a little on the tie and lean on the clash.
 about.es: Notas largas que pasan por encima del pulso, primero en una flauta y luego en la otra, y que chocan con dulzura para deshacerse enseguida. Crece un poco en la nota tenida y apóyate en el choque.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 3
 bpm: 42

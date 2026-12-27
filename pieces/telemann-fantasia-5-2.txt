@@ -7,7 +7,7 @@ collection: Solo flute
 about: The nine detached notes at the start are the bass of the whole movement: they come back hidden under the quavers, in one key after another. Find them, mark them, and lean on them.
 about.es: Las nueve notas sueltas del principio son el bajo de todo el movimiento: vuelven escondidas bajo las corcheas, en una tonalidad tras otra. Búscalas, márcalas y apóyate en ellas.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 5
 bpm: 84

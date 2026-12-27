@@ -7,7 +7,7 @@ collection: Flute duets
 about: A royal entrance in miniature: a stately beginning, a fugue in 3/8 that starts running without warning, and the slow steps again at the end. The crotchet keeps the same speed all through; only the bars change size.
 about.es: Una entrada real en miniatura: un comienzo majestuoso, una fuga en 3/8 que echa a correr sin avisar y los pasos lentos otra vez al final. La negra va siempre a la misma velocidad; solo cambia el tamaño del compás.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 3
 bpm: 50

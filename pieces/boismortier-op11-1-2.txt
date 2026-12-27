@@ -7,7 +7,7 @@ collection: Flute duets
 about: Named after the little French bagpipe this book was written for. The refrain is soft and round; in the last episode the second flute copies the first one bar behind, so leave it room to be heard.
 about.es: Lleva el nombre de la pequeña gaita francesa para la que se escribió este libro. El estribillo es suave y redondo; en el último episodio la segunda flauta copia a la primera un compás después: déjale sitio para que se oiga.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 3
 bpm: 58

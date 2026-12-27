@@ -7,7 +7,7 @@ collection: Sonatas
 about: Two swings in every bar. In the second half you go up the stairs and wait, and the bass goes up them after you: count the silence, it is part of the game.
 about.es: Dos balanceos en cada compás. En la segunda parte subes la escalera y esperas, y el bajo la sube detrás de ti: cuenta el silencio, que es parte del juego.
 rights: Work in the public domain. Flute and bass, corrected with the print of 1733, from the edition by Richard Shann (denemo.org), licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0: not to be sold). Our own keyboard part, worked out from the composer’s figures, and our own recording, under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-NC-SA-4.0
 credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 4
 bpm: 70

@@ -7,7 +7,7 @@ collection: Flute duets
 about: A fast little minuet from Brittany, one beat to the bar. Just before the end of each one, two bars of three turn into one of three crotchets: count six and enjoy the stumble.
 about.es: Un minueto pequeño y rápido de Bretaña, a un pulso por compás. Justo antes del final de cada uno, dos compases de tres se convierten en uno de tres negras: cuenta seis y disfruta del tropiezo.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 3
 bpm: 64

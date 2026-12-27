@@ -7,7 +7,7 @@ collection: Flute duets
 about: Two flutes running after each other at one bar’s distance, up to a high C that each of them holds in turn. When you hold, get out of the way; when you move, make sure you are heard.
 about.es: Dos flautas que corren una detrás de otra, a un compás de distancia, hasta un Do agudo que sostienen por turnos. Cuando sostengas, apártate; cuando te muevas, que se te oiga.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 3
 bpm: 116

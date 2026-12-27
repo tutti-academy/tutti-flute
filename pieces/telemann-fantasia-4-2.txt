@@ -7,7 +7,7 @@ collection: Solo flute
 about: The theme goes against the bar: a short note and then a long one. The bars of leaping quavers hide two voices, one below and one above; practise them apart.
 about.es: El tema va a contrapié: una nota corta y después una larga. Los compases de corcheas a saltos esconden dos voces, una abajo y otra arriba; estúdialas por separado.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 4
 bpm: 104

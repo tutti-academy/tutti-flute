@@ -7,7 +7,7 @@ collection: Sonatas
 about: The finale, in dance time and full of trills. Begin with short ones: three or four notes are enough. The bass never stops, but you may breathe.
 about.es: El final, a ritmo de danza y lleno de trinos. Los trinos empiezan cortos: tres o cuatro notas bastan. El bajo no para, tú sí respiras.
 rights: Work in the public domain. Flute and bass from the edition by Björn Sothmann at Mutopia, after Chrysander’s (1879), CC BY-SA 4.0. Our own keyboard part, CC BY-SA 4.0.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 4
 bpm: 46.6667

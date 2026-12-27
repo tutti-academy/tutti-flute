@@ -7,7 +7,7 @@ collection: Solo flute
 about: Two voices answering each other in leaps. Practise only the low notes, then only the high ones, and put them together at the end. The bars marked piano are an echo.
 about.es: Dos voces que se contestan a saltos. Practica solo las notas graves, luego solo las agudas, y júntalas al final. Los compases marcados piano son un eco.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 5
 bpm: 46

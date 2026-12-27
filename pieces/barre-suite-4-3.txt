@@ -7,7 +7,7 @@ collection: Flute duets
 about: The sad tune of the start comes three times, and each time the second flute follows it two bars behind. Both couplets have a chain of sighs, a step lower each time: lean on every tied note and let go.
 about.es: La melodía triste del principio suena tres veces, y cada vez la segunda flauta la sigue dos compases por detrás. En las dos coplas hay una cadena de suspiros, cada uno un paso más abajo: apóyate en cada nota ligada y suéltala.
 rights: Work in the public domain, from the pieces for two flutes without bass of 1711. Edition by Franz-Rudolf Kuhnen (noten.kuhnen-musik.de), CC BY-SA 3.0, brought into this app under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-3.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 3
 bpm: 76

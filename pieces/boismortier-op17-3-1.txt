@@ -7,7 +7,7 @@ collection: Flute duets
 about: Tenderly: a tune in short breaths of two bars that comes back whole after its only episode. Each upbeat G leans over the bar line; do not breathe between it and the next note.
 about.es: Con ternura: una melodía de respiraciones cortas, de dos compases, que vuelve entera después de su único episodio. Cada Sol de anacrusa se inclina sobre la barra; no respires entre él y la nota siguiente.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 2
 bpm: 84

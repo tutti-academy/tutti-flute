@@ -7,7 +7,7 @@ collection: Solo flute
 about: A dance with character to finish. Quavers detached, semiquavers light. Each phrase starts before the bar line: let that push be heard.
 about.es: Un baile con carácter para terminar. Las corcheas, sueltas; las semicorcheas, ligeras. Cada frase empieza antes del compás: que se note el impulso.
 rights: Work in the public domain. Edition by Jacob Shapiro at Mutopia from the manuscript, CC0.
-licence: LicenseRef-Public-Domain
+licence: CC0-1.0
 credits: Sounds: VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 5
 bpm: 80

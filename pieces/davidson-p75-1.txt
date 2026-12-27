@@ -1,0 +1,14 @@
+title: Though no mines are here
+subtitle: Venetian air, duet from Davidson’s collection
+composer: Traditional
+collection: Flute duets
+about: Groups of four semiquavers that come down like steps from D to A. Practise them slowly with the tongue, in the tempo of the last group and not of the first; the two flutes have to land together.
+rights: Old edition in the public domain: Davidson’s Musical Miracles, 84 Duets for a Shilling (London, about 1860), copied note by note for this app from the copy in the National Library of Scotland. The arranger is not named.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 2
+bpm: 54
+beat: 1
+key: F major
+colours: #123f52 #5fa7b5 #ffe2b8
+mood: fireflies

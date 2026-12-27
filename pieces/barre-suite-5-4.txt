@@ -7,7 +7,7 @@ collection: Flute duets
 about: Its tune falls and then leaps up a sixth, so you will always recognise it when it returns. The long tied notes are the ones that clash and resolve: keep them alive to the end.
 about.es: El tema cae y luego salta una sexta hacia arriba, así que siempre lo reconocerás cuando vuelva. Las notas largas ligadas son las que chocan y se resuelven: mantenlas vivas hasta el final.
 rights: Work in the public domain, from the pieces for two flutes without bass of 1711. Edition by Franz-Rudolf Kuhnen (noten.kuhnen-musik.de), CC BY-SA 3.0, brought into this app under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-3.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 4
 bpm: 84

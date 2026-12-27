@@ -7,7 +7,7 @@ collection: Flute duets
 about: Merry and busy, with semiquavers passed from flute to flute. Practise in groups of four plus one, always landing on the beat, and the long runs will come together by themselves.
 about.es: Alegre y atareada, con semicorcheas que pasan de una flauta a otra. Practica en grupos de cuatro más una, cayendo siempre en el pulso, y las carreras largas se juntarán solas.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 4
 bpm: 84

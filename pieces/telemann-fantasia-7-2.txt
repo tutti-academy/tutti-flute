@@ -7,7 +7,7 @@ collection: Solo flute
 about: A tune to whistle on the way home. The first eight bars return in the middle and once more to finish; between them, the repeated low notes should bounce like a drum.
 about.es: Una melodía para ir silbando a casa. Los ocho primeros compases vuelven a la mitad y otra vez para terminar; entre ellos, las notas graves repetidas han de botar como un tambor.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 3
 bpm: 84

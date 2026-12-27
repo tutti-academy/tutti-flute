@@ -7,7 +7,7 @@ collection: Sonatas
 about: A tiny quick dance to say goodbye. One step to a bar: the small turn at the beginning is light, and the weight falls on the note after it.
 about.es: Una danza rápida y diminuta para despedirse. Un paso por compás: el giro pequeño del principio es ligero y el peso cae en la nota que viene después.
 rights: Work in the public domain. Flute and bass, compared with two old prints, from the edition by Richard Shann (denemo.org), licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Our own keyboard part, worked out from the composer’s figures, and our own recording, under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 4
 bpm: 63.3333

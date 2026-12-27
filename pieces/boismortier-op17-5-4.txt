@@ -7,7 +7,7 @@ collection: Flute duets
 about: The long piece of the suite: a graceful rondeau in C major, another in C minor and the first to finish. The refrain is varied when it returns, and the flats of the middle one come and go, so mark them.
 about.es: La pieza larga de la suite: un rondó gracioso en Do mayor, otro en Do menor y el primero para acabar. El estribillo vuelve variado, y los bemoles del segundo van y vienen: márcalos.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 4
 bpm: 58

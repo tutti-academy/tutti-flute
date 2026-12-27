@@ -6,7 +6,7 @@
 
 This is the home of **Aurelia**, who teaches the transverse flute in [Tutti Academy](https://tutti-academy.github.io/), a free app to learn an instrument with a teacher, reading the score while the accompaniment plays.
 
-Here is all that is hers: her face, what she says, her course of thirty-five units, her lessons about each note of the flute, her exercises, and the music that is only for the flute, from the first studies to Bach’s partita. The app only knows how to listen, to play along and to turn the page.
+Here is all that is hers: her face, what she says, her course of forty-one units, her lessons about each note of the flute, her exercises, and the music that is only for the flute, from the first studies to Bach’s partita. The app only knows how to listen, to play along and to turn the page.
 
 It is also the living example of [how to make a library](#make-your-own), with or without a teacher: everything is done as anybody can do it, and nothing in it is a program.
 
@@ -23,11 +23,11 @@ That is all: this library comes with the app. You can switch it off in *Settings
 
 | | | Level (1–5) |
 |---|---|---|
-| **Studies** | *Gariboldi*, the thirty easy and progressive studies and the twenty *Études mignonnes*, op. 131. *Köhler*, op. 33, books I and II. *Andersen*, the eighteen small studies, op. 41 | 2–5 |
+| **Studies** | *Gariboldi*, the thirty easy and progressive studies and the twenty *Études mignonnes*, op. 131. *Popp*, four for the first year. *Köhler*, op. 33, the three books. *Andersen*, the eighteen small studies, op. 41 | 1–5 |
 | **Sonatas** | *Handel*, in C. *Marcello*, op. 2 no. 10. *Philidor*, in D minor. *Boismortier*, op. 44 no. 2. *Valentine*, op. 12 nos. 3 and 5 | 2–5 |
 | **Solo flute** | *Telemann*, the twelve fantasias. *Bach*, the partita. *Quantz*, a capriccio | 3–5 |
 | **Repertoire** | *Bach*, a sonata and a concerto; the solo from Gluck’s *Orphée*, Fauré’s *Sicilienne*, the entr’acte from *Carmen*, Mozart’s *Andante*, Gaubert, Köhler, Nielsen, Pattápio Silva… with their accompaniment | 3–5 |
-| **Duets** | *Devienne*, the eighteen of his method (1794). *Telemann*, the six canonic sonatas (1738). *Boismortier*, the twelve suites of op. 11 and op. 17 (1727). *La Barre*, three suites. *Köhler*, *Mozart*, *Chopin* | 2–5 |
+| **Duets** | *Devienne*, the eighteen of his method (1794). *Telemann*, the six canonic sonatas (1738). *Boismortier*, the twelve suites of op. 11 and op. 17 (1727). *La Barre*, three suites. Three from *Davidson’s* collection, to begin with. *Köhler*, *Mozart*, *Chopin* | 1–5 |
 | **The Water of Tyne** | A song with its band: the example of the guide | 1 |
 
 In a duet you choose a voice, and the app plays the other.

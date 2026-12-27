@@ -7,7 +7,7 @@ collection: Flute duets
 about: A ceremonious entry in dotted steps, the second flute one bar behind. The tied minims pull against the other part from the middle on: hold them to the end and let the next note release them.
 about.es: Una entrada de ceremonia con pasos de puntillo, la segunda flauta un compás por detrás. Desde la mitad, las notas ligadas tiran de la otra voz: sostenlas hasta el final y deja que las suelte la siguiente.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 3
 bpm: 42

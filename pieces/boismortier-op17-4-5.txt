@@ -7,7 +7,7 @@ collection: Flute duets
 about: It opens with a leap up to G and then steps down gracefully. In the second half there are two bars of a single repeated note: give them a direction, do not let them stand still.
 about.es: Empieza con un salto hasta el Sol y baja los escalones con gracia. En la segunda mitad hay dos compases de una sola nota repetida: dales dirección, que no se queden parados.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 2
 bpm: 126

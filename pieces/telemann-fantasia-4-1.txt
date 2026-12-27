@@ -7,7 +7,7 @@ collection: Solo flute
 about: Dotted sighs that start before the beat, and semiquavers that sing in between. Count in quavers so that the demisemiquavers fall in their place. Near the end, the bars marked piano are an echo.
 about.es: Suspiros con puntillo que empiezan antes del tiempo y, entre medias, semicorcheas que cantan. Cuenta en corcheas para que las fusas caigan en su sitio. Cerca del final, los compases marcados piano son un eco.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 4
 bpm: 92

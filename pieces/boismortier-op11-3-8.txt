@@ -7,7 +7,7 @@ collection: Flute duets
 about: The first in C major, with the second flute stepping into the footprints of the first; the other in C minor, a little shadow; and back to the light. Same speed for both.
 about.es: El primero en Do mayor, con la segunda flauta pisando las huellas de la primera; el otro en Do menor, una pequeña sombra; y vuelta a la luz. La misma velocidad para los dos.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 2
 bpm: 76

@@ -7,7 +7,7 @@ collection: Flute duets
 about: Grave, says Boismortier, but it must still walk. The second flute repeats the opening two bars behind; at the end the last phrase is written twice, so play it softer the second time.
 about.es: Grave, dice Boismortier, pero tiene que andar. La segunda flauta repite el comienzo dos compases por detrás; al final la última frase viene escrita dos veces: toca la segunda más suave.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 2
 bpm: 60

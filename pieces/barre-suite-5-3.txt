@@ -7,7 +7,7 @@ collection: Flute duets
 about: A slow dance in the form of a rondeau: its eight bars come back after each couplet. Do not hurry the second beat, which is where a sarabande sits down.
 about.es: Una danza lenta en forma de rondó: sus ocho compases vuelven después de cada copla. No tengas prisa en el segundo tiempo, que es donde se sienta una zarabanda.
 rights: Work in the public domain, from the pieces for two flutes without bass of 1711. Edition by Franz-Rudolf Kuhnen (noten.kuhnen-musik.de), CC BY-SA 3.0, brought into this app under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-3.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 3
 bpm: 69

@@ -1,0 +1,14 @@
+title: Saxon Air
+subtitle: Duet from Davidson’s collection
+composer: Traditional
+collection: Flute duets
+about: Two wide beats to a bar, and each half is played twice. In the second half high G keeps coming back while the note under it climbs from B to E: let G be an echo and bring out the notes that climb.
+rights: Old edition in the public domain: Davidson’s Musical Miracles, 84 Duets for a Shilling (London, about 1860), copied note by note for this app from the copy in the National Library of Scotland. The arranger is not named.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 1
+bpm: 64
+beat: 1.5
+key: C major
+colours: #24483f #7fb29a #fff0c4
+mood: petals

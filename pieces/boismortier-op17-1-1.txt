@@ -7,7 +7,7 @@ collection: Flute duets
 about: One flute opens and the other answers a bar later with the same words. The semiquavers walk, they do not run: keep the long note at the start alive until they begin.
 about.es: Una flauta abre y la otra responde un compás después con las mismas palabras. Las semicorcheas caminan, no corren: mantén viva la nota larga del principio hasta que empiecen.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 3
 bpm: 76

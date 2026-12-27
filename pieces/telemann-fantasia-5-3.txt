@@ -7,7 +7,7 @@ collection: Solo flute
 about: A gigue with a hop in it: the dotted figure is long, very short, short. The slurred pairs begin on the short note, so give that one the weight. With both its repeats.
 about.es: Una giga que da saltitos: la figura con puntillo es larga, cortísima, corta. Las parejas ligadas empiezan en la nota corta, así que el peso es para ella. Con sus dos repeticiones.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 3
 bpm: 68

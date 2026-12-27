@@ -7,7 +7,7 @@ collection: Flute duets
 about: A march for a small procession. The quavers go up and down by step, nearly always in thirds, so the two flutes should sound like one instrument with two throats.
 about.es: Una marcha para una procesión pequeña. Las corcheas suben y bajan por grados, casi siempre en terceras: las dos flautas deben sonar como un solo instrumento con dos gargantas.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 2
 bpm: 63

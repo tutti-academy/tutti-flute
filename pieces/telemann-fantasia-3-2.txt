@@ -7,7 +7,7 @@ collection: Solo flute
 about: A gigue in quavers, with both its repeats. The long C sharp comes three times while the bass moves below: let it grow, and do not let it go flat.
 about.es: Una giga en corcheas, con sus dos repeticiones. El Do sostenido largo suena tres veces mientras el bajo se mueve por debajo: hazlo crecer, y que no se te baje la afinación.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 4
 bpm: 84

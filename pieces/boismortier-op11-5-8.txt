@@ -7,7 +7,7 @@ collection: Flute duets
 about: Two quick dances in G major, one beat to the bar. Just before the end of each, two bars join into three long steps: count it aloud together once before you play it.
 about.es: Dos danzas rápidas en Sol mayor, a un pulso por compás. Justo antes del final de cada una, dos compases se juntan en tres pasos largos: contadlo en voz alta una vez antes de tocarlo.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 3
 bpm: 64

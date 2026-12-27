@@ -7,7 +7,7 @@ collection: Solo flute
 about: A short dance in 3/8 with both its repeats. Think of one beat to a bar and let the semiquavers lead to the next one.
 about.es: Una danza corta en 3/8 con sus dos repeticiones. Piensa en un solo pulso por compás y deja que las semicorcheas te lleven al siguiente.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 4
 bpm: 152

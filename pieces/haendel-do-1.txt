@@ -7,7 +7,7 @@ collection: Sonatas
 about: The first of five scenes. Long notes that unfold into arpeggios, and dotted rhythms that walk. It ends in suspense, asking for the Allegro.
 about.es: La primera de cinco escenas. Notas largas que se desperezan en arpegio y puntillos que caminan. Termina en suspenso: pide que llegue el Allegro.
 rights: Work in the public domain. Flute and bass from the edition by Björn Sothmann at Mutopia, after Chrysander’s (1879), CC BY-SA 4.0. Our own keyboard part, CC BY-SA 4.0.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 3
 bpm: 50

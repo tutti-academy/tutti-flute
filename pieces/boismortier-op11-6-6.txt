@@ -7,7 +7,7 @@ collection: Flute duets
 about: In the second half the first flute begins every phrase alone and the other joins it a bar later. Those lonely bars are yours: play them as if you were inviting somebody to dance.
 about.es: En la segunda mitad la primera flauta empieza sola cada frase y la otra se le une un compás después. Esos compases a solas son tuyos: tócalos como quien saca a bailar a alguien.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 2
 bpm: 126

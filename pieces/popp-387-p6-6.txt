@@ -1,0 +1,14 @@
+title: Study with C sharp
+subtitle: Op. 387, page 6, No. 6
+composer: Wilhelm Popp
+collection: Studies
+about: The C sharp in the middle of the staff has hardly any fingers down, and here it comes five times between D, B and A. Hold the flute still with the right little finger and the thumb, and listen that C sharp is no weaker than its neighbours.
+rights: Old edition in the public domain: Erster Flötenunterricht op. 387 by Wilhelm Popp (Peters, Leipzig, 1887), copied note by note for this app from the scan at the Internet Archive.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 1
+bpm: 80
+beat: 1
+key: G major
+colours: #1d3a4a #6f9fb0 #ffe9c4
+mood: petals

@@ -7,7 +7,7 @@ collection: Flute duets
 about: A village round dance. In the middle one flute spins on the same few notes while the other rocks between two underneath: that is the drone of the instruments this book was also written for.
 about.es: Un corro de pueblo. En medio, una flauta gira sobre las mismas notas mientras la otra se mece entre dos por debajo: es el bordón de los instrumentos para los que también se escribió este libro.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 2
 bpm: 76

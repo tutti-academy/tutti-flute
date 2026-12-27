@@ -7,7 +7,7 @@ collection: Flute duets
 about: One gavotte in G major and one in G minor, where the F keeps changing colour, now natural, now sharp. Then the first again, without repeats.
 about.es: Una gavota en Sol mayor y otra en Sol menor, donde el Fa cambia de color, unas veces natural y otras sostenido. Luego la primera otra vez, sin repeticiones.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 3
 bpm: 88

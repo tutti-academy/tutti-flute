@@ -7,7 +7,7 @@ collection: Flute duets
 about: The first flute begins alone, with a tune that climbs and thinks better of it; the second answers lower down. In the second half listen to how each of you leaves a bar free for the other to speak.
 about.es: La primera flauta empieza sola, con una melodía que sube y se lo piensa mejor; la segunda le contesta más abajo. En la segunda mitad, fíjate en cómo cada una deja un compás libre para que hable la otra.
 rights: Work in the public domain, from the pieces for two flutes without bass of 1711. Edition by Franz-Rudolf Kuhnen (noten.kuhnen-musik.de), CC BY-SA 3.0, brought into this app under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-3.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 3
 bpm: 72

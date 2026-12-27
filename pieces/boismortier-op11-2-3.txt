@@ -7,7 +7,7 @@ collection: Flute duets
 about: The great piece of the book: G minor, a clearing in G major, and G minor again, with hardly a phrase that is not repeated. Choose a colour for each section before you start, and breathe on the rests, for there are few.
 about.es: La gran pieza del libro: Sol menor, un claro en Sol mayor y otra vez Sol menor, casi sin una frase que no se repita. Elige un color para cada parte antes de empezar y respira en los silencios, que hay pocos.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.
-licence: LicenseRef-Public-Domain
+licence: CC-BY-SA-4.0
 credits: Sounds: Cams Flute (Campbell Barton).
 level: 4
 bpm: 104
