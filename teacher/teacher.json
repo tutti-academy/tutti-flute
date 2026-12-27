@@ -963,7 +963,7 @@
         },
         {
           "says": "First, only air, without the flute. Blow on your palm: a thin and cold stream, as if you were cooling soup.",
-          "blow": {"seconds": 3, "times": 3}
+          "blow": {"seconds": 3, "times": 3, "air": true}
         },
         {
           "says": "Now the head, with its closed end to your left. Rest the plate just under your lower lip: the edge of the hole touches where the red begins.",
@@ -1503,7 +1503,7 @@
       "steps": [
         {
           "says": "Put your hand before your mouth and whisper “too”. Do you feel a little knock of air? That is how a note begins.",
-          "blow": {"seconds": 1, "times": 3}
+          "blow": {"seconds": 1, "times": 3, "air": true}
         },
         {
           "says": "The tip of the tongue touches behind the upper teeth, and lets go. It opens the door, and the air was already waiting.",
@@ -1654,7 +1654,7 @@
         },
         {
           "says": "Hold a strip of paper before your lips, and blow so that it stays up, always at the same height.",
-          "blow": {"seconds": 4, "times": 3}
+          "blow": {"seconds": 4, "times": 3, "air": true}
         },
         {"says": "The same air, now in a G.", "blow": {"seconds": 3, "times": 3, "note": 67}},
         {
@@ -2132,7 +2132,7 @@
         },
         {
           "says": "Let it out saying “sss”, always the same, like a tyre with a very small hole.",
-          "blow": {"seconds": 8, "times": 2}
+          "blow": {"seconds": 8, "times": 2, "air": true}
         },
         {
           "says": "Between two phrases there is hardly time. In one beat of silence, breathe, and tap the others.",
@@ -2169,10 +2169,10 @@
           "says": "Do you remember the head alone? Slow air that goes down, or lips forward and fast air. It is the same thing.",
           "picture": "lesson-two-airs"
         },
-        {"says": "First the low one, wide and calm.", "blow": {"seconds": 3, "times": 2, "note": 67}},
+        {"says": "First the low one, wide and calm.", "blow": {"seconds": 3, "times": 2, "note": 67, "exact": true}},
         {
           "says": "Now make the window of your lips smaller, as if you said “pooh”, and bring it nearer to the far edge.",
-          "blow": {"seconds": 1.5, "times": 3, "note": 79}
+          "blow": {"seconds": 1.5, "times": 3, "note": 79, "exact": true}
         },
         {
           "says": "It only comes when you blow very hard.",
@@ -2241,7 +2241,7 @@
         },
         {
           "says": "If E cracks and falls to the one below, bring your lips a little forward. Do not push.",
-          "blow": {"seconds": 2, "times": 3, "note": 76}
+          "blow": {"seconds": 2, "times": 3, "note": 76, "exact": true}
         },
         {
           "says": "A little star, that goes up to E. Afterwards, the four new notes.",
@@ -2366,7 +2366,7 @@
           "says": "Low notes do not like strength. Relax the corners of your lips, open the window a little, and aim downwards.",
           "picture": "lesson-two-airs"
         },
-        {"says": "E, as if you were misting a window.", "blow": {"seconds": 3, "times": 3, "note": 64}},
+        {"says": "E, as if you were misting a window.", "blow": {"seconds": 3, "times": 3, "note": 64, "exact": true}},
         {
           "says": "Go down one step at a time. If one goes out, go back to the last one that sounded, and try from there.",
           "tune": {"music": "G4:2 F#4:2 | G4:2 E4:2 | F#4 E4 D4:2", "bpm": 60}
@@ -2381,7 +2381,7 @@
         },
         {
           "says": "And D, with everything closed. Feel how the whole flute trembles under your fingers.",
-          "blow": {"seconds": 2, "times": 3, "note": 62}
+          "blow": {"seconds": 2, "times": 3, "note": 62, "exact": true}
         },
         {
           "says": "The star again, but now from low D. Low, and beautiful. Then the two new notes.",
@@ -2684,11 +2684,11 @@
         },
         {
           "says": "High B, with only thumb and index finger. Hold the flute with its three points, and let it ring.",
-          "blow": {"seconds": 2, "times": 3, "note": 83}
+          "blow": {"seconds": 2, "times": 3, "note": 83, "exact": true}
         },
         {
           "says": "Rest your lips before they ask for it: play something low, and come back.",
-          "blow": {"seconds": 3, "times": 1, "note": 62}
+          "blow": {"seconds": 3, "times": 1, "note": 62, "exact": true}
         },
         {
           "says": "Up to C and down again, like throwing a ball. It is lightest at the top.",
@@ -2935,7 +2935,7 @@
         },
         {
           "says": "Short and without fear. The air is ready before the tongue lets go.",
-          "blow": {"seconds": 1.5, "times": 3, "note": 86}
+          "blow": {"seconds": 1.5, "times": 3, "note": 86, "exact": true}
         },
         {
           "says": "A fanfare from the top of the tower. Then D alone.",
@@ -3416,7 +3416,7 @@
         },
         {
           "says": "Slow, wide and warm air, lips relaxed, aimed at the bottom of the hole.",
-          "blow": {"seconds": 3, "times": 3, "note": 60}
+          "blow": {"seconds": 3, "times": 3, "note": 60, "exact": true}
         },
         {
           "says": "Come down to it by steps, without the tongue. D has to be good for C to be good.",
@@ -3471,7 +3471,7 @@
         },
         {
           "says": "Low E, long. While it lasts, move the angle of the air a hair, until it fills with metal.",
-          "blow": {"seconds": 6, "times": 2, "note": 64}
+          "blow": {"seconds": 6, "times": 2, "note": 64, "exact": true}
         },
         {
           "says": "The last floor, with the same care.",
@@ -3723,19 +3723,19 @@
         },
         {
           "says": "Low D, round. Keep the fingers there for the whole lesson.",
-          "blow": {"seconds": 3, "times": 1, "note": 62}
+          "blow": {"seconds": 3, "times": 1, "note": 62, "exact": true}
         },
         {
           "says": "With faster air, the first one: D, an octave higher. You know it from the first day.",
-          "blow": {"seconds": 2, "times": 2, "note": 74}
+          "blow": {"seconds": 2, "times": 2, "note": 74, "exact": true}
         },
         {
           "says": "Close the lips a little more, without moving a finger: it jumps to A. This one surprises everybody.",
-          "blow": {"seconds": 2, "times": 2, "note": 81}
+          "blow": {"seconds": 2, "times": 2, "note": 81, "exact": true}
         },
         {
           "says": "And above it, another D. Look for it with patience, and not with strength.",
-          "blow": {"seconds": 1.5, "times": 2, "note": 86}
+          "blow": {"seconds": 1.5, "times": 2, "note": 86, "exact": true}
         },
         {
           "says": "They are called harmonics.",
@@ -3794,7 +3794,7 @@
         },
         {
           "says": "Prepare it in silence: fingers, lips, air. Then the tongue only opens the door.",
-          "blow": {"seconds": 1.5, "times": 4, "note": 88}
+          "blow": {"seconds": 1.5, "times": 4, "note": 88, "exact": true}
         },
         {
           "says": "Come up from a note that you have, and go back to it. The jump is small, and the lips learn it.",
@@ -4050,7 +4050,7 @@
         },
         {
           "says": "Say the note inside before playing it. Then a small opening, and the air already moving when the tongue lets go.",
-          "blow": {"seconds": 1.5, "times": 3, "note": 93}
+          "blow": {"seconds": 1.5, "times": 3, "note": 93, "exact": true}
         },
         {
           "says": "From G to A nearly everything changes. Without blowing first, and then slurred.",
@@ -4093,7 +4093,7 @@
         },
         {
           "says": "The first thing they steal is the air. Let it all out slowly, and wait for it to come back by itself.",
-          "blow": {"seconds": 8, "times": 3}
+          "blow": {"seconds": 8, "times": 3, "air": true}
         },
         {
           "says": "Playing alone, the silences are also yours.",
@@ -4227,7 +4227,7 @@
         },
         {
           "says": "Begin it with a generous air, and then make it smaller. Beginning it softly comes last of all.",
-          "blow": {"seconds": 2, "times": 3, "note": 90}
+          "blow": {"seconds": 2, "times": 3, "note": 90, "exact": true}
         },
         {
           "says": "Bring it from G, which is a good neighbour. Slurred, and with the lips hardly moving.",
@@ -4336,7 +4336,7 @@
         },
         {
           "says": "Short air and very fast, with a tiny opening.",
-          "blow": {"seconds": 1.5, "times": 3, "note": 92}
+          "blow": {"seconds": 1.5, "times": 3, "note": 92, "exact": true}
         },
         {
           "says": "Slowly, two by two. When the hand does it without asking you, three.",
@@ -4388,7 +4388,7 @@
         },
         {
           "says": "Hold it with little: a thread of air, very fast, with the lips far forward.",
-          "blow": {"seconds": 1, "times": 3, "note": 94}
+          "blow": {"seconds": 1, "times": 3, "note": 94, "exact": true}
         },
         {
           "says": "By half steps, with a rest between them, so that the lips do not get used to squeezing.",
@@ -4439,7 +4439,7 @@
         },
         {
           "says": "The tongue too becomes a feather: “doo”, or even “poo” with the lips alone.",
-          "blow": {"seconds": 1.5, "times": 4, "note": 88}
+          "blow": {"seconds": 1.5, "times": 4, "note": 88, "exact": true}
         },
         {
           "says": "While you play softly, look at yourself.",
@@ -4729,11 +4729,11 @@
         },
         {
           "says": "Rested lips, warm flute, and a couple of minutes. Prepare it as if it were soft, and let it go.",
-          "blow": {"seconds": 1, "times": 3, "note": 96}
+          "blow": {"seconds": 1, "times": 3, "note": 96, "exact": true}
         },
         {
           "says": "And then go down to the other end, to put the lips back in their place.",
-          "blow": {"seconds": 6, "times": 2, "note": 60}
+          "blow": {"seconds": 6, "times": 2, "note": 60, "exact": true}
         },
         {
           "says": "The whole flute in one chord. There is nothing left above, nor below.",
