@@ -14,13 +14,16 @@ Open an [issue](https://github.com/tutti-academy/tutti-flute/issues) and tell it
 
 ## Pictures for the lessons
 
-A drawing says in a moment what a sentence cannot. They would go in `teacher/` as `lesson-….webp`:
+A drawing says in a moment what a sentence cannot. They go in `teacher/` as `lesson-….webp`:
 
-- [ ] The three parts of the flute, and how they line up
-- [ ] The lips on the plate, very near, from the front and from the side
-- [ ] Both hands, and the three points where the flute rests
+- [x] The three parts of the flute
+- [ ] How they line up
+- [x] The lips on the plate, very near
+- [ ] The same from the side
+- [x] Both hands
+- [ ] The three points where the flute rests
 - [ ] The posture, standing and sitting
-- [ ] Drying it with the rod and a cloth
+- [x] Drying it with the rod and a cloth
 
 ## Not there yet
 

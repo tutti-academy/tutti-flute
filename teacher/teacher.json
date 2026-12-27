@@ -935,7 +935,8 @@
       "title": "Your flute, piece by piece",
       "steps": [
         {
-          "says": "The flute comes apart in three: the head, where you blow; the body, with nearly all the keys; and the foot, with those of the right little finger."
+          "says": "The flute comes apart in three: the head, where you blow; the body, with nearly all the keys; and the foot, with those of the right little finger.",
+          "picture": "lesson-parts"
         },
         {
           "says": "Put the head into the body with a gentle twist. Hold the body where there are no keys: the rods are thin, and they bend."
@@ -953,10 +954,12 @@
       "title": "The first sound, with the head alone",
       "steps": [
         {
-          "says": "Take only the head of the flute. Rest the plate under your lower lip, with the edge of the hole where the red of the lip begins."
+          "says": "Take only the head of the flute. Rest the plate under your lower lip, with the edge of the hole where the red of the lip begins.",
+          "picture": "lesson-lips"
         },
         {
-          "says": "Leave a small opening between your lips and blow across the hole, not into it, as one does over the neck of a bottle."
+          "says": "Leave a small opening between your lips and blow across the hole, not into it, as one does over the neck of a bottle.",
+          "picture": "lesson-lips"
         },
         {
           "says": "Does it not sound? Roll it a little towards you and a little away, slowly, in front of a mirror. There is one place where it does. Remember it."
@@ -977,9 +980,10 @@
           "says": "The flute goes to your right, nearly level. Turn your head a little to the left, and let the flute come to you, not you to it."
         },
         {
-          "says": "Three points hold it: your chin, the base of the left index finger and the right thumb, which goes under the tube."
+          "says": "Three points hold it: your chin, the base of the left index finger and the right thumb, which goes under the tube.",
+          "picture": "lesson-hands"
         },
-        {"says": "Fingers curved and close to the keys, as if you held an orange. They fall; they do not hit."},
+        {"says": "Fingers curved and close to the keys, as if you held an orange. They fall; they do not hit.", "picture": "lesson-hands"},
         {
           "says": "Shoulders low and elbows away from the body, so that the air has room. If something hurts, something is squeezing: stop and look for it."
         }
@@ -1039,7 +1043,8 @@
       "title": "Drying it, every time",
       "steps": [
         {
-          "says": "Your breath leaves water inside, and water ruins the pads under the keys. When you finish, take the flute apart and pull a dry cloth through, with the rod."
+          "says": "Your breath leaves water inside, and water ruins the pads under the keys. When you finish, take the flute apart and pull a dry cloth through, with the rod.",
+          "picture": "lesson-dry"
         },
         {
           "says": "Then, into its case. Not on the music stand, nor on the bed, nor beside the radiator: nearly all the broken flutes were there."
