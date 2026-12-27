@@ -21,6 +21,256 @@
         "names": ["ring finger", "middle finger"]
       }
     ],
+    "board": {
+      "size": [900, 230],
+      "parts": [
+        {"id": "b1", "at": [0, 90, 900, 60], "look": "body", "round": 0.2},
+        {"id": "b2", "at": [0, 82, 24, 76], "look": "body", "round": 0.3},
+        {"id": "b3", "at": [676, 82, 22, 76], "look": "body", "round": 0.3},
+        {"id": "b4", "at": [125, 93, 54, 54], "look": "body", "round": 1},
+        {"id": "b5", "at": [337, 93, 54, 54], "look": "body", "round": 1},
+        {"id": "b6", "at": [399, 93, 54, 54], "look": "body", "round": 1},
+        {"id": "b7", "at": [711, 93, 54, 54], "look": "body", "round": 1},
+        {"id": "b8", "at": [773, 93, 54, 54], "look": "body", "round": 1},
+        {"id": "b9", "at": [835, 93, 54, 54], "look": "body", "round": 1},
+        {"id": "t", "at": [106, 172, 66, 42], "look": "key", "round": 1, "hand": "left", "finger": "thumb"},
+        {
+          "id": "tb",
+          "at": [30, 172, 66, 42],
+          "look": "key",
+          "round": 1,
+          "hand": "left",
+          "finger": "thumb",
+          "says": "B flat key"
+        },
+        {"id": "l1", "at": [58, 92, 56, 56], "look": "key", "round": 1, "hand": "left", "finger": "index"},
+        {"id": "l2", "at": [187, 85, 70, 70], "look": "key", "round": 1, "hand": "left", "finger": "middle"},
+        {"id": "l3", "at": [263, 85, 70, 70], "look": "key", "round": 1, "hand": "left", "finger": "ring"},
+        {
+          "id": "gs",
+          "at": [292, 172, 78, 38],
+          "look": "key",
+          "round": 1,
+          "hand": "left",
+          "finger": "little",
+          "says": "G sharp key"
+        },
+        {"id": "r1", "at": [459, 85, 70, 70], "look": "key", "round": 1, "hand": "right", "finger": "index"},
+        {"id": "r2", "at": [535, 85, 70, 70], "look": "key", "round": 1, "hand": "right", "finger": "middle"},
+        {"id": "r3", "at": [611, 85, 70, 70], "look": "key", "round": 1, "hand": "right", "finger": "ring"},
+        {
+          "id": "lv",
+          "at": [400, 172, 66, 34],
+          "look": "key",
+          "round": 1,
+          "hand": "right",
+          "finger": "index",
+          "says": "B flat lever"
+        },
+        {
+          "id": "t1",
+          "at": [516, 26, 34, 48],
+          "look": "key",
+          "round": 1,
+          "hand": "right",
+          "finger": "middle",
+          "says": "first trill key"
+        },
+        {
+          "id": "t2",
+          "at": [592, 26, 34, 48],
+          "look": "key",
+          "round": 1,
+          "hand": "right",
+          "finger": "ring",
+          "says": "second trill key"
+        },
+        {
+          "id": "eb",
+          "at": [648, 172, 84, 44],
+          "look": "key",
+          "round": 1,
+          "hand": "right",
+          "finger": "little",
+          "says": "E flat key"
+        },
+        {
+          "id": "cs",
+          "at": [744, 172, 66, 36],
+          "look": "key",
+          "round": 1,
+          "hand": "right",
+          "finger": "little",
+          "says": "C sharp key"
+        },
+        {
+          "id": "c",
+          "at": [822, 172, 66, 36],
+          "look": "key",
+          "round": 1,
+          "hand": "right",
+          "finger": "little",
+          "says": "C key"
+        }
+      ]
+    },
+    "positions": [
+      {
+        "notes": [60],
+        "press": ["t", "l1", "l2", "l3", "r1", "r2", "r3", "c"],
+        "says": "Everything is closed, and any finger that leaks silences it. Slow, warm air, blown downwards."
+      },
+      {
+        "notes": [61],
+        "press": ["t", "l1", "l2", "l3", "r1", "r2", "r3", "cs"],
+        "says": "Like low D, with the little finger on the first key of the foot. Keep it curved."
+      },
+      {
+        "notes": [62],
+        "press": ["t", "l1", "l2", "l3", "r1", "r2", "r3"],
+        "says": "The little finger lifts: this is one of the very few notes without it."
+      },
+      {
+        "notes": [63],
+        "press": ["t", "l1", "l2", "l3", "r1", "r2", "r3", "eb"],
+        "says": "Low D with the little finger down again. Nothing else changes."
+      },
+      {
+        "notes": [64, 76],
+        "press": ["t", "l1", "l2", "l3", "r1", "r2", "eb"],
+        "says": "The low one wants calm air. The high one, the same fingers and faster air, through smaller lips."
+      },
+      {
+        "notes": [65, 77],
+        "press": ["t", "l1", "l2", "l3", "r1", "eb"],
+        "says": "Only the right index finger is added to G. It tends to be sharp in the high one: do not push."
+      },
+      {
+        "notes": [66, 78],
+        "press": ["t", "l1", "l2", "l3", "r3", "eb"],
+        "name": "ring finger",
+        "says": "The ring finger, not the middle one: it sounds clearer and better in tune."
+      },
+      {
+        "notes": [66, 78],
+        "press": ["t", "l1", "l2", "l3", "r2", "eb"],
+        "name": "middle finger",
+        "says": "Only for very fast passages with E, where the ring finger does not arrive in time."
+      },
+      {
+        "notes": [67, 79],
+        "press": ["t", "l1", "l2", "l3", "eb"],
+        "says": "The whole left hand and the right little finger. The rest of the right hand waits very near its keys."
+      },
+      {
+        "notes": [68, 80],
+        "press": ["t", "l1", "l2", "l3", "gs", "eb"],
+        "says": "G with the left little finger on its key. It is the same note as A flat."
+      },
+      {
+        "notes": [69, 81],
+        "press": ["t", "l1", "l2", "eb"],
+        "says": "From G, only the ring finger lifts. Lift it little: a finger that goes far comes back late."
+      },
+      {
+        "notes": [70, 82],
+        "press": ["t", "l1", "r1", "eb"],
+        "name": "1 + 1",
+        "says": "B with the right index finger. It always works, so it is the one to learn first."
+      },
+      {
+        "notes": [70, 82],
+        "press": ["tb", "l1", "eb"],
+        "name": "thumb",
+        "says": "The thumb slides to the key beside its own. Very comfortable in F and B flat major, but not if there is a B natural near."
+      },
+      {
+        "notes": [70, 82],
+        "press": ["t", "l1", "lv", "eb"],
+        "name": "lever",
+        "says": "B with the right index finger on the lever. For going up and down by semitones, and for trills from A."
+      },
+      {
+        "notes": [71, 83],
+        "press": ["t", "l1", "eb"],
+        "says": "Thumb and index finger of the left hand, and the right little finger. It is the easiest one to begin with."
+      },
+      {
+        "notes": [72, 84],
+        "press": ["l1", "eb"],
+        "says": "B without the thumb. The flute feels loose: the chin and the right thumb hold it."
+      },
+      {
+        "notes": [73, 85],
+        "press": ["eb"],
+        "says": "Every finger in the air but one. It tends to be sharp: blow a little downwards."
+      },
+      {
+        "notes": [74],
+        "press": ["t", "l2", "l3", "r1", "r2", "r3"],
+        "says": "Like low D, but the left index finger lifts, and lets the note jump up."
+      },
+      {
+        "notes": [75],
+        "press": ["t", "l2", "l3", "r1", "r2", "r3", "eb"],
+        "says": "D with the little finger down. If it sounds stuffy, the left index finger has not lifted."
+      },
+      {
+        "notes": [86],
+        "press": ["t", "l2", "l3", "eb"],
+        "says": "High G without the left index finger. Do not force it: lips forward and fast air."
+      },
+      {
+        "notes": [87],
+        "press": ["t", "l1", "l2", "l3", "gs", "r1", "r2", "r3", "eb"],
+        "says": "Everything down, both little fingers too. A very full note."
+      },
+      {
+        "notes": [88],
+        "press": ["t", "l1", "l2", "r1", "r2", "eb"],
+        "says": "High A together with the two first fingers of the right hand. Attack it with a lot of air and no fear."
+      },
+      {
+        "notes": [89],
+        "press": ["t", "l1", "l3", "r1", "eb"],
+        "says": "The left middle finger lifts, and the ring finger stays. The hand wants to do it the other way round: go slowly."
+      },
+      {
+        "notes": [90],
+        "press": ["t", "l1", "l3", "r3", "eb"],
+        "says": "High F with the right ring finger instead of the index. It is hard to get softly: begin it loud."
+      },
+      {
+        "notes": [91],
+        "press": ["l1", "l2", "l3", "eb"],
+        "says": "G without the thumb. It comes out more easily than it seems."
+      },
+      {
+        "notes": [92],
+        "press": ["l2", "l3", "gs", "eb"],
+        "says": "High G sharp, without the thumb or the index finger. Short and very fast air."
+      },
+      {
+        "notes": [93],
+        "press": ["t", "l2", "r1", "eb"],
+        "says": "Thumb, left middle finger and right index finger. Think of it as a note that floats, not as one that is pushed."
+      },
+      {
+        "notes": [94],
+        "press": ["t", "r1", "t1"],
+        "says": "With the first trill key, and without the right little finger."
+      },
+      {
+        "notes": [95],
+        "press": ["t", "l1", "l3", "t2"],
+        "says": "With the second trill key, and without the right little finger. Only once A comes easily."
+      },
+      {
+        "notes": [96],
+        "press": ["l1", "l2", "l3", "gs", "r1"],
+        "says": "The top of the flute. Little by little, and never more than a couple of minutes a day."
+      }
+    ],
     "tones": [
       {
         "midi": 61.87,
@@ -87,7 +337,9 @@
     "introduce": [
       "Hello, {0}. I am {1}, and I would like to be your teacher: I would prepare your classes, listen to you and set you homework. How long do you usually have to play?"
     ],
-    "level": ["Hello, {0}! I am {1}. How far have you got with the flute? Do not be modest, nor brave: I will adjust it as we go."],
+    "level": [
+      "Hello, {0}! I am {1}. How far have you got with the flute? Do not be modest, nor brave: I will adjust it as we go."
+    ],
     "ear": ["May I listen to you? That way I can tell you which notes did not come out."],
     "begin": [
       "Each day I will have a class of {0} minutes ready: I listen to you, tell you what to repeat and set you homework. And the library is yours. Shall we begin?"
@@ -148,7 +400,8 @@
       "sound": ["x.long.G.major.5.tongued"],
       "technique": ["x.scale.G.major.5.tongued", "x.scale.G.major.5.legato"],
       "studies": [],
-      "works": ["tres-notas", "cucu", "abejita", "adios-invierno"]
+      "works": ["tres-notas", "cucu", "abejita", "adios-invierno"],
+      "lessons": ["meet-the-flute", "first-sound", "hold-it", "b-a-g", "the-tongue", "c-and-d", "dry-it"]
     },
     {
       "id": "b-flat",
@@ -159,7 +412,8 @@
       "sound": ["x.long.F.major.5.tongued"],
       "technique": ["x.scale.F.major.5.tongued", "x.scale.F.major.5.slur2"],
       "studies": [],
-      "works": ["hansel-gretel", "atardecer", "cuco-burro", "fuente-clara"]
+      "works": ["hansel-gretel", "atardecer", "cuco-burro", "fuente-clara"],
+      "lessons": ["f-and-b-flat"]
     },
     {
       "id": "the-break",
@@ -167,10 +421,11 @@
       "title": "From C to D: the break",
       "aim": "You go from C to D and back without a bump, although nearly every finger moves.",
       "listen": "Listen between C and D: there should be no third note in the middle.",
-      "sound": ["x.long.A.major.5.tongued", "x.semitones.G.chromatic.5.legato"],
+      "sound": ["x.long.A.major.5.tongued"],
       "technique": ["x.scale.C.major.5.tongued", "x.scale.C.major.5.slur2", "x.scale.A.minor.5.legato"],
       "studies": [],
-      "works": ["estrellita", "pajarito", "lavanda"]
+      "works": ["estrellita", "pajarito", "lavanda"],
+      "lessons": ["low-breath", "e-f-sharp-g", "middle-c-sharp"]
     },
     {
       "id": "low-d",
@@ -181,7 +436,8 @@
       "sound": ["x.long.D.major.1.tongued"],
       "technique": ["x.scale.D.major.1.tongued", "x.scale.D.major.1.legato"],
       "studies": [],
-      "works": ["claro-de-luna", "ye-banks", "arirang", "oda-alegria", "hejo"]
+      "works": ["claro-de-luna", "ye-banks", "arirang", "oda-alegria", "hejo"],
+      "lessons": ["low-e-and-d"]
     },
     {
       "id": "one-octave",
@@ -193,7 +449,8 @@
       "technique": ["x.scale.G.major.1.tongued", "x.scale.G.major.1.legato", "x.arpeggio.G.major.1.tongued"],
       "studies": ["notas-largas"],
       "works": ["largo-nuevo-mundo", "nana-brahms", "agur-jaunak", "amazing-grace"],
-      "duet": "boismortier-op11-2-5"
+      "duet": "boismortier-op11-2-5",
+      "lessons": ["the-air-chooses"]
     },
     {
       "id": "above-the-stave",
@@ -201,11 +458,12 @@
       "title": "Above the stave: A, B and C",
       "aim": "You reach high B and C with fast air and loose lips.",
       "listen": "Listen to the highest note of each phrase: it should sing, not whistle.",
-      "sound": ["x.long.A.minor.1.tongued"],
+      "sound": ["x.long.A.minor.1.tongued", "x.semitones.G.chromatic.5.legato"],
       "technique": ["x.scale.A.minor.1.legato", "x.threes.G.major.1.tongued", "x.broken.G.major.1.slur3"],
       "studies": ["gariboldi-30-1"],
       "works": ["planxty-irwin", "varmland", "londonderry"],
-      "duet": "boismortier-op11-1-5"
+      "duet": "boismortier-op11-1-5",
+      "lessons": ["up-to-high-c", "g-sharp"]
     },
     {
       "id": "long-phrases",
@@ -217,7 +475,8 @@
       "technique": ["x.scale.G.pentatonic.1.legato", "x.fours.G.major.1.legato"],
       "studies": ["gariboldi-30-3"],
       "works": ["si-amas-belleza", "acorde-perdido", "aloha-oe", "nana-arroyo", "hector"],
-      "duet": "boismortier-op11-6-7"
+      "duet": "boismortier-op11-6-7",
+      "lessons": ["low-e-flat"]
     },
     {
       "id": "six-eight",
@@ -229,7 +488,8 @@
       "technique": ["x.arpeggio.D.major.1.legato", "x.broken.D.major.1.tongued", "x.threes.D.major.1.slur3"],
       "studies": ["gariboldi-30-8"],
       "works": ["nana-cornelius", "flores-primavera", "pastoral-haydn"],
-      "duet": "devienne-duos-1-3"
+      "duet": "devienne-duos-1-3",
+      "lessons": ["high-d"]
     },
     {
       "id": "dotted-notes",
@@ -238,10 +498,16 @@
       "aim": "You give the dot its full length, and the short note belongs to the one that follows.",
       "listen": "Listen to the short note after the dot: is it really short, or has it turned into a triplet?",
       "sound": ["x.swell.F.major.1.tongued"],
-      "technique": ["x.scale.F.major.1.slur2", "x.arpeggio.F.major.1.legato", "x.turns.D.major.1.tongued", "x.thirds.G.major.1.tongued"],
+      "technique": [
+        "x.scale.F.major.1.slur2",
+        "x.arpeggio.F.major.1.legato",
+        "x.turns.D.major.1.tongued",
+        "x.thirds.G.major.1.tongued"
+      ],
       "studies": ["gariboldi-30-12"],
       "works": ["trucha", "santa-lucia", "scotland-brave"],
-      "duet": "boismortier-op11-5-4"
+      "duet": "boismortier-op11-5-4",
+      "lessons": ["middle-e-flat"]
     },
     {
       "id": "minor",
@@ -253,7 +519,8 @@
       "technique": ["x.scale.E.harmonic.1.tongued", "x.arpeggio.E.minor.1.slur2", "x.scale.D.melodic.1.legato"],
       "studies": ["gariboldi-30-21"],
       "works": ["golondrinas-brahms", "stella-splendens", "agujero-muro"],
-      "duet": "devienne-duos-2-2"
+      "duet": "devienne-duos-2-2",
+      "lessons": ["high-b-flat"]
     },
     {
       "id": "two-flats",
@@ -265,7 +532,8 @@
       "technique": ["x.scale.G.minor.1.slur2", "x.arpeggio.G.minor.1.legato", "x.scale.Eb.major.1.legato"],
       "studies": ["gariboldi-30-9"],
       "works": ["saludo-manana", "korobushka", "lorelei"],
-      "duet": "boismortier-op17-6-6"
+      "duet": "boismortier-op17-6-6",
+      "lessons": ["three-b-flats"]
     },
     {
       "id": "slurs-and-tongue",
@@ -288,7 +556,8 @@
       "sound": ["x.long.C.major.2.tongued"],
       "technique": ["x.scale.C.major.2.tongued", "x.arpeggio.C.dom7.1.tongued", "x.scale.E.minor.1.slur2"],
       "studies": ["gariboldi-30-10"],
-      "works": ["boda-mairi", "fado-coimbra", "je-te-veux"]
+      "works": ["boda-mairi", "fado-coimbra", "je-te-veux"],
+      "lessons": ["low-c"]
     },
     {
       "id": "singing-line",
@@ -300,7 +569,8 @@
       "technique": ["x.arpeggio.Eb.major.1.legato", "x.scale.Bb.major.1.legato", "x.fives.G.major.1.legato"],
       "studies": ["gariboldi-30-6"],
       "works": ["eres-el-reposo", "a-la-musica", "suenos-wagner", "no-guardo-rencor"],
-      "duet": "devienne-duos-5-2"
+      "duet": "devienne-duos-5-2",
+      "lessons": ["two-c-sharps", "vibrato"]
     },
     {
       "id": "triplets",
@@ -319,11 +589,12 @@
       "title": "The third octave: D, E flat and E",
       "aim": "You go through high D up to E without squeezing, and come back down just as easily.",
       "listen": "Listen to high E: if it is hard or cracks, there is too much lip and too little air.",
-      "sound": ["x.octaves.G.major.5.legato", "x.long.G.major.2.tongued"],
+      "sound": ["x.octaves.G.major.5.legato", "x.long.F.major.2.tongued"],
       "technique": ["x.scale.E.minor.2.legato", "x.thirds.C.major.1.slur2", "x.arpeggio.E.minor.2.legato"],
       "studies": ["gariboldi-131-4", "gariboldi-30-5", "gariboldi-131-1"],
       "works": ["koehler-op30-3", "nielsen-taagen", "greensleeves"],
-      "duet": "koehler-andante"
+      "duet": "koehler-andante",
+      "lessons": ["high-e-flat-and-e", "high-f-and-g"]
     },
     {
       "id": "off-the-beat",
@@ -358,7 +629,8 @@
       "technique": ["x.scale.A.harmonic.1.legato", "x.scale.A.melodic.1.legato", "x.arpeggio.E.dom7.1.legato"],
       "studies": ["gariboldi-30-17", "gariboldi-131-19"],
       "works": ["marcello-2-10-3", "haendel-do-3", "marcello-2-10-1", "para-elisa", "marcello-2-10-4"],
-      "duet": "devienne-duos-1-2"
+      "duet": "devienne-duos-1-2",
+      "lessons": ["high-a"]
     },
     {
       "id": "dance-steps",
@@ -393,7 +665,8 @@
       "technique": ["x.turns.D.major.2.legato", "x.scale.E.harmonic.2.one3", "x.scale.D.minor.2.tongued"],
       "studies": ["gariboldi-131-15", "gariboldi-131-20"],
       "works": ["philidor-re-3", "philidor-re-2", "valentine-12-5-4"],
-      "duet": "barre-suite-5-4"
+      "duet": "barre-suite-5-4",
+      "lessons": ["the-trill"]
     },
     {
       "id": "two-sharps",
@@ -402,10 +675,16 @@
       "aim": "You play in D major and in B minor through two octaves, and A sharp has its place in your hand.",
       "listen": "Listen to A sharp before B: it should pull upwards without being out of tune.",
       "sound": ["x.octaves.D.major.1.legato"],
-      "technique": ["x.scale.D.major.2.three1", "x.scale.B.melodic.1.legato", "x.arpeggio.B.minor.1.legato", "x.broken.D.major.2.two1"],
+      "technique": [
+        "x.scale.D.major.2.three1",
+        "x.scale.B.melodic.1.legato",
+        "x.arpeggio.B.minor.1.legato",
+        "x.broken.D.major.2.two1"
+      ],
       "studies": ["gariboldi-131-7", "gariboldi-30-22", "gariboldi-131-8"],
       "works": ["boismortier-44-2-4", "rey-montana", "boismortier-44-2-1"],
-      "duet": "devienne-duos-3-1"
+      "duet": "devienne-duos-3-1",
+      "lessons": ["high-f-sharp"]
     },
     {
       "id": "two-voices",
@@ -426,10 +705,16 @@
       "aim": "You play in A and in E major, and the key signature stops being something to count.",
       "listen": "Listen to G sharp and D sharp: the hand is ready for them before the note comes, or it is too late.",
       "sound": ["x.octaves.E.major.1.legato"],
-      "technique": ["x.scale.A.major.2.slur2", "x.scale.E.major.2.slur2", "x.arpeggio.A.major.2.legato", "x.scale.B.major.1.legato"],
+      "technique": [
+        "x.scale.A.major.2.slur2",
+        "x.scale.E.major.2.slur2",
+        "x.arpeggio.A.major.2.legato",
+        "x.scale.B.major.1.legato"
+      ],
       "studies": ["gariboldi-131-11", "andersen-41-8", "gariboldi-30-27"],
       "works": ["ave-maria", "sonata-la-1", "telemann-fantasia-9-1", "fuga-fa-sostenido", "la-manana"],
-      "duet": "devienne-duos-4-1"
+      "duet": "devienne-duos-4-1",
+      "lessons": ["high-g-sharp"]
     },
     {
       "id": "the-top",
@@ -441,7 +726,8 @@
       "technique": ["x.scale.G.major.3.tongued", "x.arpeggio.A.minor.2.legato", "x.scale.D.major.3.legato"],
       "studies": ["gariboldi-131-10", "gariboldi-30-24", "gariboldi-30-18"],
       "works": ["lago-cisnes", "silva-serata", "massenet-meditation", "silva-amor-perdido"],
-      "duet": "koehler-cancion-alemana"
+      "duet": "koehler-cancion-alemana",
+      "lessons": ["highest-b"]
     },
     {
       "id": "slow-movements",
@@ -486,7 +772,12 @@
       "aim": "You change the colour of the sound without changing how loud it is, above all in the low notes.",
       "listen": "Listen to the vowel inside the sound: first “ah”, then “oh”, then “oo”.",
       "sound": ["x.swell.Eb.major.2.tongued"],
-      "technique": ["x.scale.Eb.major.2.slur2", "x.arpeggio.Eb.major.2.legato", "x.scale.G.melodic.2.legato", "x.scale.D.whole.1.legato"],
+      "technique": [
+        "x.scale.Eb.major.2.slur2",
+        "x.arpeggio.Eb.major.2.legato",
+        "x.scale.G.melodic.2.legato",
+        "x.scale.D.whole.1.legato"
+      ],
       "studies": ["gariboldi-30-15", "andersen-41-15"],
       "works": ["bizet-carmen", "faure-sicilienne", "gaubert-madrigal"]
     },
@@ -496,10 +787,11 @@
       "title": "Double tongue: t-k",
       "aim": "You use “t-k” where a single tongue would arrive late, and nobody can tell which one it is.",
       "listen": "Listen to the “k”: play a bar with nothing else, and make it sound like the “t”.",
-      "sound": ["x.long.F.major.2.tongued"],
+      "sound": ["x.long.G.major.2.tongued"],
       "technique": ["x.turns.F.major.1.double", "x.turns.C.major.1.double", "x.turns.D.major.2.double"],
       "studies": ["kohler-33-1-9", "andersen-41-16"],
-      "works": ["drowsy-maggie", "concierto-carolan", "pequenos-cisnes", "cosecha", "haste-wedding"]
+      "works": ["drowsy-maggie", "concierto-carolan", "pequenos-cisnes", "cosecha", "haste-wedding"],
+      "lessons": ["too-koo"]
     },
     {
       "id": "bach-in-company",
@@ -522,7 +814,8 @@
       "sound": ["x.octaves.A.minor.1.legato"],
       "technique": ["x.arpeggio.A.minor.3.legato", "x.scale.A.melodic.2.legato", "x.sixths.D.major.2.slur2"],
       "studies": ["andersen-41-12", "kohler-33-2-4"],
-      "works": ["telemann-fantasia-12-1", "bach-partita-4", "bach-partita-1", "quantz-capricho"]
+      "works": ["telemann-fantasia-12-1", "bach-partita-4", "bach-partita-1", "quantz-capricho"],
+      "lessons": ["the-last-note"]
     },
     {
       "id": "rubato",
@@ -542,9 +835,396 @@
       "aim": "You go from the bottom to the top at full speed, and there is no corner of the flute left to fear.",
       "listen": "Listen to the joins between the octaves: the public should not notice that there are any.",
       "sound": ["x.octaves.B.minor.1.legato"],
-      "technique": ["x.scale.C.major.3.legato", "x.scale.C.chromatic.3.legato", "x.scale.Fs.harmonic.3.legato", "x.turns.G.major.2.all"],
+      "technique": [
+        "x.scale.C.major.3.legato",
+        "x.scale.C.chromatic.3.legato",
+        "x.scale.Fs.harmonic.3.legato",
+        "x.turns.G.major.2.all"
+      ],
       "studies": ["andersen-41-10", "andersen-41-7", "kohler-33-2-12"],
       "works": ["sonata-la-2", "silva-primeiro-amor", "sonata-la-4"]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "meet-the-flute",
+      "title": "Your flute, piece by piece",
+      "steps": [
+        {
+          "says": "The flute comes apart in three: the head, where you blow; the body, with nearly all the keys; and the foot, with those of the right little finger."
+        },
+        {
+          "says": "Put the head into the body with a gentle twist. Hold the body where there are no keys: the rods are thin, and they bend."
+        },
+        {
+          "says": "Look along the tube, as if you were aiming: the hole you blow into has to be in line with the big keys."
+        },
+        {
+          "says": "And now the foot. Its long rod points to the middle of the last key of the body, where your little finger reaches without stretching."
+        }
+      ]
+    },
+    {
+      "id": "first-sound",
+      "title": "The first sound, with the head alone",
+      "steps": [
+        {
+          "says": "Take only the head of the flute. Rest the plate under your lower lip, with the edge of the hole where the red of the lip begins."
+        },
+        {
+          "says": "Leave a small opening between your lips and blow across the hole, not into it, as one does over the neck of a bottle."
+        },
+        {
+          "says": "Does it not sound? Roll it a little towards you and a little away, slowly, in front of a mirror. There is one place where it does. Remember it."
+        },
+        {
+          "says": "If you feel dizzy, stop and breathe as usual for a while. It happens to everybody at the beginning, and it goes away."
+        },
+        {
+          "says": "Close the far end with your hand: the sound goes down. Open it: it goes up. Play with both until they come at the first try."
+        }
+      ]
+    },
+    {
+      "id": "hold-it",
+      "title": "Holding it without squeezing",
+      "steps": [
+        {
+          "says": "The flute goes to your right, nearly level. Turn your head a little to the left, and let the flute come to you, not you to it."
+        },
+        {
+          "says": "Three points hold it: your chin, the base of the left index finger and the right thumb, which goes under the tube."
+        },
+        {"says": "Fingers curved and close to the keys, as if you held an orange. They fall; they do not hit."},
+        {
+          "says": "Shoulders low and elbows away from the body, so that the air has room. If something hurts, something is squeezing: stop and look for it."
+        }
+      ]
+    },
+    {
+      "id": "b-a-g",
+      "title": "B, A and G",
+      "steps": [
+        {
+          "says": "Your first three notes. Only the left hand moves: B has the fewest fingers, and each new one takes you a note down."
+        },
+        {
+          "says": "The right little finger rests on its key in all three. It will be there in nearly every note of the flute: get used to feeling it."
+        }
+      ],
+      "notes": [71, 69, 67]
+    },
+    {
+      "id": "the-tongue",
+      "title": "How a note begins",
+      "steps": [
+        {
+          "says": "Say “too” without voice, with the tongue behind your upper teeth. When it lets go, the air comes out: that is where a note begins."
+        },
+        {
+          "says": "Between two notes the air does not stop. The tongue only cuts it for an instant, like a finger passing under a tap."
+        },
+        {
+          "says": "Try four equal notes on B: too, too, too, too. Listen that they all begin alike, and that nothing puffs before them."
+        }
+      ]
+    },
+    {
+      "id": "c-and-d",
+      "title": "C and D",
+      "steps": [
+        {
+          "says": "From B to C one finger lifts: the thumb. From C to D nearly all of them move. For now, stop between the two and place your fingers calmly."
+        }
+      ],
+      "notes": [72, 74]
+    },
+    {
+      "id": "dry-it",
+      "title": "Drying it, every time",
+      "steps": [
+        {
+          "says": "Your breath leaves water inside, and water ruins the pads under the keys. When you finish, take the flute apart and pull a dry cloth through, with the rod."
+        },
+        {
+          "says": "Then, into its case. Not on the music stand, nor on the bed, nor beside the radiator: nearly all the broken flutes were there."
+        }
+      ]
+    },
+    {
+      "id": "f-and-b-flat",
+      "title": "Low F and B flat",
+      "steps": [
+        {
+          "says": "For the first time, the right hand plays: its index finger. In F it goes with the whole left hand, and in B flat only with thumb and index finger."
+        },
+        {
+          "says": "B flat can be made in three ways. Learn this one, called one and one, and the others will come when they are needed."
+        }
+      ],
+      "notes": [65, 70]
+    },
+    {
+      "id": "low-breath",
+      "title": "Breathing low down",
+      "steps": [
+        {
+          "says": "Lie on the floor with a book on your belly. Breathe so that the book goes up and your chest does not move. That is how a flute player breathes."
+        },
+        {
+          "says": "Now standing. Take the air in through your mouth, quickly and in silence, as when something surprises you."
+        },
+        {
+          "says": "Let it out saying “sss” for ten seconds, always the same. Tomorrow, twelve. The note will be as steady as this air is."
+        }
+      ]
+    },
+    {
+      "id": "e-f-sharp-g",
+      "title": "F sharp, and the first notes above",
+      "steps": [
+        {
+          "says": "Here is a secret of the flute: low G and high G have the same fingers. The one who chooses is the air."
+        },
+        {
+          "says": "For the high one, bring your lips closer together and a little forward. The air goes faster, but there is no more of it."
+        }
+      ],
+      "notes": [66, 76, 77, 79]
+    },
+    {
+      "id": "middle-c-sharp",
+      "title": "C sharp, with hardly any fingers",
+      "steps": [
+        {
+          "says": "From C, lift the left index finger too. Nothing holds the flute but your chin, the right thumb and the little finger: check that it does not roll."
+        }
+      ],
+      "notes": [73]
+    },
+    {
+      "id": "low-e-and-d",
+      "title": "Low E and low D",
+      "steps": [
+        {
+          "says": "The lower you go, the more fingers have to close at the same time. If a low note does not come, it is nearly always a finger that leaks, not the air."
+        },
+        {
+          "says": "Go down from G, one note at a time, without blowing harder. If one goes out, go back to the last one that sounded and try again from there."
+        }
+      ],
+      "notes": [64, 62]
+    },
+    {
+      "id": "the-air-chooses",
+      "title": "The air chooses the octave",
+      "steps": [
+        {
+          "says": "Play low G, long. Without moving a finger, bring your lips forward until it jumps to the high one. Then let it fall back."
+        },
+        {
+          "says": "If to go up you need to blow much louder, the lips are too open. Look for the jump softly: the high one can be as quiet as the low one."
+        }
+      ],
+      "notes": [78]
+    },
+    {
+      "id": "up-to-high-c",
+      "title": "Up to high C",
+      "steps": [
+        {"says": "You already know these fingers: they are those of the notes an octave below. Only the air is new."},
+        {"says": "Let the air go a little higher, towards the wall in front. The throat stays open, as in a yawn."}
+      ],
+      "notes": [81, 83, 84]
+    },
+    {
+      "id": "g-sharp",
+      "title": "G sharp, or A flat",
+      "steps": [{"says": "The left little finger had been waiting for its turn. It has only one key, and it is for this."}],
+      "notes": [68, 80]
+    },
+    {
+      "id": "low-e-flat",
+      "title": "Low E flat",
+      "steps": [
+        {
+          "says": "It is low D with the little finger down again. It has two names: E flat when one comes from E, and D sharp when one comes from D."
+        }
+      ],
+      "notes": [63]
+    },
+    {
+      "id": "high-d",
+      "title": "High D",
+      "steps": [
+        {
+          "says": "The third octave begins here, and the fingers are not those of below any more. Learn each one as if it were a new note, because it is."
+        }
+      ],
+      "notes": [86]
+    },
+    {
+      "id": "middle-e-flat",
+      "title": "Middle E flat",
+      "steps": [{"says": "It goes with D: both have the left index finger up. It is the finger that everybody forgets."}],
+      "notes": [75]
+    },
+    {
+      "id": "high-b-flat",
+      "title": "High B flat",
+      "steps": [
+        {
+          "says": "The same three ways as the low one. Begin with one and one, and check that the right index finger comes down together with the note."
+        }
+      ],
+      "notes": [82]
+    },
+    {
+      "id": "three-b-flats",
+      "title": "Three B flats, and when to use each",
+      "steps": [
+        {
+          "says": "The thumb is the most comfortable one. Put it there when the key has flats, and leave it there for the whole piece."
+        },
+        {
+          "says": "Take it away if a B natural is near, or in high F sharp: the thumb would have to slide in the middle, and it would be heard."
+        },
+        {
+          "says": "One and one goes everywhere, and the lever is for going by semitones. Before a piece, decide which one, and write it with the pencil."
+        }
+      ]
+    },
+    {
+      "id": "low-c",
+      "title": "Low C",
+      "steps": [
+        {
+          "says": "The right little finger leaves its key and slides to the last one of the foot. Slide it, do not lift it: that is what the rollers are for."
+        }
+      ],
+      "notes": [60]
+    },
+    {
+      "id": "two-c-sharps",
+      "title": "The lowest C sharp and the highest",
+      "steps": [
+        {
+          "says": "In the first one everything is closed, and in the second one everything is open. Neither is well in tune by itself: let your ear correct them."
+        }
+      ],
+      "notes": [61, 85]
+    },
+    {
+      "id": "vibrato",
+      "title": "A sound that moves",
+      "steps": [
+        {
+          "says": "Vibrato is made with the air, not with the lips nor by shaking the flute. Play a long G and say “ha, ha, ha” inside it, without cutting the sound."
+        },
+        {
+          "says": "With the metronome at 60, two waves for each beat; another day, three; then, four. One day they will join by themselves, and it will sing."
+        },
+        {
+          "says": "It is a spice, not the food. A phrase with no vibrato in its fast notes and a little in the long ones is already a phrase that sings."
+        }
+      ]
+    },
+    {
+      "id": "high-e-flat-and-e",
+      "title": "High E flat and high E",
+      "steps": [
+        {
+          "says": "Prepare the fingers in silence, look at them, and only then blow. In the third octave the air cannot save a wrong finger."
+        }
+      ],
+      "notes": [87, 88]
+    },
+    {
+      "id": "high-f-and-g",
+      "title": "High F and high G",
+      "steps": [
+        {
+          "says": "Join them with their neighbours: E and F, F and G, very slowly and slurred. What has to be learnt is the change, not the note."
+        }
+      ],
+      "notes": [89, 91]
+    },
+    {
+      "id": "high-a",
+      "title": "High A",
+      "steps": [
+        {
+          "says": "A little a day. If your lips get tired, go down and play something low and long: rest is also practice."
+        }
+      ],
+      "notes": [93]
+    },
+    {
+      "id": "the-trill",
+      "title": "The finger that trills",
+      "steps": [
+        {
+          "says": "In most trills only one finger moves: the one between the note and the next one up. Small and loose, and closer to the key than you think."
+        },
+        {
+          "says": "When several would have to move, the flute has its own shortcut. From C to D, for example, keep C and trill with the first trill key."
+        }
+      ]
+    },
+    {
+      "id": "high-f-sharp",
+      "title": "High F sharp",
+      "steps": [
+        {
+          "says": "The most stubborn one of the flute. If it breaks, do not push: blow a little lower and keep the lips supple."
+        }
+      ],
+      "notes": [90]
+    },
+    {
+      "id": "highest-b",
+      "title": "The highest B flat and B",
+      "steps": [
+        {
+          "says": "Each of them borrows a trill key. Look at the fingers well before playing: nothing resembles the notes of below."
+        }
+      ],
+      "notes": [94, 95]
+    },
+    {
+      "id": "high-g-sharp",
+      "title": "High G sharp",
+      "steps": [
+        {
+          "says": "Between high G and high A. Play the three in a row, up and down, until the hand does it without asking you."
+        }
+      ],
+      "notes": [92]
+    },
+    {
+      "id": "too-koo",
+      "title": "Too, koo",
+      "steps": [
+        {
+          "says": "When the tongue cannot go any faster, it shares the work: too with the tip, and koo with the back. Say it first without the flute: too-koo, too-koo."
+        },
+        {
+          "says": "Now practise only the weak one: a whole scale on koo, koo, koo. It is ugly, and it is what makes the two come out alike."
+        },
+        {
+          "says": "Join them slowly, slower than you could with a single tongue, and go up from there little by little."
+        }
+      ]
+    },
+    {
+      "id": "the-last-note",
+      "title": "The last note: C",
+      "steps": [
+        {
+          "says": "Few pieces ask for it, but whoever can play it finds everything below easier. Only on days with rested lips."
+        }
+      ],
+      "notes": [96]
     }
   ],
   "notes": {

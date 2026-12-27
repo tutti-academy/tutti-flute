@@ -6,7 +6,7 @@
 
 This is the home of **Aurelia**, who teaches the transverse flute in [Tutti Academy](https://tutti-academy.github.io/), a free app to learn an instrument with a teacher, reading the score while the accompaniment plays.
 
-Here is all that is hers: her face, what she says, her course of thirty-five units, her exercises, and the music that is only for the flute, from the first studies to Bach’s partita. The app only knows how to listen, to play along and to turn the page.
+Here is all that is hers: her face, what she says, her course of thirty-five units, her lessons about each note of the flute, her exercises, and the music that is only for the flute, from the first studies to Bach’s partita. The app only knows how to listen, to play along and to turn the page.
 
 It is also the living example of [how to make a library](#make-your-own), with or without a teacher: everything is done as anybody can do it, and nothing in it is a program.
 
@@ -39,7 +39,7 @@ The complete list, with what each piece says of itself, is at <https://tutti-aca
 ```
 library.txt          who makes the library, its name and its licence
 teacher/             Aurelia
-   teacher.json      her instrument, her course, her exercises and what she says
+   teacher.json      her instrument, her course, her lessons, her exercises and what she says
    es.json           the same in Spanish
    ….webp            her drawings
    voice.mp3         a few notes of a flute, for the guide of the app
@@ -65,6 +65,10 @@ python library.py try       lends it to the app, on this computer, before publis
 ```
 
 When a change reaches the branch `main`, [GitHub builds the library and publishes it](.github/workflows/publish.yml). If something is wrong, it says in which piece and why, and what was published stays as it was.
+
+## Help us
+
+We are not flute teachers, and it shows in places. **[What is missing](TODO.md)** says where somebody who is can do the most good.
 
 ## Make your own
 
