@@ -23,97 +23,44 @@
       }
     ],
     "board": {
-      "size": [900, 230],
+      "size": [900, 175],
       "parts": [
-        {"id": "b1", "at": [0, 90, 900, 60], "look": "body", "round": 0.2},
-        {"id": "b2", "at": [0, 82, 24, 76], "look": "body", "round": 0.3},
-        {"id": "b3", "at": [676, 82, 22, 76], "look": "body", "round": 0.3},
-        {"id": "b4", "at": [125, 93, 54, 54], "look": "body", "round": 1},
-        {"id": "b5", "at": [337, 93, 54, 54], "look": "body", "round": 1},
-        {"id": "b6", "at": [399, 93, 54, 54], "look": "body", "round": 1},
-        {"id": "b7", "at": [711, 93, 54, 54], "look": "body", "round": 1},
-        {"id": "b8", "at": [773, 93, 54, 54], "look": "body", "round": 1},
-        {"id": "b9", "at": [835, 93, 54, 54], "look": "body", "round": 1},
-        {"id": "t", "at": [106, 172, 66, 42], "look": "key", "round": 1, "hand": "left", "finger": "thumb"},
-        {
-          "id": "tb",
-          "at": [30, 172, 66, 42],
-          "look": "key",
-          "round": 1,
-          "hand": "left",
-          "finger": "thumb",
-          "says": "B flat key"
-        },
-        {"id": "l1", "at": [58, 92, 56, 56], "look": "key", "round": 1, "hand": "left", "finger": "index"},
-        {"id": "l2", "at": [187, 85, 70, 70], "look": "key", "round": 1, "hand": "left", "finger": "middle"},
-        {"id": "l3", "at": [263, 85, 70, 70], "look": "key", "round": 1, "hand": "left", "finger": "ring"},
-        {
-          "id": "gs",
-          "at": [292, 172, 78, 38],
-          "look": "key",
-          "round": 1,
-          "hand": "left",
-          "finger": "little",
-          "says": "G sharp key"
-        },
-        {"id": "r1", "at": [459, 85, 70, 70], "look": "key", "round": 1, "hand": "right", "finger": "index"},
-        {"id": "r2", "at": [535, 85, 70, 70], "look": "key", "round": 1, "hand": "right", "finger": "middle"},
-        {"id": "r3", "at": [611, 85, 70, 70], "look": "key", "round": 1, "hand": "right", "finger": "ring"},
-        {
-          "id": "lv",
-          "at": [400, 172, 66, 34],
-          "look": "key",
-          "round": 1,
-          "hand": "right",
-          "finger": "index",
-          "says": "B flat lever"
-        },
-        {
-          "id": "t1",
-          "at": [516, 26, 34, 48],
-          "look": "key",
-          "round": 1,
-          "hand": "right",
-          "finger": "middle",
-          "says": "first trill key"
-        },
-        {
-          "id": "t2",
-          "at": [592, 26, 34, 48],
-          "look": "key",
-          "round": 1,
-          "hand": "right",
-          "finger": "ring",
-          "says": "second trill key"
-        },
-        {
-          "id": "eb",
-          "at": [648, 172, 84, 44],
-          "look": "key",
-          "round": 1,
-          "hand": "right",
-          "finger": "little",
-          "says": "E flat key"
-        },
-        {
-          "id": "cs",
-          "at": [744, 172, 66, 36],
-          "look": "key",
-          "round": 1,
-          "hand": "right",
-          "finger": "little",
-          "says": "C sharp key"
-        },
-        {
-          "id": "c",
-          "at": [822, 172, 66, 36],
-          "look": "key",
-          "round": 1,
-          "hand": "right",
-          "finger": "little",
-          "says": "C key"
-        }
+        { "id": "b1", "at": [4, 36.9, 892, 42.4], "look": "body", "round": 0.2 },
+        { "id": "b2", "at": [5.0, 36.0, 11.0, 45.7], "look": "body", "round": 0.2 },
+        { "id": "b3", "at": [587.5, 35.9, 11.0, 45.8], "look": "body", "round": 0.2 },
+        { "id": "b4", "at": [124.3, 43.5, 25.3, 25.3], "look": "body", "round": 1 },
+        { "id": "b5", "at": [212.9, 35.8, 37.4, 37.4], "look": "body", "round": 1 },
+        { "id": "b6", "at": [346.6, 30.3, 37.4, 37.4], "look": "body", "round": 1 },
+        { "id": "b7", "at": [392.8, 35.8, 37.4, 37.4], "look": "body", "round": 1 },
+        { "id": "b8", "at": [675.2, 53.5, 37.4, 37.4], "look": "body", "round": 1 },
+        { "id": "b9", "at": [735.1, 53.5, 37.4, 37.4], "look": "body", "round": 1 },
+        { "id": "b10", "at": [795.3, 53.5, 37.4, 37.4], "look": "body", "round": 1 },
+        { "id": "t", "at": [192.5, 124.3, 71.5, 37.4], "look": "key", "round": 1, "hand": "left", "finger": "thumb" },
+        { "id": "tb", "at": [118.8, 127.6, 61.6, 30.8], "look": "key", "round": 1, "hand": "left", "finger": "thumb", "says": "B flat key" },
+        { "id": "l1", "at": [177.1, 40.7, 29.2, 29.2], "look": "key", "round": 1, "hand": "left", "finger": "index" },
+        { "id": "l2", "at": [256.1, 36.0, 36.9, 36.9], "look": "key", "round": 1, "hand": "left", "finger": "middle" },
+        { "id": "l3", "at": [299.5, 29.4, 37.4, 37.4], "look": "key", "round": 1, "hand": "left", "finger": "ring" },
+        { "id": "gs", "at": [309.7, 8.8, 28.1, 19.8], "look": "key", "round": 1, "hand": "left", "finger": "little", "says": "G sharp key" },
+        { "id": "r1", "at": [442.3, 35.8, 37.4, 37.4], "look": "key", "round": 1, "hand": "right", "finger": "index" },
+        { "id": "r2", "at": [495.4, 35.8, 37.4, 37.4], "look": "key", "round": 1, "hand": "right", "finger": "middle" },
+        { "id": "r3", "at": [550.9, 35.8, 37.4, 37.4], "look": "key", "round": 1, "hand": "right", "finger": "ring" },
+        { "id": "lv", "at": [420.8, 66.0, 16.0, 20.9], "look": "key", "round": 1, "hand": "right", "finger": "index", "says": "B flat lever" },
+        { "id": "t1", "at": [479.4, 52.3, 16.5, 26.4], "look": "key", "round": 1, "hand": "right", "finger": "middle", "says": "first trill key" },
+        { "id": "t2", "at": [534.4, 52.3, 16.5, 26.4], "look": "key", "round": 1, "hand": "right", "finger": "ring", "says": "second trill key" },
+        { "id": "eb", "at": [601.3, 56.1, 21.3, 27.5], "look": "key", "round": 1, "hand": "right", "finger": "little", "says": "E flat key" },
+        { "id": "cs", "at": [625.1, 61.1, 29.0, 22.4], "look": "key", "round": 1, "hand": "right", "finger": "little", "says": "C sharp key" },
+        { "id": "c", "at": [653.2, 62.7, 19.0, 20.6], "look": "key", "round": 1, "hand": "right", "finger": "little", "says": "C key" }
       ]
+    },
+    "grip": {
+      "picture": "lesson-hands",
+      "size": [1200, 575],
+      "view": [190, 30, 740, 340],
+      "behind": ["left"],
+      "tips": {
+        "left": {"thumb": [705, 199], "index": [745, 66], "middle": [670, 90], "ring": [629, 119], "little": [624, 184]},
+        "right": {"thumb": [504, 248], "index": [465, 139], "middle": [402, 161], "ring": [341, 180], "little": [271, 185]}
+      }
     },
     "positions": [
       {
