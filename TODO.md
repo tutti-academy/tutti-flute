@@ -11,6 +11,7 @@ Open an [issue](https://github.com/tutti-academy/tutti-flute/issues) and tell it
 - [ ] **The lessons** (`lessons`): putting the flute together, the first sound, holding it, the tongue, breathing, drying it, vibrato, double tongue. Is something said too early, too late or badly?
 - [ ] **The order of the course** (`course`): forty-one units, from B, A and G to a whole partita. Is any step too high?
 - [ ] **Advice on each piece** (`notes`): one sentence before playing it. Is that what one trips over?
+- [ ] **The questions of the exams** (`exams`): is each answer the right one, and are the others clearly wrong? Would you ask it?
 
 ## Pictures for the lessons
 
@@ -27,6 +28,7 @@ A drawing says in a moment what a sentence cannot. They go in `teacher/` as `les
 
 ## Not there yet
 
+- [ ] **More exams**, and more questions in the ones there are (`exams`). They need no drawing and no music, only knowing what is worth asking: the works of the course, one by one; the composers who wrote for the flute; what a piece asks for in each style
 - [ ] Low B, for flutes with a B foot, and the notes above high C
 - [ ] Fingerings for trills, one by one
 - [ ] Curved heads and small flutes, for children
