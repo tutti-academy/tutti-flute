@@ -104,6 +104,7 @@ New pieces are welcome too if they are **whole works** (not the famous bit), wor
 
 - **The music** is in the public domain unless its page says otherwise. Each piece says where its score comes from and its licence, and the app shows it.
 - **Our arrangements, recordings, drawings, texts and `library.py`** are under the [GPL-3.0](LICENSE).
+- **The flute in three dimensions** (`teacher/model.glb`) is [Flute](https://blendswap.com/blend/12915), by gnotev, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We gave it other materials and fewer triangles, and hinges to its keys.
 - **Sounds:** Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
 
 The app and its code are at <https://github.com/tutti-academy/tutti-academy.github.io>.
