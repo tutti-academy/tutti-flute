@@ -394,7 +394,8 @@
         "the-tongue",
         "read-b-a-g",
         "my-echo"
-      ]
+      ],
+      "needs": ["pulse", "high-and-low", "long-and-short"]
     },
     {
       "id": "first-notes",
@@ -407,7 +408,8 @@
       "studies": [],
       "works": ["canto-madre", "cucu", "abejita", "matarile", "adios-invierno"],
       "duet": "round-merry-lay",
-      "lessons": ["steady-air", "without-thumb", "c-and-d", "the-staff", "quick-ones", "answer-me"]
+      "lessons": ["steady-air", "without-thumb", "c-and-d", "the-staff", "quick-ones", "answer-me"],
+      "needs": ["the-stave", "up-to-d"]
     },
     {
       "id": "b-flat",
@@ -420,7 +422,8 @@
       "studies": [],
       "works": ["hansel-gretel", "atardecer", "cuco-burro", "fuente-clara"],
       "duet": "round-five-notes",
-      "lessons": ["right-hand", "f-and-b-flat", "only-that-bar", "in-a-round"]
+      "lessons": ["right-hand", "f-and-b-flat", "only-that-bar", "in-a-round"],
+      "needs": ["whole-stave", "first-signs"]
     },
     {
       "id": "the-break",
@@ -433,7 +436,8 @@
       "studies": ["popp-387-p7-8", "popp-387-p10-1", "popp-387-p7-2"],
       "works": ["estrellita", "viudita", "pollitos", "pajarito", "lavanda"],
       "duet": "london-bridge",
-      "lessons": ["low-breath", "upstairs", "e-f-sharp-g", "over-the-break", "middle-c-sharp"]
+      "lessons": ["low-breath", "upstairs", "e-f-sharp-g", "over-the-break", "middle-c-sharp"],
+      "needs": ["bars-and-meters"]
     },
     {
       "id": "low-d",
@@ -446,7 +450,8 @@
       "studies": [],
       "works": ["claro-de-luna", "ye-banks", "arirang", "oda-alegria", "hejo"],
       "duet": "davidson-p39-1",
-      "lessons": ["low-e-and-d", "find-the-leak", "three-in-a-bar"]
+      "lessons": ["low-e-and-d", "find-the-leak", "three-in-a-bar"],
+      "needs": ["home"]
     },
     {
       "id": "famous-tunes",
@@ -459,7 +464,8 @@
       "studies": [],
       "works": ["spring-vivaldi", "scarborough-fair", "sarabande-handel", "marcha-real", "la-donna-e-mobile"],
       "duet": "te-deum-duo",
-      "lessons": ["in-tune"]
+      "lessons": ["in-tune"],
+      "needs": ["first-tunes"]
     },
     {
       "id": "one-octave",
@@ -472,7 +478,8 @@
       "studies": ["notas-largas", "popp-387-p6-6"],
       "works": ["largo-nuevo-mundo", "nana-brahms", "agur-jaunak", "amazing-grace"],
       "duet": "davidson-p50-1",
-      "lessons": ["the-air-chooses", "by-heart"]
+      "lessons": ["the-air-chooses", "by-heart"],
+      "needs": ["leaps", "key-signature"]
     },
     {
       "id": "above-the-stave",
@@ -485,7 +492,8 @@
       "studies": ["gariboldi-30-1"],
       "works": ["planxty-irwin", "varmland", "londonderry"],
       "duet": "davidson-p75-1",
-      "lessons": ["up-to-high-c", "g-sharp"]
+      "lessons": ["up-to-high-c", "g-sharp"],
+      "needs": ["ledger-lines"]
     },
     {
       "id": "long-phrases",
@@ -498,20 +506,8 @@
       "studies": ["gariboldi-30-3"],
       "works": ["si-amas-belleza", "acorde-perdido", "aloha-oe", "nana-arroyo", "fum-fum"],
       "duet": "boismortier-op11-6-7",
-      "lessons": ["plan-the-breath", "low-e-flat"]
-    },
-    {
-      "id": "six-eight",
-      "level": 2,
-      "title": "Six-eight, and D major",
-      "aim": "You feel two beats in each bar of six quavers, and you play F sharp and C sharp without thinking.",
-      "listen": "Listen to the third quaver of each group: it should be light, and never late.",
-      "sound": ["x.swell.D.major.1.tongued"],
-      "technique": ["x.arpeggio.D.major.1.legato", "x.broken.D.major.1.tongued", "x.threes.D.major.1.slur3"],
-      "studies": ["gariboldi-30-8"],
-      "works": ["nana-cornelius", "flores-primavera", "pastoral-haydn", "hector"],
-      "duet": "devienne-duos-1-3",
-      "lessons": ["two-big-beats", "high-d"]
+      "lessons": ["plan-the-breath", "low-e-flat"],
+      "needs": ["the-road"]
     },
     {
       "id": "dotted-notes",
@@ -529,11 +525,26 @@
       "studies": ["gariboldi-30-12"],
       "works": ["trucha", "santa-lucia", "scotland-brave", "van-eyck-masco"],
       "duet": "boismortier-op11-5-4",
-      "lessons": ["middle-e-flat", "the-dot", "the-upbeat"]
+      "lessons": ["middle-e-flat", "the-dot", "the-upbeat"],
+      "needs": ["dot-and-tie", "upbeat"]
+    },
+    {
+      "id": "six-eight",
+      "level": 3,
+      "title": "Six-eight, and D major",
+      "aim": "You feel two beats in each bar of six quavers, and you play F sharp and C sharp without thinking.",
+      "listen": "Listen to the third quaver of each group: it should be light, and never late.",
+      "sound": ["x.swell.D.major.1.tongued"],
+      "technique": ["x.arpeggio.D.major.1.legato", "x.broken.D.major.1.tongued", "x.threes.D.major.1.slur3"],
+      "studies": ["gariboldi-30-8"],
+      "works": ["nana-cornelius", "flores-primavera", "pastoral-haydn", "hector"],
+      "duet": "devienne-duos-1-3",
+      "lessons": ["two-big-beats", "high-d"],
+      "needs": ["compound-time", "key-signature"]
     },
     {
       "id": "minor",
-      "level": 2,
+      "level": 3,
       "title": "E minor and its D sharp",
       "aim": "You hear at once whether a tune is in minor, and you know when the seventh note goes up.",
       "listen": "Listen to D sharp: it wants to go up to E, so let it lean that way.",
@@ -542,11 +553,12 @@
       "studies": ["gariboldi-30-21"],
       "works": ["golondrinas-brahms", "stella-splendens", "agujero-muro"],
       "duet": "devienne-duos-2-2",
-      "lessons": ["high-b-flat", "major-or-minor"]
+      "lessons": ["high-b-flat", "major-or-minor"],
+      "needs": ["minor-keys"]
     },
     {
       "id": "two-flats",
-      "level": 2,
+      "level": 3,
       "title": "Two flats: E flat joins in",
       "aim": "You play in B flat major and in G minor, and E flat no longer takes you by surprise.",
       "listen": "Listen to middle E flat: if it sounds stuffy, the left first finger has not lifted.",
@@ -555,7 +567,8 @@
       "studies": ["gariboldi-30-9"],
       "works": ["saludo-manana", "korobushka", "lorelei"],
       "duet": "boismortier-op17-6-6",
-      "lessons": ["three-b-flats"]
+      "lessons": ["three-b-flats"],
+      "needs": ["signatures"]
     },
     {
       "id": "marches-and-dances",
@@ -567,7 +580,8 @@
       "technique": ["x.broken.D.major.1.slur3", "x.scale.D.major.1.slur2"],
       "studies": ["gariboldi-30-16"],
       "works": ["marseillaise", "strela-do-dia", "toreador", "blue-danube", "hungarian-dance"],
-      "lessons": ["steady-feet"]
+      "lessons": ["steady-feet"],
+      "needs": ["semiquavers", "upbeat"]
     },
     {
       "id": "slurs-and-tongue",
@@ -580,7 +594,8 @@
       "studies": ["gariboldi-30-4", "gariboldi-30-11"],
       "works": ["jesus-alegria", "gluck-orphee-1", "cancion-pastor"],
       "duet": "devienne-duos-1-1",
-      "lessons": ["slur-or-tongue"]
+      "lessons": ["slur-or-tongue"],
+      "needs": ["semiquavers"]
     },
     {
       "id": "low-c",
@@ -593,7 +608,8 @@
       "studies": ["gariboldi-30-10"],
       "works": ["boda-mairi", "fado-coimbra", "je-te-veux"],
       "duet": "boismortier-op11-2-5",
-      "lessons": ["low-c", "low-notes-ring"]
+      "lessons": ["low-c", "low-notes-ring"],
+      "needs": ["ledger-lines"]
     },
     {
       "id": "singing-line",
@@ -606,7 +622,8 @@
       "studies": ["gariboldi-30-6"],
       "works": ["eres-el-reposo", "a-la-musica", "suenos-wagner", "no-guardo-rencor"],
       "duet": "devienne-duos-5-2",
-      "lessons": ["two-c-sharps", "vibrato", "shape-a-phrase"]
+      "lessons": ["two-c-sharps", "vibrato", "shape-a-phrase"],
+      "needs": ["speed-and-force", "phrases"]
     },
     {
       "id": "triplets",
@@ -619,7 +636,8 @@
       "studies": ["gariboldi-30-23"],
       "works": ["tras-un-sueno", "serenata-schubert", "cancion-mayo"],
       "duet": "boismortier-op11-1-5",
-      "lessons": ["two-or-three"]
+      "lessons": ["two-or-three"],
+      "needs": ["triplets"]
     },
     {
       "id": "up-to-high-e",
@@ -632,7 +650,8 @@
       "studies": ["gariboldi-131-4", "gariboldi-30-5"],
       "works": ["koehler-op30-3", "nielsen-taagen", "greensleeves"],
       "duet": "koehler-andante",
-      "lessons": ["overtones", "high-e-flat-and-e", "high-f-and-g"]
+      "lessons": ["overtones", "high-e-flat-and-e", "high-f-and-g"],
+      "needs": ["ledger-lines"]
     },
     {
       "id": "concert-hall",
@@ -645,7 +664,8 @@
       "studies": ["gariboldi-131-1"],
       "works": ["little-night-music", "can-can", "papageno", "habanera", "libiamo"],
       "duet": "boismortier-op17-3-4",
-      "lessons": ["loud-and-soft"]
+      "lessons": ["loud-and-soft"],
+      "needs": ["speed-and-force", "semiquavers"]
     },
     {
       "id": "off-the-beat",
@@ -658,20 +678,8 @@
       "studies": ["gariboldi-131-3", "gariboldi-30-26"],
       "works": ["trigueira", "when-the-saints", "diva-imperio", "escalera-swing"],
       "duet": "devienne-duos-5-3",
-      "lessons": ["between-the-beats"]
-    },
-    {
-      "id": "baroque-ornaments",
-      "level": 3,
-      "title": "Trills and leaning notes",
-      "aim": "You begin a baroque trill from the note above, and lean on the appoggiaturas before you let them go.",
-      "listen": "Listen to the first note of the trill: it clashes with the bass, and that is the beauty of it.",
-      "sound": ["x.semitones.C.chromatic.1.legato"],
-      "technique": ["x.turns.Bb.major.1.legato", "x.turns.D.minor.1.legato", "x.scale.G.melodic.1.slur2"],
-      "studies": ["gariboldi-30-14"],
-      "works": ["philidor-re-1", "valentine-12-3-3", "haendel-do-1", "boismortier-44-2-3"],
-      "duet": "barre-suite-5-3",
-      "lessons": ["the-leaning-note"]
+      "lessons": ["between-the-beats"],
+      "needs": ["syncopation"]
     },
     {
       "id": "a-minor",
@@ -684,7 +692,8 @@
       "studies": ["gariboldi-30-17", "gariboldi-131-19"],
       "works": ["marcello-2-10-3", "haendel-do-3", "marcello-2-10-1", "para-elisa", "marcello-2-10-4"],
       "duet": "devienne-duos-1-2",
-      "lessons": ["high-a"]
+      "lessons": ["high-a"],
+      "needs": ["minor-tunes"]
     },
     {
       "id": "dance-steps",
@@ -696,7 +705,8 @@
       "technique": ["x.thirds.G.major.1.staccato", "x.broken.C.major.1.two1", "x.arpeggio.C.major.1.tongued"],
       "studies": ["gariboldi-30-7"],
       "works": ["minueto-sol", "musica-acuatica", "valentine-12-3-4", "haendel-do-5"],
-      "duet": "boismortier-op17-6-4"
+      "duet": "boismortier-op17-6-4",
+      "needs": ["compound-time"]
     },
     {
       "id": "playing-alone",
@@ -708,7 +718,22 @@
       "technique": ["x.fours.C.major.1.one3", "x.sixths.D.minor.1.tongued", "x.fourths.G.harmonic.1.tongued"],
       "studies": ["gariboldi-131-6", "kohler-33-1-1", "gariboldi-30-19"],
       "works": ["flauta-para-hugo", "telemann-fantasia-6-3", "telemann-fantasia-5-3"],
-      "lessons": ["alone-on-stage"]
+      "lessons": ["alone-on-stage"],
+      "needs": ["degrees", "phrases"]
+    },
+    {
+      "id": "baroque-ornaments",
+      "level": 4,
+      "title": "Trills and leaning notes",
+      "aim": "You begin a baroque trill from the note above, and lean on the appoggiaturas before you let them go.",
+      "listen": "Listen to the first note of the trill: it clashes with the bass, and that is the beauty of it.",
+      "sound": ["x.semitones.C.chromatic.1.legato"],
+      "technique": ["x.turns.Bb.major.1.legato", "x.turns.D.minor.1.legato", "x.scale.G.melodic.1.slur2"],
+      "studies": ["gariboldi-30-14"],
+      "works": ["philidor-re-1", "valentine-12-3-3", "haendel-do-1", "boismortier-44-2-3"],
+      "duet": "barre-suite-5-3",
+      "lessons": ["the-leaning-note"],
+      "needs": ["ornaments"]
     },
     {
       "id": "trills-in-time",
@@ -721,7 +746,8 @@
       "studies": ["gariboldi-131-15", "gariboldi-131-20"],
       "works": ["philidor-re-3", "philidor-re-2", "valentine-12-5-4"],
       "duet": "barre-suite-5-4",
-      "lessons": ["the-trill"]
+      "lessons": ["the-trill"],
+      "needs": ["ornaments"]
     },
     {
       "id": "two-sharps",
@@ -739,7 +765,8 @@
       "studies": ["gariboldi-30-2", "gariboldi-131-7", "gariboldi-131-8"],
       "works": ["boismortier-44-2-4", "rey-montana", "boismortier-44-2-1"],
       "duet": "devienne-duos-3-1",
-      "lessons": ["high-f-sharp"]
+      "lessons": ["high-f-sharp"],
+      "needs": ["circle-of-fifths", "minor-scales"]
     },
     {
       "id": "two-voices",
@@ -752,7 +779,8 @@
       "studies": ["gariboldi-30-22", "andersen-41-3", "andersen-41-11"],
       "works": ["bach-partita-3", "fuga-mi-menor", "telemann-fantasia-6-1", "telemann-fantasia-8-3"],
       "duet": "telemann-canon-1-3",
-      "lessons": ["two-voices-one-flute"]
+      "lessons": ["two-voices-one-flute"],
+      "needs": ["triads"]
     },
     {
       "id": "many-sharps",
@@ -770,7 +798,8 @@
       "studies": ["gariboldi-131-11", "andersen-41-8", "gariboldi-30-27"],
       "works": ["ave-maria", "sonata-la-1", "telemann-fantasia-9-1", "fuga-fa-sostenido", "la-manana"],
       "duet": "devienne-duos-4-1",
-      "lessons": ["high-g-sharp"]
+      "lessons": ["high-g-sharp"],
+      "needs": ["circle-of-fifths"]
     },
     {
       "id": "the-top",
@@ -796,7 +825,8 @@
       "studies": ["gariboldi-131-13", "gariboldi-30-29"],
       "works": ["concierto-sol-2", "mozart-andante", "aus-liebe", "gluck-orphee-2", "koehler-op30-2"],
       "duet": "koehler-lamentoso",
-      "lessons": ["vibrato-by-choice"]
+      "lessons": ["vibrato-by-choice"],
+      "needs": ["cadences"]
     },
     {
       "id": "dance-tunes",
@@ -808,7 +838,8 @@
       "technique": ["x.broken.G.major.2.tongued", "x.fours.D.major.2.tongued", "x.thirds.G.major.2.slur2"],
       "studies": ["kohler-33-1-4", "gariboldi-30-20", "gariboldi-131-16"],
       "works": ["pelirrojo", "alondra-manana", "hornpipe-marinero", "lavandera", "staten-island"],
-      "duet": "chopin-mazurca-duo"
+      "duet": "chopin-mazurca-duo",
+      "needs": ["compound-time"]
     },
     {
       "id": "light-staccato",
@@ -821,7 +852,8 @@
       "studies": ["gariboldi-131-14", "gariboldi-30-28", "andersen-41-2"],
       "works": ["bizet-arlesienne", "habanera-viardot", "marcello-2-10-2", "haendel-do-4"],
       "duet": "mozart-non-piu-andrai",
-      "lessons": ["short-and-ringing"]
+      "lessons": ["short-and-ringing"],
+      "needs": ["articulation"]
     },
     {
       "id": "french-sound",
@@ -862,7 +894,8 @@
       "technique": ["x.arpeggio.G.dim7.2.legato", "x.fours.A.major.2.one3", "x.scale.G.major.2.off"],
       "studies": ["andersen-41-14", "kohler-33-1-10", "kohler-33-3-6"],
       "works": ["fuga-sol-menor", "concierto-sol-1", "concierto-sol-3"],
-      "duet": "telemann-canon-4-1"
+      "duet": "telemann-canon-4-1",
+      "needs": ["modulation"]
     },
     {
       "id": "alone-with-bach",
@@ -874,7 +907,8 @@
       "technique": ["x.arpeggio.A.minor.3.legato", "x.scale.A.melodic.2.legato", "x.sixths.D.major.2.slur2"],
       "studies": ["andersen-41-12", "kohler-33-2-4", "kohler-33-3-2"],
       "works": ["telemann-fantasia-12-1", "bach-partita-4", "bach-partita-1", "quantz-capricho"],
-      "lessons": ["the-last-note"]
+      "lessons": ["the-last-note"],
+      "needs": ["seventh-chords", "modulation"]
     },
     {
       "id": "rubato",
@@ -885,7 +919,8 @@
       "sound": ["x.octaves.Eb.major.1.legato"],
       "technique": ["x.scale.Ab.major.2.legato", "x.arpeggio.Ab.major.3.legato", "x.scale.C.melodic.3.slur2"],
       "studies": ["kohler-33-2-3", "kohler-33-2-10", "andersen-41-17"],
-      "works": ["chopin-nocturno", "vals-adios", "silva-sonho"]
+      "works": ["chopin-nocturno", "vals-adios", "silva-sonho"],
+      "needs": ["styles"]
     },
     {
       "id": "fugues-alone",
@@ -898,7 +933,8 @@
       "studies": ["kohler-33-3-1", "kohler-33-3-4"],
       "works": ["telemann-fantasia-8-2", "telemann-fantasia-11-2", "telemann-fantasia-6-2", "telemann-fantasia-9-2"],
       "duet": "telemann-canon-5-1",
-      "lessons": []
+      "lessons": [],
+      "needs": ["forms"]
     },
     {
       "id": "whole-flute",
@@ -914,7 +950,8 @@
         "x.turns.G.major.2.all"
       ],
       "studies": ["andersen-41-10", "andersen-41-7", "kohler-33-2-12"],
-      "works": ["sonata-la-2", "silva-primeiro-amor", "sonata-la-4"]
+      "works": ["sonata-la-2", "silva-primeiro-amor", "sonata-la-4"],
+      "needs": ["other-scales"]
     },
     {
       "id": "last-mile",
@@ -927,7 +964,8 @@
       "studies": ["kohler-33-3-3", "kohler-33-3-7", "kohler-33-3-8"],
       "works": ["philidor-re-5", "telemann-fantasia-3-1", "telemann-fantasia-5-2", "sonata-la-3"],
       "duet": "telemann-canon-3-3",
-      "lessons": []
+      "lessons": [],
+      "needs": ["sonata", "the-whole-score"]
     }
   ],
   "lessons": [
@@ -953,19 +991,13 @@
         },
         {
           "says": "Lips together, open a little window in the middle, and blow softly. A very short sound is already a sound!",
-          "blow": {"seconds": 1, "times": 3}
-        },
-        {
-          "says": "Only air comes out? That happens to everybody.",
-          "ask": {
-            "ask": "What do you do?",
-            "say": [
-              "Roll it slowly, towards me and away, until it sounds",
-              "Blow as hard as I can",
-              "Press it against my mouth"
-            ],
-            "why": "There is one place where it sounds. When you find it, stop and remember how it feels."
-          }
+          "blow": {"seconds": 1, "times": 3},
+          "help": [
+            {
+              "if": "Only air comes out",
+              "do": "It happens to everybody. Roll the head slowly, towards you and away, until it sounds. There is one place: when you find it, stop, and remember how it feels."
+            }
+          ]
         },
         {
           "says": "Go to a mirror with the head at your lips, and look for these four things.",
@@ -978,19 +1010,13 @@
         },
         {
           "says": "Again, a little longer. Take the air in through your mouth, and let it out without hurry.",
-          "blow": {"seconds": 1.5, "times": 3}
-        },
-        {
-          "says": "Your head may spin a little: you are breathing more than usual.",
-          "ask": {
-            "ask": "What do you do if you feel dizzy?",
-            "say": [
-              "Sit down and breathe as always for a while",
-              "Blow harder, so that it goes away",
-              "Hold my breath"
-            ],
-            "why": "It goes away by itself in a minute, and in a few days it does not come back."
-          }
+          "blow": {"seconds": 1.5, "times": 3},
+          "help": [
+            {
+              "if": "My head spins",
+              "do": "You are breathing more than usual. Sit down and breathe as always for a while. In a few days it does not come back."
+            }
+          ]
         },
         {
           "says": "Tap this with your finger: short, short, long.",
@@ -1032,12 +1058,8 @@
           "picture": "lesson-two-airs"
         },
         {
-          "says": "Try it with the end open: begin low, and bring your lips closer until it jumps.",
-          "ask": {
-            "ask": "What has made it jump?",
-            "say": ["Faster air through a smaller window", "Blowing with all my strength", "Moving my hand"],
-            "why": "The air chooses. You will use it as long as you play the flute."
-          }
+          "says": "Now you, with the end open: begin low, and bring your lips closer until it jumps. It is faster air through a smaller window, and not more strength.",
+          "blow": {"seconds": 2, "times": 3}
         },
         {
           "says": "A siren: blow a long sound, and slide one finger slowly into the open end, and out again.",
@@ -1075,7 +1097,13 @@
         },
         {
           "says": "The head goes into the smooth end. Push with a gentle twist, a little to each side, as if you were screwing on a lid.",
-          "picture": "lesson-head"
+          "picture": "lesson-head",
+          "help": [
+            {
+              "if": "It does not want to go in",
+              "do": "Do not push harder. Wipe the two ends with a dry cloth and try again: nearly always it is only dust. If it still sticks, ask at a music shop."
+            }
+          ]
         },
         {
           "says": "Look along the tube with one eye: the hole you blow into is in line with the big keys.",
@@ -1101,14 +1129,6 @@
             "The rod of the foot points to the last big key",
             "Nothing had to be forced"
           ]
-        },
-        {
-          "says": "It does not want to go in.",
-          "ask": {
-            "ask": "What do you do?",
-            "say": ["Wipe the two ends with a dry cloth and try again", "Push harder", "Put oil on it"],
-            "why": "Nearly always it is only dust. If it still sticks, ask at a music shop."
-          }
         },
         {
           "says": "Later, to take it apart, the same gentle twists. You never need more strength than for a jar of jam."
@@ -1158,18 +1178,6 @@
           "check": ["It does not fall", "It does not roll towards me", "I am not squeezing"]
         },
         {
-          "says": "The flute likes to roll towards you, because its rods weigh on that side.",
-          "ask": {
-            "ask": "It rolls towards you. What do you do?",
-            "say": [
-              "Put the right thumb back under the tube, and turn it back",
-              "Squeeze with both hands",
-              "Go on playing like that"
-            ],
-            "why": "If the hole closes under your lip, the sound goes dull. The thumb puts it right, not strength."
-          }
-        },
-        {
           "says": "If you sit, sit near the edge, with your back long. Turn the chair a little to the right, and your head to the music."
         },
         {
@@ -1177,7 +1185,13 @@
         },
         {
           "says": "Now with sound. Rest only the right little finger on its key, all the others in the air, and blow.",
-          "blow": {"seconds": 2, "times": 3}
+          "blow": {"seconds": 2, "times": 3},
+          "help": [
+            {
+              "if": "It rolls towards me",
+              "do": "Its rods weigh on that side. Put the right thumb back under the tube and turn it to its place: the thumb puts it right, not strength."
+            }
+          ]
         },
         {
           "says": "That was already a real note. Tap this rhythm, and then play it with that note.",
@@ -1268,31 +1282,23 @@
         },
         {
           "says": "Now blow as you did with the head alone. Do not think of your fingers: they already know.",
-          "blow": {"seconds": 1.5, "times": 3, "note": 71}
-        },
-        {
-          "says": "It came out with the head, and now it does not.",
-          "ask": {
-            "ask": "What do you do?",
-            "say": [
-              "Look whether the flute has rolled, and find the place again",
-              "Press the keys harder",
-              "Give up"
-            ],
-            "why": "With the hands busy, the flute moves without you noticing. If it helps, go back to the head alone for a moment."
-          }
+          "blow": {"seconds": 1.5, "times": 3, "note": 71},
+          "help": [
+            {
+              "if": "With the head it came out, and now it does not",
+              "do": "With the hands busy, the flute rolls without your noticing. Look at where the hole is, and find the place again. If it helps, go back to the head alone for a moment."
+            }
+          ]
         },
         {
           "says": "Longer, and always alike. The boat likes calm air.",
-          "blow": {"seconds": 3, "times": 3, "note": 71}
-        },
-        {
-          "says": "The right little finger likes to lift. But it opens a key that lets B ring.",
-          "ask": {
-            "ask": "How should the right little finger be?",
-            "say": ["Curved, and pressing its key", "Straight, in the air", "Under the flute"],
-            "why": "It stays there in nearly every note. It also helps to hold the flute."
-          }
+          "blow": {"seconds": 3, "times": 3, "note": 71},
+          "help": [
+            {
+              "if": "It sounds dull",
+              "do": "Look at the right little finger: it likes to lift. It has to be curved, and pressing its key. It stays there in nearly every note, and helps to hold the flute."
+            }
+          ]
         },
         {
           "says": "A tune with one note: what makes it a tune is the rhythm. Listen, and then play it.",
@@ -1305,15 +1311,7 @@
       "title": "Drying it, every time",
       "steps": [
         {
-          "says": "You have just played, and there is water inside the flute. It is not saliva: it is your breath, like the mist on a cold window."
-        },
-        {
-          "says": "Under each key there is a soft pad. If it gets wet, it swells, and the key does not close any more.",
-          "ask": {
-            "ask": "What happens if you put it away wet?",
-            "say": ["The keys stop closing, and the low notes go out", "It sounds better the next day", "Nothing"],
-            "why": "One day does nothing. Every day, it ends at the repair shop."
-          }
+          "says": "You have just played, and there is water inside the flute: your breath, like the mist on a cold window. Under each key there is a soft pad, and if it is left wet every day, it swells and the key no longer closes."
         },
         {
           "says": "Take it apart. Pass a corner of the cloth through the eye of the rod, and wrap it round the tip, so that no metal scratches.",
@@ -1334,15 +1332,7 @@
           ]
         },
         {
-          "says": "Every flute has its enemies.",
-          "ask": {
-            "ask": "Where is it safe while you have a snack?",
-            "say": ["In its case", "On the bed", "On the music stand", "Beside the radiator"],
-            "why": "Nearly all the broken flutes were on a bed, on a stand or on a chair."
-          }
-        },
-        {
-          "says": "Wash your hands before playing, and do not eat sweets just before: sugar makes the pads stick."
+          "says": "And into its case, always: nearly all the broken flutes were on a bed, on a stand or on a chair. Before playing, wash your hands, for sugar makes the pads stick."
         },
         {
           "says": "Do it now with yours. It takes one minute, and you will do it every day.",
@@ -1383,20 +1373,14 @@
           "blow": {"seconds": 2, "times": 3, "note": 69}
         },
         {
-          "says": "G sounds dull, or does not sound.",
-          "ask": {
-            "ask": "Where do you look first?",
-            "say": [
-              "At the ring finger: perhaps it does not close its key",
-              "At the right hand",
-              "At the microphone"
-            ],
-            "why": "If a key is only a little open, the air escapes there. Close it with the pad, without squeezing."
-          }
-        },
-        {
           "says": "A long G. Air as warm as on a window in winter.",
-          "blow": {"seconds": 3, "times": 3, "note": 67}
+          "blow": {"seconds": 3, "times": 3, "note": 67},
+          "help": [
+            {
+              "if": "G sounds dull, or does not sound",
+              "do": "Look at the ring finger: perhaps it does not quite close its key. If one is only a little open, the air escapes there. Close it with the pad of the finger, without squeezing."
+            }
+          ]
         },
         {
           "says": "Down the stairs and up again. Fingers that lift stay very near: they have to come back.",
@@ -1484,15 +1468,7 @@
           "blow": {"seconds": 1, "times": 3, "air": true}
         },
         {
-          "says": "The tip of the tongue touches behind the upper teeth, and lets go. It opens the door, and the air was already waiting.",
-          "ask": {
-            "ask": "What makes the sound?",
-            "say": ["The air: the tongue only opens the door", "The tongue, that pushes", "The fingers"],
-            "why": "If the tongue strikes hard, the note begins with a cough."
-          }
-        },
-        {
-          "says": "On B, one “too” and a long sound. Three times, and all three beginning alike.",
+          "says": "The tip of the tongue touches behind the upper teeth, and lets go: it only opens the door, and the air was already waiting. On B, one “too” and a long sound. Three times, and all three beginning alike.",
           "blow": {"seconds": 2, "times": 3, "note": 71}
         },
         {
@@ -1505,15 +1481,13 @@
             "music": "B4 B4 B4 B4 | B4 B4 B4:2",
             "bpm": 72,
             "words": ["too", "too", "too", "too", "too", "too", "too"]
-          }
-        },
-        {
-          "says": "What goes wrong most often: stopping the air at each note, as if each one were a birthday candle.",
-          "ask": {
-            "ask": "How should four notes in a row be?",
-            "say": ["One breath, and four touches of the tongue", "Four breaths", "Four blows with the belly"],
-            "why": "Play them first as one long note. Then the tongue draws lines on it, and nothing else changes."
-          }
+          },
+          "help": [
+            {
+              "if": "The air stops at each note",
+              "do": "They are not birthday candles: it is one single breath, and four touches of the tongue. Play them first as one long note, and then let the tongue draw lines on it."
+            }
+          ]
         },
         {
           "says": "Look in the mirror while you play three notes. Only the tongue works, and nobody can see it.",
@@ -1608,15 +1582,13 @@
         },
         {
           "says": "Listen without looking at the screen. Then sing it, and then play it.",
-          "tune": {"music": "G4 B4 G4:2", "bpm": 72}
-        },
-        {
-          "says": "And if it does not come at the first try?",
-          "ask": {
-            "ask": "What do you do?",
-            "say": ["Sing it, and look for it calmly", "Play any note, very fast", "Stop playing"],
-            "why": "What you can sing, you can find. Looking for a note is not a mistake."
-          }
+          "tune": {"music": "G4 B4 G4:2", "bpm": 72},
+          "help": [
+            {
+              "if": "I do not find it",
+              "do": "Sing it, and look for it calmly. What you can sing, you can find: looking for a note is not a mistake."
+            }
+          ]
         },
         {"says": "Ready? I begin, with the three notes that you know."}
       ],
@@ -1636,20 +1608,18 @@
         },
         {"says": "The same air, now in a G.", "blow": {"seconds": 3, "times": 3, "note": 67}},
         {
-          "says": "A long note runs out of air little by little.",
-          "ask": {
-            "ask": "What happens at the end if you do nothing?",
-            "say": ["It goes down, and fades", "It goes up", "It gets louder"],
-            "why": "Keep the air moving until the last instant, and stop it all at once, while it is still ringing."
-          }
-        },
-        {
           "says": "Take a deep breath, but not up to your ears: your shoulders stay where they are, and your belly gets round.",
           "check": ["My shoulders do not go up", "My belly moves outwards", "The air goes in without noise"]
         },
         {
           "says": "Now an A. Listen to its last moment: it should stop, not fall.",
-          "blow": {"seconds": 4, "times": 3, "note": 69}
+          "blow": {"seconds": 4, "times": 3, "note": 69},
+          "help": [
+            {
+              "if": "At the end the note goes down",
+              "do": "It is running out of air. Keep it moving until the last instant, and stop it all at once, while it is still ringing."
+            }
+          ]
         },
         {
           "says": "And a B. If your head spins, rest: nobody is in a hurry.",
@@ -1711,14 +1681,6 @@
         },
         {"says": "Build it on the drawing, finger by finger.", "find": {"notes": [74]}},
         {
-          "says": "The mistake that everybody makes, for years: leaving the left index finger down.",
-          "ask": {
-            "ask": "How does D sound if the index finger stays down?",
-            "say": ["Dull, as if it had a cold", "Exactly the same", "Much higher"],
-            "why": "That finger opens a little window through which D breathes. Lift it, and the note clears up."
-          }
-        },
-        {
           "says": "The other surprise: in D the right little finger lifts. Look at both again, now without a light.",
           "find": {"notes": [72, 74, 72, 74], "hidden": true}
         },
@@ -1731,7 +1693,14 @@
             "Right little finger up"
           ]
         },
-        {"says": "And now, sound.", "blow": {"seconds": 2, "times": 3, "note": 74}},
+        {"says": "And now, sound.", "blow": {"seconds": 2, "times": 3, "note": 74},
+          "help": [
+            {
+              "if": "D sounds dull, as if it had a cold",
+              "do": "The left index finger has stayed down: everybody does it, for years. That finger opens a little window through which D breathes. Lift it, and the note clears up."
+            }
+          ]
+        },
         {
           "says": "From C to D nearly all the fingers move. For now, stop in the middle, put them in their place, and only then blow.",
           "tune": {"music": "C5:2 r:2 | D5:2 r:2 | C5:2 r:2 | D5:2 r:2", "bpm": 66}
@@ -1945,19 +1914,13 @@
         {"says": "Place G, and then F.", "find": {"notes": [67, 65]}},
         {
           "says": "F is lower, and it asks for warmer and slower air, a little downwards. Blowing harder scares it.",
-          "blow": {"seconds": 2, "times": 3, "note": 65}
-        },
-        {
-          "says": "F does not come, but G does.",
-          "ask": {
-            "ask": "What do you look at?",
-            "say": [
-              "Whether all the keys close, one by one",
-              "Whether I blow hard enough",
-              "Whether the flute is dirty"
-            ],
-            "why": "Go down slowly from B: B, A, G, F. Where it goes out, there is the finger that leaks."
-          }
+          "blow": {"seconds": 2, "times": 3, "note": 65},
+          "help": [
+            {
+              "if": "F does not come",
+              "do": "Some key is not quite closed. Come down slowly from B: B, A, G, F. Where it goes out, there is the finger that leaks."
+            }
+          ]
         },
         {
           "says": "And now half a step: between A and B lives B flat. Left thumb and index finger, and the right index finger.",
@@ -2003,15 +1966,7 @@
           "tune": {"music": "F4 G4 A4 F4 | A4 Bb4 C5 Bb4 | A4 G4 F4:2", "key": -1, "bpm": 72, "ways": ["listen"]}
         },
         {
-          "says": "You play it, and the second bar goes wrong.",
-          "ask": {
-            "ask": "What do you do?",
-            "say": ["Play only that bar, slowly", "Go back to the beginning", "Play it all again, faster"],
-            "why": "If you always go back to the beginning, you practise the beginning, which was already good."
-          }
-        },
-        {
-          "says": "First, only the fingers, without blowing. Place them on the drawing: A, B flat, C.",
+          "says": "Whoever goes back to the beginning each time only practises the beginning. We take that bar alone. First the fingers, without blowing: A, B flat, C.",
           "find": {"notes": [69, 70, 72, 70]}
         },
         {
@@ -2059,18 +2014,6 @@
           "clap": {"music": "r r r r | C5 C5 C5 C5", "bpm": 84}
         },
         {
-          "says": "Listen to the other one, but do not follow them.",
-          "ask": {
-            "ask": "You get lost in the middle of the round. What do you do?",
-            "say": [
-              "Listen, wait for a beginning, and come in there",
-              "Stop everybody",
-              "Play faster until I catch up"
-            ],
-            "why": "It happens in orchestras too. Whoever comes back in at the right moment is a good musician."
-          }
-        },
-        {
           "says": "Keep your place: play it whole with your foot marking the beat.",
           "check": [
             "My foot marks four equal beats",
@@ -2085,7 +2028,13 @@
             "key": -1,
             "bpm": 92,
             "ways": ["play"]
-          }
+          },
+          "help": [
+            {
+              "if": "I get lost in the middle",
+              "do": "It happens in orchestras too. Listen, wait for a beginning, and come in there. Whoever comes back at the right moment is a good musician."
+            }
+          ]
         }
       ]
     },
@@ -2098,15 +2047,7 @@
           "check": ["The book goes up when the air comes in", "My shoulders rest on the floor", "I am not in a hurry"]
         },
         {
-          "says": "Now standing, with your hands on your waist. Feel how your sides open too, like an umbrella.",
-          "ask": {
-            "ask": "Where does the air of a flute player go?",
-            "say": ["Low down: belly, sides and back", "Up to the shoulders", "To the cheeks"],
-            "why": "Shoulders that go up squeeze the throat, and little air fits."
-          }
-        },
-        {
-          "says": "The air comes in through the mouth, quickly and without noise, as when something surprises you: oh!"
+          "says": "Now standing, with your hands on your waist: your sides open too, like an umbrella, and your shoulders do not move. The air comes in through the mouth, quickly and without noise, as when something surprises you: oh!"
         },
         {
           "says": "Let it out saying “sss”, always the same, like a tyre with a very small hole.",
@@ -2118,20 +2059,14 @@
         },
         {"says": "Now in G, as steady as the “sss”.", "blow": {"seconds": 5, "times": 2, "note": 67}},
         {
-          "says": "You run out of air before the end of the phrase.",
-          "ask": {
-            "ask": "What helps most?",
-            "say": [
-              "Breathing where the phrase allows it, before I am empty",
-              "Filling up until it hurts",
-              "Playing without breathing"
-            ],
-            "why": "Too much air is as uncomfortable as too little. A comma, as when speaking."
-          }
-        },
-        {
           "says": "Breathe only in the rests. Four bars, two breaths.",
-          "tune": {"music": "G4 A4 B4 C5 | D5:3 r | D5 C5 B4 A4 | G4:3 r", "bpm": 80}
+          "tune": {"music": "G4 A4 B4 C5 | D5:3 r | D5 C5 B4 A4 | G4:3 r", "bpm": 80},
+          "help": [
+            {
+              "if": "I run out of air",
+              "do": "Breathe where the phrase allows it, before you are empty: a comma, as when speaking. And do not fill up until it hurts: too much air is as uncomfortable as too little."
+            }
+          ]
         }
       ]
     },
@@ -2150,15 +2085,13 @@
         {"says": "First the low one, wide and calm.", "blow": {"seconds": 3, "times": 2, "note": 67, "exact": true}},
         {
           "says": "Now make the window of your lips smaller, as if you said “pooh”, and bring it nearer to the far edge.",
-          "blow": {"seconds": 1.5, "times": 3, "note": 79, "exact": true}
-        },
-        {
-          "says": "It only comes when you blow very hard.",
-          "ask": {
-            "ask": "What is missing?",
-            "say": ["Closing the window of the lips a little more", "More strength", "Rolling the flute in a lot"],
-            "why": "A garden hose: with a finger on its mouth the water goes farther, and there is no more water."
-          }
+          "blow": {"seconds": 1.5, "times": 3, "note": 79, "exact": true},
+          "help": [
+            {
+              "if": "It only comes when I blow very hard",
+              "do": "Close the window of the lips a little more. It is like a garden hose: with a finger on its mouth the water goes farther, and there is no more water."
+            }
+          ]
         },
         {
           "says": "Down, up. Take your time between the two, and do not move a finger.",
@@ -2194,16 +2127,14 @@
           "find": {"notes": [67, 66, 65]}
         },
         {
-          "says": "Your ring finger is lazy, and the middle one wants to help.",
-          "ask": {
-            "ask": "What happens if you use the middle finger for F sharp?",
-            "say": ["It sounds duller and a little low", "It sounds better", "Nothing sounds"],
-            "why": "It is only for very quick passages. Teach the ring finger from the beginning."
-          }
-        },
-        {
           "says": "From G to F sharp and back. Only one finger moves.",
-          "tune": {"music": "G4 F#4 G4 F#4 | G4 A4 G4:2", "bpm": 66}
+          "tune": {"music": "G4 F#4 G4 F#4 | G4 A4 G4:2", "bpm": 66},
+          "help": [
+            {
+              "if": "F sharp sounds dull",
+              "do": "Perhaps the middle finger has come to help. With it, the note is duller and a little low: it is only for very quick passages. Teach the ring finger from the beginning."
+            }
+          ]
         },
         {
           "says": "Now E above. Everything down to the right middle finger, and the left index finger down again.",
@@ -2237,15 +2168,7 @@
           "find": {"notes": [72, 74]}
         },
         {
-          "says": "Which one stays without moving?",
-          "ask": {
-            "ask": "What does not change between C and D?",
-            "say": ["The three points that hold the flute", "The right little finger", "The left index finger"],
-            "why": "Everything else goes round them. If they hold still, the fingers find their way."
-          }
-        },
-        {
-          "says": "Without blowing: C, D, C, D, on your flute. All the fingers land in one single click, not in a string of them.",
+          "says": "Chin, left hand and right thumb hold the flute, and those do not move; everything else goes round them. Without blowing: C, D, C, D. All the fingers land in one single click, not in a string of them.",
           "check": ["I hear only one click", "The flute does not shake", "My fingers stay near"]
         },
         {
@@ -2254,15 +2177,13 @@
         },
         {
           "says": "With sound. Long, long, and the change right on the beat.",
-          "tune": {"music": "C5:2 D5:2 | C5:2 D5:2 | D5:4", "bpm": 60}
-        },
-        {
-          "says": "You hear a ghost note between the two.",
-          "ask": {
-            "ask": "Where does it come from?",
-            "say": ["One finger arrives later than the others", "The flute is broken", "The tongue is slow"],
-            "why": "Go slower and look for it: it is nearly always the left index finger or the thumb."
-          }
+          "tune": {"music": "C5:2 D5:2 | C5:2 D5:2 | D5:4", "bpm": 60},
+          "help": [
+            {
+              "if": "I hear a ghost note between the two",
+              "do": "One finger arrives later than the others. Go slower and look for it: it is nearly always the left index finger, or the thumb."
+            }
+          ]
         },
         {
           "says": "Different rhythms make the fingers think. Long and quick, long and quick.",
@@ -2291,15 +2212,13 @@
         },
         {
           "says": "Nothing holds the flute but its three points. Test it: play it, and look in the mirror.",
-          "blow": {"seconds": 3, "times": 2, "note": 73}
-        },
-        {
-          "says": "With the whole tube open, this note tends to go up. All flutes do it.",
-          "ask": {
-            "ask": "How do you bring it back?",
-            "say": ["Blowing a little more downwards", "Blowing harder", "Pressing the keys"],
-            "why": "The angle of the air moves the pitch. You will use it all your life."
-          }
+          "blow": {"seconds": 3, "times": 2, "note": 73},
+          "help": [
+            {
+              "if": "It sounds too high",
+              "do": "With the whole tube open, this note tends to go up in all flutes. Blow a little more downwards: the angle of the air moves the pitch, and you will use it all your life."
+            }
+          ]
         },
         {
           "says": "From C sharp to D all the fingers come back, except the left index one. And the right little finger lifts.",
@@ -2344,18 +2263,17 @@
           "says": "Low notes do not like strength. Relax the corners of your lips, open the window a little, and aim downwards.",
           "picture": "lesson-two-airs"
         },
-        {"says": "E, as if you were misting a window.", "blow": {"seconds": 3, "times": 3, "note": 64, "exact": true}},
+        {"says": "E, as if you were misting a window.", "blow": {"seconds": 3, "times": 3, "note": 64, "exact": true},
+          "help": [
+            {
+              "if": "It jumps up to the octave",
+              "do": "Slower air, and the lips more open. It is the opposite of what you did to go up."
+            }
+          ]
+        },
         {
           "says": "Go down one step at a time. If one goes out, go back to the last one that sounded, and try from there.",
           "tune": {"music": "G4:2 F#4:2 | G4:2 E4:2 | F#4 E4 D4:2", "bpm": 60}
-        },
-        {
-          "says": "The low one jumps up to the octave without being asked.",
-          "ask": {
-            "ask": "What do you do?",
-            "say": ["Slower air, and lips more open", "Blow harder", "Close the lips more"],
-            "why": "It is the opposite of what you did to go up."
-          }
         },
         {
           "says": "And D, with everything closed. Feel how the whole flute trembles under your fingers.",
@@ -2373,19 +2291,7 @@
       "title": "The detective of leaks",
       "steps": [
         {
-          "says": "A low note does not come. Nearly always it is not the air: somewhere a key is a little open.",
-          "ask": {
-            "ask": "What does a leak do?",
-            "say": [
-              "The notes below it do not speak",
-              "The notes above it go lower",
-              "It makes noise, but nothing else"
-            ],
-            "why": "The air gets out before reaching the end, as in a hose with a hole."
-          }
-        },
-        {
-          "says": "Clue one: go down slowly from B, and stop where the sound breaks. The last finger to come down is the suspect.",
+          "says": "When a low note does not come, nearly always a key is a little open, and the air gets out there, as from a hose with a hole. Clue one: go down slowly from B, and stop where the sound breaks. The last finger to come down is the suspect.",
           "tune": {"music": "B4 A4 G4 F4 | E4 D4:3", "bpm": 58, "ways": ["play"]}
         },
         {
@@ -2402,12 +2308,14 @@
           "find": {"parts": ["gs"]}
         },
         {
-          "says": "Clue three: squeezing. Hold a low note, squeeze the keys a lot, and then as little as you can.",
-          "ask": {
-            "ask": "How much strength does a key in good order need?",
-            "say": ["Hardly any", "A lot, above all below", "All I have"],
-            "why": "If it only sounds when you squeeze, a pad may need a repair. Tell somebody who repairs flutes."
-          }
+          "says": "Clue three: squeezing. Hold a low note, squeeze the keys a lot, and then as little as you can. It sounds the same: a key in good order needs hardly any strength.",
+          "blow": {"seconds": 4, "times": 2},
+          "help": [
+            {
+              "if": "It only sounds when I squeeze",
+              "do": "Then a pad may need a repair. It is not your fault: tell somebody who repairs flutes."
+            }
+          ]
         },
         {
           "says": "Case solved: hold a low E while you look at your fingers one by one.",
@@ -2448,16 +2356,14 @@
           "clap": {"music": "C5:2 C5 | C5:2 C5 | C5 C5 C5 | C5:3", "meter": [3, 4], "bpm": 104}
         },
         {
-          "says": "What goes wrong: stealing a bit of the last beat, and arriving early.",
-          "ask": {
-            "ask": "Which beat is the strong one?",
-            "say": ["The first one", "The second one", "All three alike"],
-            "why": "Lean on the one, and let the two and the three float."
-          }
-        },
-        {
           "says": "Play it leaning on the one, without hitting it: a little more air, and that is all.",
-          "tune": {"music": "G4 B4 B4 | A4 C5 C5 | B4 D5 D5 | G4:3", "meter": [3, 4], "bpm": 108}
+          "tune": {"music": "G4 B4 B4 | A4 C5 C5 | B4 D5 D5 | G4:3", "meter": [3, 4], "bpm": 108},
+          "help": [
+            {
+              "if": "I arrive early at the one",
+              "do": "You steal a bit of the last beat. Lean on the one, and let the two and the three float: they last as long as it does."
+            }
+          ]
         },
         {
           "says": "And now everybody to the fair of Vienna. If you have somebody near, they can dance.",
@@ -2506,15 +2412,7 @@
           "picture": "lesson-head"
         },
         {
-          "says": "Tuning does not end there. Each note is a little different, and your ear puts it right as you go.",
-          "ask": {
-            "ask": "How do you lower a note while you play it?",
-            "say": ["Aiming the air a little downwards", "With the right little finger", "By playing it faster"],
-            "why": "And to raise it, a little forward. The lips do it, not the hands."
-          }
-        },
-        {
-          "says": "Play A, and bend it: a little down, a little up, and stop where it rings most freely.",
+          "says": "Each note is a little different, and your ear puts it right as you go, with the lips and not with the hands. Play A, and bend it: a little down, a little up, and stop where it rings most freely.",
           "blow": {"seconds": 5, "times": 2, "note": 69}
         },
         {
@@ -2536,15 +2434,13 @@
         },
         {
           "says": "Low G, long. Without moving a finger, bring your lips forward until it jumps. Then let it fall back.",
-          "blow": {"seconds": 5, "times": 3, "note": 67}
-        },
-        {
-          "says": "Record it in your ear: is the high one louder?",
-          "ask": {
-            "ask": "The high one comes out much louder. What is missing?",
-            "say": ["A smaller opening between the lips", "More air", "Pressing the flute against the chin"],
-            "why": "With a small opening, little air already goes fast. The high one can be as quiet as the low one."
-          }
+          "blow": {"seconds": 5, "times": 3, "note": 67},
+          "help": [
+            {
+              "if": "The high one comes out much louder",
+              "do": "Make the opening between the lips smaller. With a small opening, little air already goes fast, and the high one can be as quiet as the low one."
+            }
+          ]
         },
         {"says": "The same with F sharp, one floor up: the fingers, as below.", "find": {"notes": [66, 78]}},
         {
@@ -2576,19 +2472,7 @@
       "title": "For somebody else",
       "steps": [
         {
-          "says": "Music is for giving away. Choose the piece that you like best, and not the hardest one.",
-          "ask": {
-            "ask": "Which one do you choose for your first concert?",
-            "say": [
-              "One that has come out well for days",
-              "The newest and hardest one",
-              "One that I have never played whole"
-            ],
-            "why": "In front of somebody everything is a little harder. Leave yourself room."
-          }
-        },
-        {
-          "says": "To know it by heart, sing it without the flute, with the names of the notes.",
+          "says": "For your first concert, a piece you like that has come out well for days, and not the hardest one: in front of somebody everything is a little harder. To know it by heart, sing it without the flute, with the names of the notes.",
           "tune": {"music": "G4 B4 D5 E5 | D5:2 B4:2 | C5 A4 B4 G4 | A4:2 G4:2", "bpm": 76}
         },
         {
@@ -2599,14 +2483,6 @@
             {"says": "The last three"},
             {"says": "All of it"}
           ]
-        },
-        {
-          "says": "Something slips in the middle.",
-          "ask": {
-            "ask": "What do you do?",
-            "say": ["Go on, as if nothing had happened", "Stop and say sorry", "Begin again"],
-            "why": "Hardly anybody will notice, and nobody will mind. The rhythm is what must not stop."
-          }
         },
         {
           "says": "The ceremony counts too.",
@@ -2628,7 +2504,13 @@
         },
         {
           "says": "An encore: something short and cheerful, just in case they ask for more.",
-          "tune": {"music": "G4:0.5 A4:0.5 B4 B4 C5 | D5:2 B4:2 | C5:0.5 B4:0.5 A4 D5 D5 | G4:4", "bpm": 92}
+          "tune": {"music": "G4:0.5 A4:0.5 B4 B4 C5 | D5:2 B4:2 | C5:0.5 B4:0.5 A4 D5 D5 | G4:4", "bpm": 92},
+          "help": [
+            {
+              "if": "Something slips in the middle",
+              "do": "Go on, as if nothing had happened. Hardly anybody will notice, and nobody will mind. The rhythm is what must not stop."
+            }
+          ]
         }
       ]
     },
@@ -2649,20 +2531,14 @@
           "tune": {"music": "G5:2 A5:2 | G5:2 A5:2 | A5:4", "bpm": 66}
         },
         {
-          "says": "Your throat closes, and the sound gets thin.",
-          "ask": {
-            "ask": "What do you do?",
-            "say": [
-              "Think of a yawn, and let the air pass",
-              "Squeeze the lips to the sides, as in a smile",
-              "Lift the shoulders"
-            ],
-            "why": "Lips forward, as for a kiss, and never stretched. A smile makes the opening flat, and the sound sharp and thin."
-          }
-        },
-        {
           "says": "High B, with only thumb and index finger. Hold the flute with its three points, and let it ring.",
-          "blow": {"seconds": 2, "times": 3, "note": 83, "exact": true}
+          "blow": {"seconds": 2, "times": 3, "note": 83, "exact": true},
+          "help": [
+            {
+              "if": "The sound gets thin, and my throat closes",
+              "do": "Think of a yawn, and let the air pass. Lips forward, as for a kiss, and never stretched: a smile makes the opening flat, and the sound sharp and thin."
+            }
+          ]
         },
         {
           "says": "Rest your lips before they ask for it: play something low, and come back.",
@@ -2696,14 +2572,6 @@
           "find": {"notes": [67, 68, 79, 80]}
         },
         {
-          "says": "It is the only key that opens when you press it with that hand: that is why it goes up.",
-          "ask": {
-            "ask": "And if the little finger stays there when you go down to F?",
-            "say": ["The low notes come out badly", "Nothing happens", "F goes down"],
-            "why": "It leaves a hole open in the middle of the tube. As soon as G sharp ends, the finger lifts."
-          }
-        },
-        {
           "says": "One note, two names.",
           "ask": {
             "ask": "What else is G sharp called?",
@@ -2713,7 +2581,13 @@
         },
         {
           "says": "This finger is short and weak. Slow and loose: do not let it drag the others.",
-          "tune": {"music": "G4 G#4 G4 G#4 | A4:2 G#4:2 | A4:4", "bpm": 60}
+          "tune": {"music": "G4 G#4 G4 G#4 | A4:2 G#4:2 | A4:4", "bpm": 60},
+          "help": [
+            {
+              "if": "The notes after it come out badly",
+              "do": "The little finger has stayed on its key. It is the only one that opens when that hand presses it, and leaves a hole in the middle of the tube. As soon as G sharp ends, it lifts."
+            }
+          ]
         },
         {
           "says": "Listen how G sharp pulls towards A.",
@@ -2738,28 +2612,8 @@
       "title": "Where to breathe",
       "steps": [
         {
-          "says": "A phrase is said in one breath, as a sentence. Read this aloud: “Tomorrow, if it does not rain, we will go to the beach.”",
-          "ask": {
-            "ask": "Where would you breathe?",
-            "say": ["At a comma", "In the middle of a word", "After each word"],
-            "why": "Music has commas too: after a long note, or where the tune begins again."
-          }
-        },
-        {
-          "says": "Listen to this one, and lift your hand where you would take breath.",
+          "says": "A phrase is said in one breath, like a sentence, and music has commas too: after a long note, or where the tune begins again. Listen to this one, and lift your hand where you would take breath.",
           "tune": {"music": "G4 B4 D5 C5 | B4:3 r | A4 C5 B4 A4 | G4:4", "bpm": 76, "ways": ["listen"]}
-        },
-        {
-          "says": "If the long note has no rest behind it, the breath is stolen from its end, and never from the note that comes next.",
-          "ask": {
-            "ask": "Why?",
-            "say": [
-              "Because the next beat has to arrive on time",
-              "Because long notes do not matter",
-              "Because it is quicker"
-            ],
-            "why": "A long note a little shorter is not noticed. A beat that is late, always."
-          }
         },
         {
           "says": "Take in the air you need, and no more. And let it out evenly, not all at the beginning.",
@@ -2780,7 +2634,13 @@
         },
         {
           "says": "Two phrases, one breath between them. The first one is held until its last note.",
-          "tune": {"music": "B4:1.5 D5:0.5 D5:2 | B4:1.5 A4:0.5 G4:2 | A4 B4 D5:1.5 B4:0.5 | A4:4", "bpm": 66}
+          "tune": {"music": "B4:1.5 D5:0.5 D5:2 | B4:1.5 A4:0.5 G4:2 | A4 B4 D5:1.5 B4:0.5 | A4:4", "bpm": 66},
+          "help": [
+            {
+              "if": "There is no rest to breathe in",
+              "do": "The breath is stolen from the end of the long note, and never from the one that comes next. A long note a little shorter is not noticed; a beat that is late, always."
+            }
+          ]
         }
       ]
     },
@@ -2891,14 +2751,6 @@
         {"says": "The three D’s, one after another. No two are alike.", "find": {"notes": [62, 74, 86]}},
         {"says": "Again, without a light.", "find": {"notes": [86, 74, 62, 86], "hidden": true}},
         {
-          "says": "Many people play it with the fingers of the middle D.",
-          "ask": {
-            "ask": "What happens then?",
-            "say": ["It may come out, but low and dull", "It is better", "The flute is spoilt"],
-            "why": "A wrong finger is learnt as well as a right one. Look at the position the first times."
-          }
-        },
-        {
           "says": "Go up from B and C, which you already have, and let D be one more step.",
           "tune": {"music": "B5:2 C6:2 | D6:4 | D6 C6 B5:2", "bpm": 63}
         },
@@ -2913,7 +2765,13 @@
         },
         {
           "says": "Short and without fear. The air is ready before the tongue lets go.",
-          "blow": {"seconds": 1.5, "times": 3, "note": 86, "exact": true}
+          "blow": {"seconds": 1.5, "times": 3, "note": 86, "exact": true},
+          "help": [
+            {
+              "if": "It comes out low and dull",
+              "do": "Look at your fingers: perhaps they are those of the middle D. A wrong finger is learnt as well as a right one, so look at the position the first times."
+            }
+          ]
         },
         {
           "says": "A fanfare from the top of the tower. Then D alone.",
@@ -3041,14 +2899,6 @@
           "clap": {"music": "r r C5 | C5 C5 C5 | C5:2 C5 | C5:3", "meter": [3, 4], "bpm": 92}
         },
         {
-          "says": "What goes wrong: breathing in the bar line, and cutting the upbeat off from its note.",
-          "ask": {
-            "ask": "Where do you breathe, then?",
-            "say": ["Before the upbeat", "Between the upbeat and the one", "Nowhere"],
-            "why": "They are one word: in-to. Nobody breathes in the middle of a word."
-          }
-        },
-        {
           "says": "Light on the first one, and rest on the second.",
           "tune": {"music": "D5 | G5:2 D5 | B4:2 D5 | C5:2 A4 | G4:2", "key": 1, "meter": [3, 4], "bpm": 96}
         },
@@ -3059,7 +2909,13 @@
             "key": 1,
             "meter": [3, 4],
             "bpm": 84
-          }
+          },
+          "help": [
+            {
+              "if": "The upbeat sounds cut off",
+              "do": "Perhaps you breathe in the bar line. Breathe before the upbeat: it and the one are a single word, and nobody breathes in the middle of a word."
+            }
+          ]
         }
       ]
     },
@@ -3076,24 +2932,18 @@
           "find": {"notes": [81, 82, 83, 82], "hidden": true}
         },
         {
-          "says": "Before B flat you hear a chirp.",
-          "ask": {
-            "ask": "Why?",
-            "say": [
-              "The left middle finger lifts before the right index finger comes down",
-              "There is too little air",
-              "The tongue is late"
-            ],
-            "why": "One finger leaves, another arrives: at the same time, like two children on a seesaw."
-          }
-        },
-        {
           "says": "Without blowing, A, B flat, A, B flat. One single sound of keys.",
           "check": ["The two fingers move at the same time", "Neither goes far from its key"]
         },
         {
           "says": "With sound, slurred, on one breath.",
-          "tune": {"music": "A5 Bb5 A5 Bb5 | A5:2 Bb5:2 | A5:4", "key": -1, "bpm": 60}
+          "tune": {"music": "A5 Bb5 A5 Bb5 | A5:2 Bb5:2 | A5:4", "key": -1, "bpm": 60},
+          "help": [
+            {
+              "if": "I hear a chirp before B flat",
+              "do": "The left middle finger lifts before the right index finger comes down. One leaves and the other arrives at the same time, like two children on a seesaw."
+            }
+          ]
         },
         {
           "says": "Soft and round. It should not stand out among its neighbours.",
@@ -3231,14 +3081,6 @@
           "clap": {"music": "C5:2 C5:2 | C5:2 C5:2", "bpm": 100}
         },
         {
-          "says": "Nearly all of us run in the same places.",
-          "ask": {
-            "ask": "Where does one usually run?",
-            "say": ["In what is easy, and in the quavers", "In the long rests, never", "Only at the end"],
-            "why": "And one drags in what is hard. That is why a piece has the speed of its hardest bar."
-          }
-        },
-        {
           "says": "Long notes are also counted. Four beats, and the next one at its time.",
           "clap": {"music": "C5:3 C5 | C5:3 C5 | C5 C5 C5:2", "bpm": 100}
         },
@@ -3261,7 +3103,13 @@
           "tune": {
             "music": "r G4 B4 C5 | D5:4 | r G4 B4 C5 | D5:4 | r G4 B4 C5 | D5:2 B4:2 | G4:2 B4:2 | A4:4",
             "bpm": 120
-          }
+          },
+          "help": [
+            {
+              "if": "I run without noticing",
+              "do": "It happens to nearly everybody, in the easy bars and in the quavers; and in the hard ones one drags. That is why a piece has the speed of its hardest bar: begin with that one."
+            }
+          ]
         },
         {
           "says": "And the second half, which goes home. Do your feet still go at the same speed?",
@@ -3309,27 +3157,13 @@
             "key": 1,
             "bpm": 60,
             "words": ["too", "–", "too", "too", "too", "–", "too", "too", "too"]
-          }
-        },
-        {
-          "says": "What goes wrong: the second note of the slur comes too soon.",
-          "ask": {
-            "ask": "What do you do?",
-            "say": [
-              "Lean a little on the first one, and wait for the second",
-              "Play it all with the tongue",
-              "Blow the second one harder"
-            ],
-            "why": "All the quavers last the same, with tongue or without it. Record yourself, and compare."
-          }
-        },
-        {
-          "says": "The tongue in quick notes: near and light, without holding back the air. “Doo” is softer than “too”.",
-          "ask": {
-            "ask": "Which one would you choose for a lullaby?",
-            "say": ["Doo, soft", "Too, clear", "No tongue in the whole piece"],
-            "why": "The syllable gives the note its character. A dance wants “too”; a song, “doo”."
-          }
+          },
+          "help": [
+            {
+              "if": "The second note of the slur comes too soon",
+              "do": "Lean a little on the first one, and wait for the second. All the quavers last the same, with tongue or without it. Record yourself, and compare."
+            }
+          ]
         },
         {
           "says": "When nothing is written, you choose. A good rule: slur the steps, and tongue the jumps.",
@@ -3342,7 +3176,7 @@
           }
         },
         {
-          "says": "Play it three times: all slurred, all tongued, and as you like best. The third one is the good one.",
+          "says": "Play it three times: all slurred, all tongued, and as you like best. The tongue has two voices: “too”, clear, as for a dance, and “doo”, softer, as for a song.",
           "tune": {
             "music": "D5 G4:0.5 A4:0.5 B4:0.5 C5:0.5 | D5 G4 G4 | E5 C5:0.5 D5:0.5 E5:0.5 F#5:0.5 | G5 G4 G4",
             "key": 1,
@@ -3365,36 +3199,18 @@
           "find": {"parts": ["eb", "cs", "c"]}
         },
         {
-          "says": "Between them there are rollers. The finger slides over them, and does not jump.",
-          "ask": {
-            "ask": "You go from E flat to C. How does the finger go?",
-            "say": [
-              "It slides without leaving the keys",
-              "It lifts and falls on the other one",
-              "The ring finger helps it"
-            ],
-            "why": "If the finger is too dry, touch your forehead or your nose with it: old players’ trick."
-          }
-        },
-        {
-          "says": "D, C. The other fingers do not feel anything of what the little one does.",
+          "says": "Between the keys there are rollers: the finger slides over them without leaving them, and does not jump. D, C. The other fingers do not feel anything of what the little one does.",
           "find": {"notes": [62, 60, 62, 60], "hidden": true}
         },
         {
-          "says": "It does not speak at once, or it breaks into a high one.",
-          "ask": {
-            "ask": "What do you look at first?",
-            "say": [
-              "Whether the ring finger has moved when the little one stretched",
-              "Whether I have blown with enough strength",
-              "Whether the head is well pushed in"
-            ],
-            "why": "One key a hair open, and the C is gone. Come down from G, and check each finger."
-          }
-        },
-        {
           "says": "Slow, wide and warm air, lips relaxed, aimed at the bottom of the hole.",
-          "blow": {"seconds": 3, "times": 3, "note": 60, "exact": true}
+          "blow": {"seconds": 3, "times": 3, "note": 60, "exact": true},
+          "help": [
+            {
+              "if": "It does not speak, or it breaks into a high one",
+              "do": "Perhaps the ring finger has moved when the little one stretched: one key a hair open, and the C is gone. Come down from G, and check each finger."
+            }
+          ]
         },
         {
           "says": "Come down to it by steps, without the tongue. D has to be good for C to be good.",
@@ -3424,32 +3240,18 @@
           "blow": {"seconds": 5, "times": 2, "note": 71}
         },
         {
-          "says": "Now carry it down by half steps. Each note copies the one before; if it does not manage, go back one.",
+          "says": "Now carry it down by half steps. Each note copies the colour of the one before; if it does not manage, go back one. Between two neighbours the difference is small, and one can correct it. Many professionals begin their day like this.",
           "tune": {"music": "B4:2 Bb4:2 | Bb4:2 A4:2 | A4:2 G#4:2 | G#4:2 G4:2", "bpm": 56}
         },
         {
-          "says": "This way of working is nearly a hundred years old, and professional players begin their day with it.",
-          "ask": {
-            "ask": "What is it for?",
-            "say": ["For all the notes to have the same colour", "For playing faster", "For learning the fingers"],
-            "why": "Between two neighbours the difference is small, and one can hear it and correct it."
-          }
-        },
-        {
-          "says": "The low register goes hollow.",
-          "ask": {
-            "ask": "What do you try?",
-            "say": [
-              "To cover the hole a little more and aim lower",
-              "To open the lips much more",
-              "To push with the belly"
-            ],
-            "why": "With the lower lip a little forward, the jet is shorter and more precise. Change little, and listen."
-          }
-        },
-        {
           "says": "Low E, long. While it lasts, move the angle of the air a hair, until it fills with metal.",
-          "blow": {"seconds": 6, "times": 2, "note": 64, "exact": true}
+          "blow": {"seconds": 6, "times": 2, "note": 64, "exact": true},
+          "help": [
+            {
+              "if": "It goes hollow",
+              "do": "Cover the hole a little more, and aim lower. With the lower lip a little forward, the jet is shorter and more precise. Change little, and listen."
+            }
+          ]
         },
         {
           "says": "The last floor, with the same care.",
@@ -3478,20 +3280,14 @@
           "tune": {"music": "Eb4:2 C#4:2 | Eb4:2 C#4:2 | D4:4", "bpm": 56, "ways": ["listen", "play"]}
         },
         {
-          "says": "The other one, as the middle C sharp, tends to go up, and more so if you play it loud.",
-          "ask": {
-            "ask": "You hold a long high C sharp with the piano, and you hear it high. What do you do?",
-            "say": [
-              "I aim the air lower, without losing its speed",
-              "I turn the flute inwards with the hands",
-              "I stop"
-            ],
-            "why": "Turning the flute darkens the sound and moves the balance. The lips are quicker and finer."
-          }
-        },
-        {
           "says": "Match it with the C sharp below it: sing the low one inside while you play the high one.",
-          "tune": {"music": "C#5:2 C#6:2 | C#5:2 C#6:2 | D6:4", "key": 2, "bpm": 58}
+          "tune": {"music": "C#5:2 C#6:2 | C#5:2 C#6:2 | D6:4", "key": 2, "bpm": 58},
+          "help": [
+            {
+              "if": "The high one sounds too high",
+              "do": "It tends to go up, and more so if you play it loud. Aim the air lower, without losing its speed. Turning the flute with the hands darkens the sound; the lips are finer."
+            }
+          ]
         },
         {
           "says": "All of D major, falling from the top. Then the two new notes, one by one.",
@@ -3514,19 +3310,7 @@
           "picture": "lesson-wave"
         },
         {
-          "says": "What moves is the pressure of the air. Not the lips, nor the jaw, nor the flute.",
-          "ask": {
-            "ask": "Where do the waves come from?",
-            "say": [
-              "From the air, that pushes a little more and a little less",
-              "From shaking the flute with the hands",
-              "From opening and closing the lips"
-            ],
-            "why": "Belly and throat both take part, and each player finds the mixture. What is to be avoided is squeezing."
-          }
-        },
-        {
-          "says": "Without the flute, whisper “ha, ha, ha, ha” on one single breath, one for each beat. Put a hand on your belly.",
+          "says": "What moves is the pressure of the air: not the lips, nor the jaw, nor the flute. Without it, whisper “ha, ha, ha, ha” on one single breath, one for each beat, with a hand on your belly.",
           "clap": {"music": "C5 C5 C5 C5 | C5 C5 C5 C5", "bpm": 60}
         },
         {
@@ -3535,7 +3319,13 @@
         },
         {
           "says": "Two waves in each beat. They should be alike and unhurried, as if somebody pushed a swing.",
-          "tune": {"music": "G4:4 | A4:4 | B4:4", "bpm": 60, "words": ["1 2", "1 2", "1 2"], "ways": ["play"]}
+          "tune": {"music": "G4:4 | A4:4 | B4:4", "bpm": 60, "words": ["1 2", "1 2", "1 2"], "ways": ["play"]},
+          "help": [
+            {
+              "if": "It trembles like a goat",
+              "do": "That quick and narrow tremor comes from a throat that squeezes. Go back to slow, wide waves, with the throat open: the remedy is always slowness."
+            }
+          ]
         },
         {
           "says": "Then three, and then four. Only go on when the ones before come out even; this takes weeks, not days.",
@@ -3546,18 +3336,6 @@
             {"says": "Four"},
             {"says": "A little faster, without counting"}
           ]
-        },
-        {
-          "says": "It trembles like a goat.",
-          "ask": {
-            "ask": "What do you do?",
-            "say": [
-              "Go back to slow, wide waves, with the throat open",
-              "Go on, it will calm down",
-              "Hold the flute harder"
-            ],
-            "why": "The quick and narrow tremor comes from a throat that squeezes. The remedy is always slowness."
-          }
         },
         {
           "says": "Check that nothing else moves.",
@@ -3583,19 +3361,7 @@
           "tune": {"music": "D4 G4 F#4 G4 | A4 E4 A4:2 | G4 F#4 E4 F#4 | G4:4", "key": 1, "bpm": 72}
         },
         {
-          "says": "Say aloud: “I am going to the SEA today”. The voice goes towards one word, and then rests.",
-          "ask": {
-            "ask": "Where does a phrase usually go?",
-            "say": [
-              "Towards one note, that is its summit",
-              "Towards the first note",
-              "Nowhere: all the notes weigh the same"
-            ],
-            "why": "It is often the highest one, or a long one, or the one that clashes with the harmony."
-          }
-        },
-        {
-          "says": "Look for it.",
+          "says": "Say aloud: “I am going to the SEA today”. The voice goes towards one word, and then rests. A phrase does the same: its summit is often the highest note, or a long one. Look for it.",
           "ask": {
             "ask": "Which note does this phrase go towards?",
             "say": ["The highest one, in the second bar", "The first one of all", "The last one"],
@@ -3610,16 +3376,14 @@
           "tune": {"music": "G4 A4 B4 C5 | E5:2 D5 B4 | C5 A4 G4:2", "bpm": 69}
         },
         {
-          "says": "The end of a phrase also weighs.",
-          "ask": {
-            "ask": "How do you leave the last note?",
-            "say": ["Little by little, without letting it go down in pitch", "All at once", "Louder than the others"],
-            "why": "As the sound gets smaller, bring the lips a little forward: that way it does not sink."
-          }
-        },
-        {
           "says": "A long note that is born from nothing, grows and goes away. Slowly, and with the pitch still.",
-          "blow": {"seconds": 8, "times": 3, "note": 69}
+          "blow": {"seconds": 8, "times": 3, "note": 69},
+          "help": [
+            {
+              "if": "At the end it goes down in pitch",
+              "do": "As the sound gets smaller, bring the lips a little forward: that way it does not sink. The end of a phrase is left little by little, and not dropped."
+            }
+          ]
         },
         {
           "says": "Sing first the phrase of the beginning, and then play it as you have sung it. Now it does say something.",
@@ -3652,21 +3416,19 @@
           }
         },
         {
-          "says": "What goes wrong, nearly always.",
-          "ask": {
-            "ask": "How does a badly played triplet sound?",
-            "say": ["Two quick ones and a long one", "Three alike", "Like two quavers"],
-            "why": "The three have to be twins. Say “pi-a-no” on each beat, without leaning on any syllable."
-          }
-        },
-        {
           "says": "On one note, with the tongue. Think of the step, and not of each note.",
           "tune": {
             "music": "B4:0.5 B4:0.5 B4:0.5 B4:1.5 | A4:0.5 A4:0.5 A4:0.5 A4:1.5 | G4:3",
             "meter": [6, 8],
             "bpm": 96,
             "words": ["1", "2", "3", "1", "1", "2", "3", "1", "1"]
-          }
+          },
+          "help": [
+            {
+              "if": "I get two quick ones and a long one",
+              "do": "It is what goes wrong nearly always. The three have to be twins, all alike. Say “pi-a-no” on each beat, without leaning on any syllable."
+            }
+          ]
         },
         {
           "says": "Listen with your hand on the beat.",
@@ -3716,32 +3478,18 @@
           "blow": {"seconds": 1.5, "times": 2, "note": 86, "exact": true}
         },
         {
-          "says": "They are called harmonics.",
-          "ask": {
-            "ask": "Why do they help with the third octave?",
-            "say": [
-              "Its notes are harmonics, and the lips learn where each one is",
-              "They make the fingers faster",
-              "They warm the flute"
-            ],
-            "why": "The fingers up there only open the way. It is the lips that aim."
-          }
-        },
-        {
-          "says": "The same D, in two ways: first as a harmonic, and then with its own fingers. Match their sound.",
+          "says": "They are called harmonics, and the notes of the third octave are those: up there the fingers only open the way, and it is the lips that aim. The same D in two ways: first as a harmonic, and then with its own fingers. Match their sound.",
           "find": {"notes": [62, 86]}
         },
         {
-          "says": "Do you feel your lips tired?",
-          "ask": {
-            "ask": "How long does one practise this?",
-            "say": ["Three or four minutes, and something low after it", "An hour", "Until it hurts"],
-            "why": "Lips are muscles: they grow when they rest."
-          }
-        },
-        {
           "says": "A bugle has no keys: it plays only with harmonics. Like it, with the real fingers now.",
-          "tune": {"music": "D5 D5:0.5 D5:0.5 A5 A5 | D6:2 A5:2 | D6 A5 D5 A5 | D5:4", "key": 2, "bpm": 92}
+          "tune": {"music": "D5 D5:0.5 D5:0.5 A5 A5 | D6:2 A5:2 | D6 A5 D5 A5 | D5:4", "key": 2, "bpm": 92},
+          "help": [
+            {
+              "if": "My lips are tired",
+              "do": "Stop here. This is practised three or four minutes, and something low after it. Lips are muscles: they grow when they rest."
+            }
+          ]
         }
       ]
     },
@@ -3759,24 +3507,18 @@
           "find": {"notes": [86, 87, 88, 87], "hidden": true}
         },
         {
-          "says": "High E breaks more than its neighbours, and it is not your fault: on many flutes a key is missing to help it.",
-          "ask": {
-            "ask": "It cracks when you slur it from A. What do you try?",
-            "say": [
-              "To lift the right little finger for E",
-              "To press the flute into the chin",
-              "To play it with a hard tongue, always"
-            ],
-            "why": "Without that finger it is safer, though a little higher. Try it on yours: each flute is different."
-          }
-        },
-        {
           "says": "Prepare it in silence: fingers, lips, air. Then the tongue only opens the door.",
           "blow": {"seconds": 1.5, "times": 4, "note": 88, "exact": true}
         },
         {
           "says": "Come up from a note that you have, and go back to it. The jump is small, and the lips learn it.",
-          "tune": {"music": "D6:2 Eb6:2 | D6:2 E6:2 | D6 E6 D6:2", "bpm": 58}
+          "tune": {"music": "D6:2 Eb6:2 | D6:2 E6:2 | D6 E6 D6:2", "bpm": 58},
+          "help": [
+            {
+              "if": "High E cracks",
+              "do": "It is not your fault: on many flutes a key is missing to help it. Try to lift the right little finger. It is safer, though a little higher; each flute is different."
+            }
+          ]
         },
         {
           "says": "Elise, one floor higher. Lightly: it is a tune for a whisper. Then the two notes.",
@@ -3814,14 +3556,6 @@
           ]
         },
         {
-          "says": "Loud, everything up there comes out. The hard thing is quiet.",
-          "ask": {
-            "ask": "How do you make a high note quieter without losing it?",
-            "say": ["A smaller opening, and the same speed of air", "Slower air", "Fewer fingers"],
-            "why": "If the air slows down, the note falls. Less air, but just as fast."
-          }
-        },
-        {
           "says": "What has to be learnt is the change, and not the note. Slowly, slurred, by pairs.",
           "tune": {"music": "E6:2 F6:2 | F6:2 G6:2 | G6 F6 E6:2", "bpm": 56}
         },
@@ -3831,7 +3565,13 @@
             "music": "G6:0.5 E6:0.5 D6:0.5 C6:0.5 D6:0.5 E6:0.5 | G6:0.5 E6:0.5 D6:0.5 C6:0.5 D6:0.25 E6:0.25 D6:0.25 E6:0.25 | G6:0.5 E6:0.5 G6:0.5 A5:0.5 E6:0.5 A5:0.5 | G5:1.5 G5:1.5",
             "meter": [6, 8],
             "bpm": 76
-          }
+          },
+          "help": [
+            {
+              "if": "They only come out loud",
+              "do": "Quiet is the hard thing up there. Make the opening smaller, and keep the speed of the air: if it slows down, the note falls. Less air, but just as fast."
+            }
+          ]
         }
       ],
       "notes": [89, 91]
@@ -3854,27 +3594,17 @@
         },
         {
           "says": "A long A. Begin comfortably, grow, and come back. If you have a tuner, let it look at you.",
-          "blow": {"seconds": 8, "times": 3, "note": 69}
-        },
-        {
-          "says": "Soft is not weak. It is the same air, through a smaller window.",
-          "ask": {
-            "ask": "What must not change when you play softly?",
-            "say": ["The speed of the air", "The size of the opening", "The amount of air"],
-            "why": "Less air, but just as alive. If it goes to sleep, so does the note."
-          }
+          "blow": {"seconds": 8, "times": 3, "note": 69},
+          "help": [
+            {
+              "if": "When it is soft, it goes out",
+              "do": "Soft is not weak. It is less air through a smaller window, and just as fast. If it goes to sleep, so does the note."
+            }
+          ]
         },
         {
           "says": "The echo: the first time loud, the second time from the other end of the hall. Same speed, same pitch.",
           "tune": {"music": "G4 B4 D5:2 | G4 B4 D5:2 | C5 A4 G4:2 | C5 A4 G4:2", "key": 1, "bpm": 84}
-        },
-        {
-          "says": "Marks are relative: a forte for flute alone is not the forte of an opera.",
-          "ask": {
-            "ask": "The orchestra has the tune, and you have long notes. How do you play?",
-            "say": ["Softer, listening to the tune", "As loud as I can", "As always"],
-            "why": "The first rule of playing together: if you do not hear the one with the tune, you are too loud."
-          }
         },
         {
           "says": "Mozart by night: the first call, loud; the answer, soft. Without a change of speed.",
@@ -3882,7 +3612,13 @@
             "music": "G4 r:0.5 D4:0.5 G4 r:0.5 D4:0.5 | G4:0.5 D4:0.5 G4:0.5 B4:0.5 D5 r | C5 r:0.5 A4:0.5 C5 r:0.5 A4:0.5 | C5:0.5 A4:0.5 F#4:0.5 A4:0.5 D4 r",
             "key": 1,
             "bpm": 112
-          }
+          },
+          "help": [
+            {
+              "if": "How loud do I play with others?",
+              "do": "If you do not hear the one who has the tune, you are too loud. It is the first rule of playing together."
+            }
+          ]
         }
       ]
     },
@@ -3903,19 +3639,13 @@
         },
         {
           "says": "Short, long, short: the long one begins between two beats and jumps over the next one. That is a syncopation.",
-          "clap": {"music": "C5:0.5 C5 C5:0.5 C5 C5 | C5:0.5 C5 C5:0.5 C5:2", "bpm": 84}
-        },
-        {
-          "says": "What goes wrong: moving the foot to the syncopation.",
-          "ask": {
-            "ask": "How do you notice that you have lost the beat?",
-            "say": [
-              "The next note on the beat does not agree with my foot",
-              "I run out of air",
-              "The notes sound false"
-            ],
-            "why": "Go back to a slower speed, and say the beats aloud while you tap."
-          }
+          "clap": {"music": "C5:0.5 C5 C5:0.5 C5 C5 | C5:0.5 C5 C5:0.5 C5:2", "bpm": 84},
+          "help": [
+            {
+              "if": "I do not know whether I have lost the beat",
+              "do": "Look at the next note that falls on the beat: does it agree with your foot? If not, the foot has moved to the syncopation. Go slower, and say the beats aloud while you tap."
+            }
+          ]
         },
         {
           "says": "Listen.",
@@ -3972,7 +3702,13 @@
         },
         {
           "says": "The baroque trill is a cousin of it: it begins on the note above, leans there a moment, and then beats.",
-          "tune": {"music": "C5 B4:0.5 C5:0.5 B4:0.5 C5:0.5 B4 | A4:4", "key": 1, "bpm": 60}
+          "tune": {"music": "C5 B4:0.5 C5:0.5 B4:0.5 C5:0.5 B4 | A4:4", "key": 1, "bpm": 60},
+          "help": [
+            {
+              "if": "The trill does not fit",
+              "do": "It is not a race: only the beats that go in without hurry, though they are few. Three calm ones have more grace than nine nervous ones."
+            }
+          ]
         },
         {
           "says": "In what order?",
@@ -3983,14 +3719,6 @@
             {"says": "Stop on the written note"},
             {"says": "Fall on the last one"}
           ]
-        },
-        {
-          "says": "It is not a race.",
-          "ask": {
-            "ask": "How many beats does a trill need?",
-            "say": ["The ones that fit without hurry, though they are few", "As many as possible", "Always eight"],
-            "why": "Three calm ones have more grace than nine nervous ones. In a slow movement it may even begin slowly."
-          }
         },
         {
           "says": "A little end of a sonata, with all its leaning written out. Sigh in each one, and end without pushing.",
@@ -4015,36 +3743,18 @@
           "find": {"notes": [69, 81, 93, 81, 93], "hidden": true}
         },
         {
-          "says": "One goes up there well only if one goes up rested.",
-          "ask": {
-            "ask": "When do you practise the highest notes?",
-            "say": [
-              "After warming up, and for a few minutes",
-              "The first thing, cold",
-              "At the end, when the lips are already tired"
-            ],
-            "why": "And after it, something low and long, so that the lips let go."
-          }
-        },
-        {
-          "says": "Say the note inside before playing it. Then a small opening, and the air already moving when the tongue lets go.",
+          "says": "These notes are for when you are warm, for a few minutes, and with something low after them. Say the note inside before playing it. Then a small opening, and the air already moving when the tongue lets go.",
           "blow": {"seconds": 1.5, "times": 3, "note": 93, "exact": true}
         },
         {
           "says": "From G to A nearly everything changes. Without blowing first, and then slurred.",
-          "tune": {"music": "G6:2 A6:2 | G6:2 A6:2 | A6 G6 E6:2", "bpm": 54}
-        },
-        {
-          "says": "It comes out, but it shrieks.",
-          "ask": {
-            "ask": "What do you look for?",
-            "say": [
-              "Less air, the lips further forward, and the throat open",
-              "More pressure on the chin",
-              "Getting used to it"
-            ],
-            "why": "Think that the sound is born in the middle of the room, and not in the flute."
-          }
+          "tune": {"music": "G6:2 A6:2 | G6:2 A6:2 | A6 G6 E6:2", "bpm": 54},
+          "help": [
+            {
+              "if": "It comes out, but it shrieks",
+              "do": "Less air, the lips further forward, and the throat open. Think that the sound is born in the middle of the room, and not in the flute."
+            }
+          ]
         },
         {
           "says": "The chord of A minor, up to the ceiling and back. Let the top be the calmest place.",
@@ -4058,32 +3768,8 @@
       "title": "Alone, with everybody looking",
       "steps": [
         {
-          "says": "Your heart runs, your hands sweat and your mouth goes dry. It happens to those who play well too.",
-          "ask": {
-            "ask": "What are nerves for?",
-            "say": [
-              "To get the body ready for something important",
-              "To warn me that I am no good at this",
-              "For nothing"
-            ],
-            "why": "They do not go away by fighting them. One learns to play with them beside."
-          }
-        },
-        {
-          "says": "The first thing they steal is the air. Let it all out slowly, and wait for it to come back by itself.",
+          "says": "Your heart runs, and your mouth goes dry. It happens to those who play well too: the body gets ready for something important. The first thing nerves steal is the air. Let it all out slowly, and wait for it to come back by itself.",
           "blow": {"seconds": 8, "times": 3, "air": true}
-        },
-        {
-          "says": "Playing alone, the silences are also yours.",
-          "ask": {
-            "ask": "In a rest, without an accompaniment, what do you do?",
-            "say": [
-              "I keep counting, and listen to the hall",
-              "I skip it, so that nobody gets bored",
-              "I look at the public"
-            ],
-            "why": "A silence with a beat inside holds the attention more than many notes."
-          }
         },
         {
           "says": "Rehearse the concert, and not only the piece.",
@@ -4105,21 +3791,23 @@
           ]
         },
         {
-          "says": "While you play, think of what comes next, and never of what has just gone wrong.",
-          "ask": {
-            "ask": "A slip in bar 10. Where is your head in bar 11?",
-            "say": ["In bar 12", "In bar 10", "In the faces of the public"],
-            "why": "The second slip usually comes from thinking of the first one."
-          }
-        },
-        {
           "says": "Four bars for you alone. Imagine the hall, breathe, and give yourself all the time you need.",
           "tune": {
             "music": "D5:3 A4 | F4:2 D4:2 | r D5 C#5 E5 | D5:4",
             "key": -1,
             "bpm": 60,
             "ways": ["listen", "play"]
-          }
+          },
+          "help": [
+            {
+              "if": "What do I do in a rest?",
+              "do": "Keep counting, and listen to the hall. The silences are also yours: one with a beat inside holds the attention more than many notes."
+            },
+            {
+              "if": "A note has gone wrong",
+              "do": "Leave it behind, and think of the next bar. The second slip usually comes from thinking of the first one."
+            }
+          ]
         }
       ]
     },
@@ -4155,23 +3843,13 @@
         },
         {
           "says": "From C to D eight fingers would move. The flute has a short cut: hold C, and trill with the first trill key.",
-          "find": {"parts": ["l1", "eb", "t1"]}
-        },
-        {
-          "says": "That finger is the right middle one, or the index, as it suits you. The rest of the C does not move.",
-          "ask": {
-            "ask": "Are those fingers good for playing a long D?",
-            "say": ["No, only for the trill", "Yes, it is better than the usual one"],
-            "why": "In a trill nobody hears a small fault in the tuning; in a long note, everybody does."
-          }
-        },
-        {
-          "says": "A trill in a quick movement has to be over on time. Count the beats of the finger.",
-          "ask": {
-            "ask": "It makes you late. What do you do?",
-            "say": ["Fewer beats, and the next note on time", "Slow everything down there", "Beat harder"],
-            "why": "First play the passage without the trill. Then add one beat, and then two."
-          }
+          "find": {"parts": ["l1", "eb", "t1"]},
+          "help": [
+            {
+              "if": "Can I play a long D like this?",
+              "do": "No, it is only for the trill. In a trill nobody hears a small fault in the tuning; in a long note, everybody does."
+            }
+          ]
         },
         {
           "says": "A cadence, with its trill measured and its two little notes at the end. Always with the beat.",
@@ -4179,7 +3857,13 @@
             "music": "D5 B4 G4 B4 | A4:0.25 B4:0.25 A4:0.25 B4:0.25 A4:0.25 B4:0.25 A4:0.25 B4:0.25 A4:0.25 B4:0.25 A4:0.25 B4:0.25 G4:0.5 A4:0.5 | G4:4",
             "key": 1,
             "bpm": 60
-          }
+          },
+          "help": [
+            {
+              "if": "The trill makes me late",
+              "do": "Fewer beats of the finger, and the next note on time. First play the passage without the trill. Then add one beat, and then two."
+            }
+          ]
         }
       ]
     },
@@ -4212,20 +3896,14 @@
           "tune": {"music": "G6:2 F#6:2 | G6:2 F#6:2 | E6 F#6 G6:2", "key": 1, "bpm": 56}
         },
         {
-          "says": "In a quick passage it is the change that fails.",
-          "ask": {
-            "ask": "How do you practise E, F sharp, G?",
-            "say": [
-              "By pairs, and then with long and short in turns",
-              "Always at the final speed",
-              "Only from below, with the whole scale"
-            ],
-            "why": "Changing the rhythm changes which finger has to hurry. After both ways, the even one is easy."
-          }
-        },
-        {
           "says": "The joy, now in the highest seat of the theatre. Then, the new note alone.",
-          "tune": {"music": "F#6 F#6 G6 A6 | A6 G6 F#6 E6 | D6 D6 E6 F#6 | F#6:1.5 E6:0.5 E6:2", "key": 2, "bpm": 80}
+          "tune": {"music": "F#6 F#6 G6 A6 | A6 G6 F#6 E6 | D6 D6 E6 F#6 | F#6:1.5 E6:0.5 E6:2", "key": 2, "bpm": 80},
+          "help": [
+            {
+              "if": "The change does not come out fast",
+              "do": "Take E, F sharp, G by pairs, and then with long and short in turns, both ways. That changes which finger has to hurry, and afterwards the even one is easy."
+            }
+          ]
         }
       ],
       "notes": [90]
@@ -4247,26 +3925,6 @@
           "tune": {"music": "D5 C5 A4 B4 | F#4:2 G4:2", "key": 1, "bpm": 72}
         },
         {
-          "says": "How is each one to be told apart?",
-          "ask": {
-            "ask": "What do you do for both to be heard?",
-            "say": [
-              "I give each one its own colour and its own weight",
-              "I play the low ones faster",
-              "I leave out some notes"
-            ],
-            "why": "The bass, a little longer and darker; the melody, lighter and clearer. Imagine two instruments."
-          }
-        },
-        {
-          "says": "One long note of the bass goes on sounding in the memory of whoever listens. That is why one waits on it a little.",
-          "ask": {
-            "ask": "Can you stretch the time there?",
-            "say": ["Yes, a little, if the beat is still felt", "No, never", "Yes, as much as I like"],
-            "why": "A bass note that rests orders everything that comes after it."
-          }
-        },
-        {
           "says": "To study it: the bass alone, the tune alone, and then both, as if two friends were talking.",
           "check": [
             "I can sing the bass without looking",
@@ -4276,7 +3934,17 @@
         },
         {
           "says": "Now the two at once. One breath for each idea, and not where the air runs out.",
-          "tune": {"music": "D4 D5 E4 C5 | F#4 A4 G4 B4 | D4 F#4 G4:2", "key": 1, "bpm": 69, "ways": ["play"]}
+          "tune": {"music": "D4 D5 E4 C5 | F#4 A4 G4 B4 | D4 F#4 G4:2", "key": 1, "bpm": 69, "ways": ["play"]},
+          "help": [
+            {
+              "if": "I hear only one voice",
+              "do": "Give each one its own colour and its own weight: the bass, a little longer and darker; the melody, lighter and clearer. Imagine two instruments."
+            },
+            {
+              "if": "May I stretch the time?",
+              "do": "A little, on the long notes of the bass, if the beat is still felt. A bass note that rests orders everything that comes after it."
+            }
+          ]
         }
       ]
     },
@@ -4293,18 +3961,6 @@
           "find": {"notes": [91, 92, 93, 92, 91], "hidden": true}
         },
         {
-          "says": "It is a note that tends to be high in all the flutes.",
-          "ask": {
-            "ask": "You play it with others. What do you listen to?",
-            "say": [
-              "Whether it fits with the bass, and I lower the air if it does not",
-              "Only myself",
-              "The metronome"
-            ],
-            "why": "As the third of an E major chord, moreover, the ear wants it a little lower still."
-          }
-        },
-        {
           "says": "Without the thumb and the index finger, the flute depends on its three points. Check them before going up.",
           "check": [
             "The base of the index finger holds, though the finger is up",
@@ -4318,7 +3974,13 @@
         },
         {
           "says": "Slowly, two by two. When the hand does it without asking you, three.",
-          "tune": {"music": "G#6:2 A6:2 | A6:2 G#6:2 | F#6 G#6 A6:2", "key": 3, "bpm": 54}
+          "tune": {"music": "G#6:2 A6:2 | A6:2 G#6:2 | F#6 G#6 A6:2", "key": 3, "bpm": 54},
+          "help": [
+            {
+              "if": "With others it sounds high",
+              "do": "It tends to be high in all the flutes. Listen whether it fits with the bass, and lower the air if it does not. In an E major chord the ear wants it a little lower still."
+            }
+          ]
         },
         {
           "says": "All of A major, coming down like bells. Then the new note alone.",
@@ -4353,20 +4015,14 @@
           "find": {"notes": [93, 94, 95, 94, 93], "hidden": true}
         },
         {
-          "says": "Not every day is a day for these notes.",
-          "ask": {
-            "ask": "Your lips are swollen, or tired. What do you do?",
-            "say": [
-              "Leave the high ones, and work on the fingers without blowing",
-              "Insist until they come",
-              "Press the flute harder"
-            ],
-            "why": "Fingers can be studied in silence. Lips, only when they are fresh."
-          }
-        },
-        {
           "says": "Hold it with little: a thread of air, very fast, with the lips far forward.",
-          "blow": {"seconds": 1, "times": 3, "note": 94, "exact": true}
+          "blow": {"seconds": 1, "times": 3, "note": 94, "exact": true},
+          "help": [
+            {
+              "if": "My lips are tired, or swollen",
+              "do": "Then it is not a day for these notes. Leave them, and work on the fingers without blowing: they can be studied in silence."
+            }
+          ]
         },
         {
           "says": "By half steps, with a rest between them, so that the lips do not get used to squeezing.",
@@ -4384,36 +4040,18 @@
       "title": "High, and also softly",
       "steps": [
         {
-          "says": "Anybody plays high and loud. Singing softly up there is what sets a flute player apart.",
-          "ask": {
-            "ask": "What does a soft high note need?",
-            "say": [
-              "Little air, fast, through a tiny opening",
-              "Little air, slow",
-              "A lot of air, and far from the hole"
-            ],
-            "why": "If the speed is missing, the note falls to the octave below or goes flat."
-          }
-        },
-        {
-          "says": "Begin in the middle, where it is easy: a D that gets thinner until it is a thread, without breaking.",
+          "says": "Up there one plays softly with little air, but fast, through a tiny opening. Begin in the middle, where it is easy: a D that gets thinner until it is a thread, without breaking.",
           "blow": {"seconds": 8, "times": 3, "note": 74}
         },
         {
-          "says": "What sinks at the end is the pitch.",
-          "ask": {
-            "ask": "How do you hold it up?",
-            "say": [
-              "With the lips and the jaw forward, little by little",
-              "Turning the flute with the hands",
-              "Cutting it before it goes down"
-            ],
-            "why": "The jet goes up as the air gets less. It is learnt with a tuner, and then without it."
-          }
-        },
-        {
           "says": "Go up two by two, each pair softer than the one before.",
-          "tune": {"music": "D5:2 G5:2 | G5:2 B5:2 | B5:2 D6:2 | D6:4", "key": 1, "bpm": 58}
+          "tune": {"music": "D5:2 G5:2 | G5:2 B5:2 | B5:2 D6:2 | D6:4", "key": 1, "bpm": 58},
+          "help": [
+            {
+              "if": "At the end it goes flat",
+              "do": "The jet goes up as the air gets less: lips and jaw forward, little by little. It is learnt with a tuner, and then without it."
+            }
+          ]
         },
         {
           "says": "The tongue too becomes a feather: “doo”, or even “poo” with the lips alone.",
@@ -4446,31 +4084,7 @@
           "picture": "lesson-wave"
         },
         {
-          "says": "Two things can be changed.",
-          "ask": {
-            "ask": "Which two?",
-            "say": [
-              "How fast the waves go, and how deep they are",
-              "The colour of the flute and the fingers",
-              "The key and the tempo"
-            ],
-            "why": "Narrow and quick for tension; wide and slow for calm. And nothing, for what is naked."
-          }
-        },
-        {
-          "says": "The usual fault, also in very good players: vibrato on each long note, in the same way, like a machine.",
-          "ask": {
-            "ask": "Where does it help most?",
-            "say": [
-              "Where the phrase is going, and in what clashes",
-              "In the quick notes",
-              "In the last note of all the phrases"
-            ],
-            "why": "Vibrato lights up what is already important. It cannot make important what is not."
-          }
-        },
-        {
-          "says": "A note in three parts: straight, with waves that grow, and straight again. Without the breath noticing.",
+          "says": "Two things can be changed: how fast the waves go, and how deep they are. Narrow and quick for tension; wide and slow for calm. A note in three parts: straight, with waves that grow, and straight again.",
           "blow": {"seconds": 10, "times": 3, "note": 74}
         },
         {
@@ -4478,20 +4092,18 @@
           "tune": {"music": "G5:2 F#5:2 | E5:2 D5:2 | C5:2 B4:2 | A4:4", "key": 1, "bpm": 56, "ways": ["play"]}
         },
         {
-          "says": "In baroque music it was an ornament, for certain notes, and the sound underneath was straight.",
-          "ask": {
-            "ask": "So, in a sonata by Handel…",
-            "say": ["Little, and to say something", "None at all is allowed", "As much as in Fauré"],
-            "why": "There are many tastes, and yours counts. What matters is that it is a choice, and not a habit."
-          }
-        },
-        {
-          "says": "Twice: the first time without any vibrato. The second one, only in two notes, the ones you choose.",
+          "says": "In baroque music the vibrato was an ornament for certain notes, and the sound underneath was straight. Play this twice: the first time without any; the second one, only in two notes, the ones you choose.",
           "tune": {
             "music": "B4:1.5 D5:0.5 D5:2 | B4:1.5 A4:0.5 G4:2 | A4 B4 D5 B4 | A4:4",
             "bpm": 56,
             "ways": ["listen", "play"]
-          }
+          },
+          "help": [
+            {
+              "if": "Where do I put it?",
+              "do": "Where the phrase is going, and in what clashes. On every long note, and always the same, it sounds like a machine: it lights up what is already important."
+            }
+          ]
         }
       ]
     },
@@ -4529,38 +4141,26 @@
             "music": "G4:0.5 r:0.5 G4:0.5 r:0.5 A4:0.5 r:0.5 A4:0.5 r:0.5 | B4:0.5 r:0.5 B4:0.5 r:0.5 A4:0.5 r:0.5 A4:0.5 r:0.5 | G4:2 r:2",
             "bpm": 66,
             "words": ["too", "too", "too", "too", "too", "too", "too", "too", "too"]
-          }
-        },
-        {
-          "says": "When going faster, the push of each note disappears.",
-          "ask": {
-            "ask": "And what stays?",
-            "say": [
-              "A long, steady breath, and a light tongue on it",
-              "A stronger tongue",
-              "Nothing: it cannot be done fast"
-            ],
-            "why": "As if you played one long note, and somebody passed a finger through it."
-          }
-        },
-        {
-          "says": "At another height the same shortness sounds different.",
-          "ask": {
-            "ask": "Where does it need more care?",
-            "say": [
-              "Below: low notes take longer to speak",
-              "Above: high notes do not ring",
-              "It is the same everywhere"
-            ],
-            "why": "In the low ones, a little more length and a softer tongue. In the high ones, less of everything."
-          }
+          },
+          "help": [
+            {
+              "if": "When I go faster, the push disappears",
+              "do": "It has to. What stays is a long, steady breath, and a light tongue on it, as if somebody passed a finger through one long note."
+            }
+          ]
         },
         {
           "says": "On tiptoe through the hall. Short, round, and with no hurry between them.",
           "tune": {
             "music": "C5:0.5 r:0.5 G4:0.5 r:0.5 E4:0.5 r:0.5 G4:0.5 r:0.5 | C5:0.5 D5:0.5 E5:0.5 F5:0.5 G5:0.5 r:0.5 E5:0.5 r:0.5 | D5:0.5 r:0.5 G4:0.5 r:0.5 B4:0.5 r:0.5 D5:0.5 r:0.5 | C5 r:3",
             "bpm": 92
-          }
+          },
+          "help": [
+            {
+              "if": "The low ones do not speak in time",
+              "do": "They take longer to begin. Give them a little more length, and a softer tongue. In the high ones, less of everything."
+            }
+          ]
         }
       ]
     },
@@ -4569,15 +4169,7 @@
       "title": "Colours in the same note",
       "steps": [
         {
-          "says": "French music does not ask for louder or softer: it asks for another light. The same G can be velvet or glass.",
-          "ask": {
-            "ask": "What changes, then?",
-            "say": ["The colour, and not the volume", "The pitch", "The length"],
-            "why": "In the colour there are more or fewer harmonics: those of the lesson of the bugle."
-          }
-        },
-        {
-          "says": "Velvet: the mouth round inside, as if you said “oh”, and an open, unhurried jet.",
+          "says": "French music does not ask only for louder or softer: it asks for another light, and the same G can be velvet or glass. Velvet: the mouth round inside, as if you said “oh”, and an open, unhurried jet.",
           "blow": {"seconds": 5, "times": 2, "note": 67}
         },
         {
@@ -4597,16 +4189,14 @@
           "blow": {"seconds": 10, "times": 2, "note": 64}
         },
         {
-          "says": "A phrase that is repeated is a question: what do I say the second time?",
-          "ask": {
-            "ask": "What do you try?",
-            "say": ["Another colour, without getting louder", "The same, just in case", "Leaving it out"],
-            "why": "Think of a word for each time: warm, distant, golden. The lips understand words better than instructions."
-          }
-        },
-        {
           "says": "By whole steps, without a home: that is how the mist sounds. The first time, velvet; the second, metal.",
-          "tune": {"music": "C5:1.5 Bb4:0.5 G#4 F#4 | E4 F#4 G#4:2 | C5:1.5 Bb4:0.5 G#4 F#4 | E4:4", "bpm": 60}
+          "tune": {"music": "C5:1.5 Bb4:0.5 G#4 F#4 | E4 F#4 G#4:2 | C5:1.5 Bb4:0.5 G#4 F#4 | E4:4", "bpm": 60},
+          "help": [
+            {
+              "if": "The colour does not change",
+              "do": "Think of a word for each time: warm, distant, golden. The lips understand words better than instructions."
+            }
+          ]
         }
       ]
     },
@@ -4615,15 +4205,7 @@
       "title": "Too, koo",
       "steps": [
         {
-          "says": "When one tongue does not arrive in time, it shares the work: the tip says “too”, and the back says “koo”.",
-          "ask": {
-            "ask": "When do you need it?",
-            "say": ["When the single tongue goes stiff at that speed", "Always", "In slow music"],
-            "why": "It does not replace the single one, which has to go on improving."
-          }
-        },
-        {
-          "says": "First without the flute, whispering, on one breath. Listen whether the two weigh the same.",
+          "says": "When one tongue does not arrive in time, it shares the work: the tip says “too”, and the back says “koo”. First without the flute, whispering, on one breath. Listen whether the two weigh the same.",
           "clap": {"music": "C5 C5 C5 C5 | C5:0.5 C5:0.5 C5:0.5 C5:0.5 C5:2", "bpm": 72}
         },
         {
@@ -4632,19 +4214,13 @@
             "music": "G4 G4 G4 G4 | A4 A4 A4 A4 | B4:4",
             "bpm": 76,
             "words": ["koo", "koo", "koo", "koo", "koo", "koo", "koo", "koo", "koo"]
-          }
-        },
-        {
-          "says": "It is ugly, and it has to be.",
-          "ask": {
-            "ask": "Why is “koo” practised alone?",
-            "say": [
-              "So that afterwards the two come out alike",
-              "To rest the lips",
-              "Because it is the more beautiful one"
-            ],
-            "why": "Two minutes a day for a month do more than an hour on Sunday."
-          }
+          },
+          "help": [
+            {
+              "if": "“Koo” sounds ugly",
+              "do": "It has to, at first. It works alone so that afterwards the two come out alike. Two minutes a day for a month do more than an hour on Sunday."
+            }
+          ]
         },
         {
           "says": "Now joined, slower than you could with a single tongue. It is on purpose.",
@@ -4663,21 +4239,19 @@
           }
         },
         {
-          "says": "When the notes change, what fails is usually not the tongue.",
-          "ask": {
-            "ask": "What is it?",
-            "say": ["That fingers and tongue do not arrive together", "The breath", "The microphone"],
-            "why": "Play the passage slurred until the fingers are even. Then put the tongue on it."
-          }
-        },
-        {
           "says": "A gallop, and you surely know the horse. Slowly today; in a few weeks it will fly.",
           "tune": {
             "music": "D4:0.25 D4:0.25 | D4:0.5 D4:0.25 D4:0.25 D4:0.5 D4:0.25 D4:0.25 | G4:0.5 A4:0.5 B4:0.5 D4:0.25 D4:0.25 | D4:0.5 D4:0.25 D4:0.25 G4:0.5 B4:0.25 B4:0.25 | A4:0.5 F#4:0.5 D4:0.5",
             "key": 1,
             "meter": [2, 4],
             "bpm": 72
-          }
+          },
+          "help": [
+            {
+              "if": "When the notes change, it falls apart",
+              "do": "It is usually not the tongue: fingers and tongue do not arrive together. Play the passage slurred until the fingers are even, and then put the tongue on it."
+            }
+          ]
         }
       ]
     },
@@ -4694,15 +4268,7 @@
           "find": {"notes": [60, 72, 84, 96]}
         },
         {
-          "says": "Few pieces ask for it. Why learn it, then?",
-          "ask": {
-            "ask": "What does it give you?",
-            "say": ["Everything below becomes easier", "Louder low notes", "Nothing at all"],
-            "why": "Whoever has the summit walks through the high notes as through a corridor."
-          }
-        },
-        {
-          "says": "B, C. The hand changes whole. In silence, until it is one single movement.",
+          "says": "Few pieces ask for it, but whoever has the summit walks through the high notes as through a corridor. B, C: the hand changes whole. In silence, until it is one single movement.",
           "find": {"notes": [95, 96, 95, 96], "hidden": true}
         },
         {
