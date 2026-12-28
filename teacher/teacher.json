@@ -2690,54 +2690,400 @@
     },
     {
       "id": "two-big-beats",
-      "title": "Feeling six-eight",
+      "title": "6/8 time",
       "steps": [
         {
-          "says": "Six quavers, but only two steps: ONE-two-three, FOUR-five-six. Swing from one foot to the other.",
-          "clap": {"music": "C5:0.5 C5:0.5 C5:0.5 C5:0.5 C5:0.5 C5:0.5 | C5:1.5 C5:1.5", "meter": [6, 8], "bpm": 100}
-        },
-        {
-          "says": "The beat here is worth three quavers: a crotchet with a dot.",
-          "ask": {
-            "ask": "How many big beats are there in each bar?",
-            "say": ["Two", "Three", "Six"],
-            "why": "You can count to six while you learn it. To play it, feel two.",
-            "music": "G4:1.5 B4:1.5 | A4:0.5 B4:0.5 C5:0.5 D5:1.5",
+          "id": "morning",
+          "part": "Listen first",
+          "says": "Today we learn 6/8, and before I explain anything I want you to hear it. This is Morning Mood, by Grieg. You need not do anything with the flute yet: press the button, listen, and let it rock you.",
+          "work": {
+            "id": "morning-easy",
+            "music": "G4:0.5 E4:0.5 D4:0.5 C4:0.5 D4:0.5 E4:0.5 | G4:0.5 E4:0.5 D4:0.5 C4:0.5 D4:0.25 E4:0.25 D4:0.25 E4:0.25 | G4:0.5 E4:0.5 G4:0.5 A4:0.5 E4:0.5 A4:0.5 | G4:0.5 E4:0.5 D4:0.5 C4 r:0.5",
             "meter": [6, 8]
           }
         },
         {
-          "says": "Crotchet and quaver: long-short, long-short. It is how a horse trots, or how one skips.",
-          "clap": {"music": "C5 C5:0.5 C5 C5:0.5 | C5 C5:0.5 C5:1.5", "meter": [6, 8], "bpm": 100}
-        },
-        {
-          "says": "The usual mistake: the short one arrives too soon, and then all of them come out equal. Listen to this one.",
-          "ask": {
-            "ask": "What are you hearing?",
-            "say": ["Long and short, as it should be", "All of them equal"],
-            "why": "The long one lasts double. Think of three little ones inside each step.",
-            "music": "G4 G4:0.5 A4 A4:0.5 | B4 B4:0.5 G4:1.5",
-            "meter": [6, 8],
-            "hear": true,
-            "bpm": 110
+          "says": "This one is an Irish dance, and it does not look like the other at all: it is quick, and it makes one want to jump. But underneath it goes the same way. Look at the lights: a large one, two small ones; a large one, two small ones.",
+          "work": {
+            "id": "lavandera",
+            "music": "D5:0.25 C5:0.25 | B4:0.5 G4:0.5 G4:0.5 D4:0.5 G4:0.5 G4:0.5 | B4:0.5 G4:0.5 B4:0.5 D5:0.5 C5:0.5 B4:0.5 | C5:0.5 A4:0.5 A4:0.5 E4:0.5 A4:0.5 A4:0.5",
+            "key": 1,
+            "meter": [6, 8]
           }
         },
         {
-          "says": "With F sharp and C sharp, in D major. Two beats, and light.",
+          "says": "Now you carry it. It is Morning Mood again. Touch the drum only on the large lights, which are where your foot would fall if you walked with the music. That is called the beat.",
+          "work": {"id": "morning-easy", "meter": [6, 8], "tap": true}
+        },
+        {
+          "id": "numbers",
+          "part": "What 6/8 is",
+          "says": "You have already heard it, so now let us see how it is written. This is one bar of 6/8, and another one after it. I am going to point at things one by one. Go on when you have understood each one, and not before.",
+          "tell": {
+            "music": "G4:0.5 A4:0.5 B4:0.5 C5:0.5 B4:0.5 A4:0.5 | G4:1.5 D5:1.5",
+            "meter": [6, 8],
+            "bpm": 84,
+            "count": true,
+            "beats": [
+              {
+                "sign": "meter",
+                "says": "After the clef there are two numbers, a 6 and an 8. They are not a sum or a fraction. They answer two questions: how many notes fit in each bar, and of which kind."
+              },
+              {
+                "sign": "meter",
+                "says": "The 8 below says of which kind: quavers. The quaver is the note that lasts half a crotchet. And why an 8? Because eight quavers make a semibreve, the longest note. If there were a 4 there, we would count crotchets."
+              },
+              {
+                "notes": [0, 1, 2, 3, 4, 5],
+                "says": "The 6 above says how many. So 6/8 means: in each bar there is room for six quavers. Here they are, all six. Count them with your finger."
+              },
+              {
+                "notes": [0, 1, 2],
+                "says": "Now look at how they are joined. A bar holds the first three together…"
+              },
+              {
+                "notes": [3, 4, 5],
+                "says": "…and another one, the other three. They are not joined like that to look nice: it tells you that six is made here of three and three. And that is the secret of 6/8."
+              },
+              {
+                "notes": [0, 3],
+                "says": "The first of each three is a little stronger, and your foot falls on it. So you count up to six, but your foot falls only twice: on the ONE and on the FOUR. A bar of 6/8 has two beats, not six."
+              },
+              {
+                "notes": [6, 7],
+                "says": "And in the second bar there are only two notes. Each of them is a crotchet with a dot, and it lasts as long as three quavers: a whole beat. Three and three, six. That bar is full too."
+              },
+              {
+                "hear": true,
+                "says": "Now listen to the two bars. First the metronome counts one bar alone, and then come the notes. Say it aloud with it: ONE two three FOUR five six."
+              }
+            ]
+          }
+        },
+        {
+          "id": "figures",
+          "says": "In a bar there is room for six quavers, but nobody says that there must be six notes. Each beat can be filled in several ways, as long as it adds up to three quavers. These are the ones you will meet most often.",
+          "tell": {
+            "music": "B4:0.5 B4:0.5 B4:0.5 B4 B4:0.5 | B4:1.5 B4:0.5 B4 | B4:3",
+            "meter": [6, 8],
+            "bpm": 80,
+            "count": true,
+            "beats": [
+              {
+                "notes": [0, 1, 2],
+                "says": "First way: three quavers. One and one and one, three. It sounds even, without a stop: ta-ta-ta."
+              },
+              {
+                "notes": [3, 4],
+                "says": "Second way: a crotchet and a quaver. The crotchet is worth two quavers, and one more makes three. It sounds long-short, like somebody skipping: taa-ta, taa-ta. It is the most typical sound of 6/8."
+              },
+              {
+                "notes": [5],
+                "says": "Third way: one single note for the whole beat. The crotchet is worth two quavers, and the dot adds half of that, one more: three."
+              },
+              {
+                "notes": [6, 7],
+                "says": "The second way can be turned round: first the quaver, and then the crotchet. One and two, three. It sounds short-long, and it is less common, but it is just as right."
+              },
+              {
+                "notes": [8],
+                "says": "And this one fills the whole bar: a minim with a dot. Four quavers from the minim and two from the dot, six. You will see it above all at the end of songs."
+              },
+              {
+                "hear": true,
+                "says": "Listen to all of them, one after another. The metronome does not change: what changes is how each beat is filled."
+              }
+            ]
+          }
+        },
+        {
+          "says": "Let us see whether it is clear how long each one lasts, for you will need it in a moment. Count always in quavers. After you answer, you will see how much of the bar it takes.",
+          "sort": {
+            "ask": "How many quavers does it last?",
+            "say": ["One", "Two", "Three", "Six"],
+            "of": [
+              {
+                "music": "B4:1",
+                "meter": [6, 8],
+                "is": 1,
+                "why": "It is a crotchet, and a crotchet lasts two quavers."
+              },
+              {
+                "music": "B4:0.5",
+                "meter": [6, 8],
+                "is": 0,
+                "why": "It has a hook on its stem: that is the quaver itself. It lasts one."
+              },
+              {
+                "music": "B4:1.5",
+                "meter": [6, 8],
+                "is": 2,
+                "why": "It is a crotchet, two, and the dot adds half as much, one. Three: a whole beat."
+              },
+              {
+                "music": "B4:3",
+                "meter": [6, 8],
+                "is": 3,
+                "why": "It is a minim, four, and the dot adds half as much, two. Six: it fills the bar alone."
+              },
+              {
+                "music": "r:1.5",
+                "meter": [6, 8],
+                "is": 2,
+                "why": "It is a rest, but it is counted the same: a crotchet rest, two, and its dot, one. Three quavers of silence."
+              }
+            ]
+          }
+        },
+        {
+          "id": "versus",
+          "part": "The same, seen in another way",
+          "says": "Many people get stuck here: three crotchets are also six quavers. So why are 3/4 and 6/8 not the same? Here are the same six notes written in both. Hear one, and then the other, and look at where the large lights fall.",
+          "versus": [
+            {
+              "name": "3/4",
+              "says": "In 3/4 the foot falls three times, and in each step there are two quavers: ONE-and TWO-and THREE-and. It is a waltz: it turns.",
+              "music": "G4:0.5 A4:0.5 B4:0.5 C5:0.5 B4:0.5 A4:0.5 | G4:0.5 A4:0.5 B4:0.5 C5:0.5 B4:0.5 A4:0.5 | G4:3",
+              "meter": [3, 4],
+              "bpm": 88
+            },
+            {
+              "name": "6/8",
+              "says": "In 6/8 the foot falls twice, and in each step there are three quavers: ONE-two-three FOUR-five-six. It is a rocking chair: there and back.",
+              "music": "G4:0.5 A4:0.5 B4:0.5 C5:0.5 B4:0.5 A4:0.5 | G4:0.5 A4:0.5 B4:0.5 C5:0.5 B4:0.5 A4:0.5 | G4:3",
+              "meter": [6, 8],
+              "bpm": 88
+            }
+          ]
+        },
+        {
+          "id": "joined",
+          "says": "Look at one written next to the other. There is nothing to guess: the notes themselves tell you which one it is, by the way they are joined.",
+          "sort": {
+            "ask": "These six quavers, how are they counted?",
+            "say": ["Two beats of three", "Three beats of two"],
+            "of": [
+              {
+                "music": "G4:0.5 B4:0.5 D5:0.5 B4:0.5 G4:0.5 B4:0.5",
+                "groups": [1.5],
+                "is": 0,
+                "why": "They are joined three and three. Two groups, two beats: 6/8."
+              },
+              {
+                "music": "G4:0.5 B4:0.5 D5:0.5 B4:0.5 G4:0.5 B4:0.5",
+                "groups": [1],
+                "is": 1,
+                "why": "They are joined two and two. Three groups, three beats: 3/4."
+              },
+              {
+                "music": "A4:0.5 A4:0.5 C5:0.5 C5:0.5 E5:0.5 E5:0.5",
+                "groups": [1.5],
+                "is": 0,
+                "why": "The tune goes up two by two, and that may mislead you, but the beams join three and three: 6/8. It is the beam that decides."
+              }
+            ]
+          }
+        },
+        {
+          "id": "examples",
+          "part": "Examples in real music",
+          "says": "Now with real works. Keep the beat with your foot, and feel how many short notes there is room for in each step: if they go by threes, it is 6/8. When you answer you will see its score, and you can hear it again with the lights.",
+          "sort": {
+            "ask": "Which time is this music in?",
+            "say": ["6/8", "3/4", "4/4"],
+            "of": [
+              {
+                "work": "tres-barcos",
+                "music": "D4:0.5 | G4 G4:0.5 A4 B4:0.5 | D5 B4:0.5 A4 C5:0.5 | B4 G4:0.5 G4 B4:0.5",
+                "key": 1,
+                "meter": [6, 8],
+                "is": 0,
+                "why": "It skips all the time, long-short, long-short: two steps in each bar, and three quavers in each step."
+              },
+              {
+                "work": "oda-alegria",
+                "music": "B4 B4 C5 D5 | D5 C5 B4 A4 | G4 G4 A4 B4 | B4:1.5 A4:0.5 A4:2",
+                "key": 1,
+                "meter": [4, 4],
+                "is": 2,
+                "why": "Four equal steps, one note on each: ONE two three four. Nothing rocks here, it walks."
+              },
+              {
+                "work": "barcarolle",
+                "music": "E4 F4:0.5 F4 E4:0.5 | E4:0.5 D4:0.5 F4:0.5 F4 E4:0.5 | E4:0.5 D4:0.5 F4:0.5 F4 E4:0.5 | E4 A4:0.5 A4 G4:0.5",
+                "meter": [6, 8],
+                "is": 0,
+                "why": "A barcarolle is the song of the gondoliers of Venice, and they are nearly always in 6/8: that is how a boat rocks on the water."
+              },
+              {
+                "work": "minuet-g-easy",
+                "music": "D5 G4:0.5 A4:0.5 B4:0.5 C5:0.5 | D5 G4 G4 | E5 C5:0.5 D5:0.5 E5:0.5 F#5:0.5 | G5 G4 G4",
+                "key": 1,
+                "meter": [3, 4],
+                "is": 1,
+                "why": "It is a minuet, and minuets are danced in three: three steps in each bar. When there are quavers, they go two by two, and not three by three."
+              },
+              {
+                "work": "greensleeves",
+                "music": "E5:0.5 | G5 A5:0.5 B5:0.75 C#6:0.25 B5:0.5 | A5 F#5:0.5 D5:0.75 E5:0.25 F#5:0.5 | G5 E5:0.5 E5:0.75 D#5:0.25 E5:0.5",
+                "key": 1,
+                "meter": [6, 8],
+                "is": 0,
+                "why": "This was the hard one, because it is slow. But the two large steps are there, and each has its three. Play it again and follow the lights."
+              }
+            ]
+          }
+        },
+        {
+          "id": "right",
+          "part": "Is it right?",
+          "says": "Somebody has written these bars of 6/8, and there are mistakes in them. Look at two things: that they add up to six quavers, no more and no less, and that you can see the two beats. When you answer I will tell you why.",
+          "sort": {
+            "ask": "Is this bar of 6/8 well written?",
+            "say": ["It is right", "There is a mistake"],
+            "of": [
+              {
+                "music": "G4 A4:0.5 B4:1.5",
+                "meter": [6, 8],
+                "is": 0,
+                "why": "Two and one, three: the first beat. And the crotchet with a dot, three more: the second one. Six."
+              },
+              {
+                "music": "G4 A4:0.5 B4 C5",
+                "meter": [6, 8],
+                "is": 1,
+                "why": "Two, one, two and two are seven: there is one quaver too many. The last note should be a quaver, and not a crotchet."
+              },
+              {
+                "music": "D5:0.5 C5:0.5 B4:0.5 A4",
+                "meter": [6, 8],
+                "is": 1,
+                "why": "Three quavers, and a crotchet that is worth two: five. One is missing. With a dot on the last note, it would be right."
+              },
+              {
+                "music": "G4:0.5 B4:0.5 D5:0.5 r:0.5 B4:0.5 G4:0.5",
+                "meter": [6, 8],
+                "is": 0,
+                "why": "The fourth one is a quaver of silence, and silence counts as well. Six in all, and your foot falls on the rest."
+              },
+              {
+                "music": "G4:0.5 A4:0.5 B4:0.5 C5:0.5 B4:0.5 A4:0.5",
+                "meter": [6, 8],
+                "groups": [1],
+                "is": 1,
+                "why": "This one is a trap: it does add up to six. But they are joined two by two, and that shows three beats, as in 3/4. In 6/8 they go three by three."
+              },
+              {
+                "music": "E5:0.5 D5 B4:1.5",
+                "meter": [6, 8],
+                "is": 0,
+                "why": "Short-long: one and two, three. It may look strange to you, but the beat is full, and the next one begins in its place."
+              }
+            ]
+          }
+        },
+        {
+          "id": "write",
+          "part": "Now you write",
+          "says": "Now the other way round: you write. Fill two bars of 6/8 with these figures, as you like. If one does not fit, I will tell you why. There is no wrong tune here: try things, rub them out, and hear how it sounds.",
+          "write": {"meter": [6, 8], "bars": 2, "figures": [0.5, 1, 1.5, -0.5, 3], "bpm": 84}
+        },
+        {
+          "says": "And now a little piece of your own, with four bars. First the rhythm; and when it is full, give each note its place, with five notes that are easy on the flute. A trick: end on a long G. Then you will play it yourself.",
+          "write": {
+            "meter": [6, 8],
+            "bars": 4,
+            "figures": [0.5, 1, 1.5, -0.5, 3],
+            "notes": ["G4", "A4", "B4", "C5", "D5"],
+            "key": 1,
+            "bpm": 80
+          }
+        },
+        {
+          "part": "With your hands and with the flute",
+          "says": "Before playing, the rhythm alone, on the drum. There are the three ways of filling a beat. Listen to it first as many times as you need, and count in a low voice: ONE two three FOUR five six.",
+          "clap": {
+            "music": "C5 C5:0.5 C5 C5:0.5 | C5:0.5 C5:0.5 C5:0.5 C5:1.5",
+            "meter": [6, 8],
+            "bpm": 84,
+            "words": ["1", "3", "4", "6", "1", "2", "3", "4"]
+          },
+          "help": [
+            {
+              "if": "My short note comes too early",
+              "do": "Keep counting inside: “one, two” while the long one lasts, and “three” for the short one. Do it slowly without the drum first, only with your voice."
+            }
+          ]
+        },
+        {
+          "says": "Take your flute. The next tune is in D major: that means that every F and every C in it is sharp. Look for those two notes here first, so that they do not catch you in the middle of the tune.",
+          "find": {"notes": [66, 73]}
+        },
+        {
+          "says": "Before you play it, look for what you know: skips in the first bar, a whole beat at the end of the second, three quavers in the third. The two sharps by the clef are the F and the C you have just looked for.",
           "tune": {
             "music": "D5 A4:0.5 A4 A4:0.5 | B4 C#5:0.5 D5:1.5 | F#4:0.5 G4:0.5 A4:0.5 G4 E4:0.5 | D4:3",
             "key": 2,
             "meter": [6, 8],
-            "bpm": 104
+            "bpm": 88
+          },
+          "help": [
+            {
+              "if": "It sounds stiff, without swing",
+              "do": "Give a little more air to the first note of each beat, and let the others come out by themselves, lighter. Think of a swing: you push once, and it goes and comes back alone."
+            }
+          ]
+        },
+        {
+          "says": "And a whole song: Row, Row, Row Your Boat. There is nothing in it that you do not know: whole beats at the beginning, skips after that, and in the middle a bar of three and three. Imagine a stroke of the oar on each beat.",
+          "tune": {
+            "music": "G4:1.5 G4:1.5 | G4 A4:0.5 B4:1.5 | B4 A4:0.5 B4 C5:0.5 | D5:3 | G5:0.5 G5:0.5 G5:0.5 D5:0.5 D5:0.5 D5:0.5 | B4:0.5 B4:0.5 B4:0.5 G4:0.5 G4:0.5 G4:0.5 | D5 C5:0.5 B4 A4:0.5 | G4:3",
+            "key": 1,
+            "meter": [6, 8],
+            "bpm": 92
           }
         },
         {
-          "says": "Row the boat down the river. One stroke for each big beat.",
-          "tune": {
-            "music": "G4:1.5 G4:1.5 | G4 A4:0.5 B4:1.5 | B4 A4:0.5 B4 C5:0.5 | D5:3 | G5:0.5 G5:0.5 G5:0.5 D5:0.5 D5:0.5 D5:0.5 | B4:0.5 B4:0.5 B4:0.5 G4:0.5 G4:0.5 G4:0.5 | D5 C5:0.5 B4 A4:0.5 | G4:3",
-            "meter": [6, 8],
-            "bpm": 108
-          }
+          "part": "What you take with you",
+          "says": "To finish, five questions about what we have seen. This is not an exam: if you hesitate, there is a button that takes you back to where I explained it, and then you come back here.",
+          "recap": [
+            {
+              "ask": "What does the 8 of 6/8 tell you?",
+              "say": [
+                "That quavers are counted",
+                "That there are eight notes in each bar",
+                "That there are eight beats"
+              ],
+              "why": "The number below says the kind of note, and 8 is the quaver. How many there are is said by the one above.",
+              "back": "numbers"
+            },
+            {
+              "ask": "You walk while you listen to a tune in 6/8. How many steps do you take in each bar?",
+              "say": ["Two", "Three", "Six"],
+              "why": "Two: on the one and on the four. In each step there are three quavers.",
+              "back": "numbers"
+            },
+            {
+              "ask": "Which of these fills exactly one beat of 6/8?",
+              "say": ["A crotchet and a quaver", "Two quavers", "Two crotchets"],
+              "why": "A beat is three quavers: two from the crotchet and one more.",
+              "back": "figures"
+            },
+            {
+              "ask": "A bar has six quavers, joined two by two. Which time is it?",
+              "say": ["3/4", "6/8"],
+              "why": "Two by two there are three groups, that is, three beats: 3/4. In 6/8 they would go three by three.",
+              "back": "versus"
+            },
+            {
+              "ask": "What does this bar need, to be full?",
+              "music": "B4:1.5 A4",
+              "meter": [6, 8],
+              "say": ["A quaver", "A crotchet", "Nothing"],
+              "why": "Three and two are five. One quaver is missing to get to six.",
+              "back": "right"
+            }
+          ]
         }
       ]
     },
