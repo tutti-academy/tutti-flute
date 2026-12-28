@@ -1,0 +1,18 @@
+title: Liebestraum no. 3
+title.es: Sueño de amor n.º 3
+subtitle: “O lieb, so lang du lieben kannst”, S. 298 · originally a song for voice and piano
+subtitle.es: «O lieb, so lang du lieben kannst», S. 298 · original para voz y piano
+composer: Franz Liszt
+collection: Arrangements
+about: Before it was the most famous nocturne of the piano it was a song: Liszt wrote it in the 1840s, and in 1850 he turned it himself into the Liebestraum that everybody knows. This is the song, whole and in its own key. The flute has the voice, sometimes an octave higher, and the piano plays what Liszt gave it; in the last bars, where the singer was already silent, you also take the upper line of the piano. “O love, as long as you can love,” says the poem by Freiligrath. The repeated notes are words: say each one with a soft tongue, without cutting it. In the two bars that stand almost alone, in the middle, forget the beat and speak. Keep something for the high notes in B major, which must sound wide and not hard.
+about.es: Antes de ser el nocturno más famoso del piano fue una canción: Liszt la escribió en la década de 1840, y en 1850 él mismo la convirtió en el Sueño de amor que todo el mundo conoce. Esta es la canción, entera y en su tono. La flauta lleva la voz, a veces una octava más arriba, y el piano toca lo que Liszt le dio; en los últimos compases, donde quien cantaba ya se había callado, tomas también la línea de arriba del piano. «Ama mientras puedas amar», dice el poema de Freiligrath. Las notas repetidas son palabras: di cada una con la lengua suave, sin cortarla. En los dos compases del centro en que te quedas casi a solas, olvídate del pulso y habla. Guarda algo para las notas agudas en si mayor, que tienen que sonar amplias y no duras.
+rights: Work in the public domain. Arranged for flute and piano for this app from a transcription of the MuseScore community in the PDMX dataset, given to the public domain (CC0). In a few bars the hands of the piano were out of place there, and were put back by comparing it with the nocturne for piano.
+licence: CC0-1.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 44
+beat: 3
+key: A♭ major
+colours: #3d1f36 #c4798c #fbe4dc
+mood: petals
+with: Piano

@@ -1,0 +1,18 @@
+title: Turkish March
+title.es: Marcha turca
+subtitle: Rondo alla turca · Sonata K. 331 · originally for piano
+subtitle.es: Rondó alla turca · Sonata K. 331 · original para piano
+composer: Wolfgang Amadeus Mozart
+collection: Arrangements
+about: In the Vienna of the 1780s everybody was fond of the bands of the Turkish janissaries, and here Mozart puts their drums and cymbals in the left hand of the piano. Flute and piano take turns: in five of the repeats the piano has the tune, as Mozart wrote it, and you rest and listen. Everything is in the original key and with all its repeats. Keep the first notes light and small, and hold back at the beginning: the runs in F sharp minor are the ones that decide how fast you can go. The drums of the A major part are the moment to play out.
+about.es: En la Viena de la década de 1780 gustaban mucho las bandas de los jenízaros turcos, y aquí Mozart pone sus tambores y sus platillos en la mano izquierda del piano. La flauta y el piano se turnan: en cinco de las repeticiones la melodía es del piano, tal como la escribió Mozart, y tú descansas y escuchas. Todo está en el tono original y con todas sus repeticiones. Toca ligeras y pequeñas las primeras notas y no corras al principio: los pasajes rápidos en fa sostenido menor son los que deciden a qué velocidad puedes ir. Los tambores de la parte en la mayor son el momento de lucirse.
+rights: Work in the public domain. Arranged for flute and piano for this app from two transcriptions of the MuseScore community in the PDMX dataset, one given to the public domain (CC0) and the other marked as in the public domain.
+licence: CC0-1.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 116
+beat: 1
+key: A minor
+colours: #5a1f2b #d08a3c #fdeecb
+mood: confetti
+with: Piano

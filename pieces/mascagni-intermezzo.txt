@@ -1,0 +1,18 @@
+title: Intermezzo
+title.es: Intermezzo
+subtitle: Cavalleria rusticana · originally for orchestra
+subtitle.es: Cavalleria rusticana · original para orquesta
+composer: Pietro Mascagni
+collection: Arrangements
+about: Easter morning in a Sicilian village: the square is empty, and the orchestra prays while the tragedy waits. First you sing very simply, like a choir heard from outside the church. From bar 20 comes the great tune of the violins: every phrase lasts two bars, so fill up well before each one, and keep the loudest sound for the high F. The last phrase is written an octave lower than in the orchestra: let the final A grow thinner until nobody knows when it stopped.
+about.es: Mañana de Pascua en un pueblo de Sicilia: la plaza está vacía y la orquesta reza mientras la tragedia espera. Al principio cantas con mucha sencillez, como un coro que se oye desde fuera de la iglesia. En el compás 20 llega la gran melodía de los violines: cada frase dura dos compases, así que respira hondo antes de cada una y guarda el sonido más grande para el fa agudo. La última frase está una octava más baja que en la orquesta: deja que el la final se vaya apagando hasta que nadie sepa cuándo ha terminado.
+rights: Work in the public domain. Arranged for flute and piano for this app from the transcription by Sam Franko (1857–1937), copied by the MuseScore community in the PDMX dataset and given to the public domain (CC0), compared with a reduction for piano of the same community, also CC0.
+licence: CC0-1.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 3
+bpm: 52
+beat: 1
+key: F major
+colours: #4a2f3d #d9a066 #fbeed3
+mood: petals
+with: Piano

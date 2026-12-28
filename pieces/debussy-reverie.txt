@@ -1,0 +1,18 @@
+title: Rêverie
+title.es: Rêverie (Ensoñación)
+subtitle: Andantino · originally for piano
+subtitle.es: Andantino · original para piano
+composer: Claude Debussy
+collection: Arrangements
+about: A daydream of 1890, in the key in which Debussy wrote it for the piano. The quavers go round and round and the tune comes down over them as if somebody were humming: join the wide steps downwards without letting the sound fall. In the middle, the tune that the left hand has in the original answers here from two octaves higher; there and in the part in E major, let the phrase grow. The broken chord just before the return is yours alone: go up with the air, hang there for a moment, and come down without hurry.
+about.es: Una ensoñación de 1890, en la tonalidad en que Debussy la escribió para piano. Las corcheas dan vueltas y vueltas, y la melodía baja sobre ellas como si alguien tarareara: une los saltos hacia abajo sin que se caiga el sonido. En el centro, la melodía que en el original lleva la mano izquierda contesta aquí dos octavas más arriba; ahí y en la parte en mi mayor, deja crecer la frase. El acorde desplegado de justo antes del regreso es solo tuyo: sube con el aire, quédate arriba un momento y baja sin prisa.
+rights: Work in the public domain. Arranged for flute and piano for this app from several transcriptions of the MuseScore community in the PDMX dataset, given to the public domain (CC0).
+licence: CC0-1.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 84
+beat: 1
+key: F major
+colours: #2d3a5a #b3a6cc #f7e8d4
+mood: petals
+with: Piano

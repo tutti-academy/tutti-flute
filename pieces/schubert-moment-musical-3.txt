@@ -1,0 +1,18 @@
+title: Moment musical no. 3
+title.es: Momento musical n.º 3
+subtitle: D 780 no. 3, in F minor · originally for piano
+subtitle.es: D 780 n.º 3, en fa menor · original para piano
+composer: Franz Schubert
+collection: Arrangements
+about: Schubert's little dance, published in 1823 as a “Russian air”: the piano walks on tiptoe and the flute dances above it, in the original key. The repeats are written out, and twice you play them an octave higher. The small notes are crushed just before the beat and weigh nothing; the notes with a dot are short but not hard, and those with an accent are only a little warmer. Keep the pulse even, as if you did not care, and at the end, when F minor turns into major, let it go away.
+about.es: La pequeña danza de Schubert, publicada en 1823 como «aire ruso»: el piano camina de puntillas y la flauta baila por encima, en el tono original. Las repeticiones están escritas, y en dos de ellas tocas una octava más arriba. Las notas pequeñas van justo antes del tiempo y no pesan nada; las que llevan punto son cortas pero no duras, y las del acento, solo un poco más cálidas. Mantén el pulso regular, como si nada, y al final, cuando fa menor se vuelve mayor, deja que se aleje.
+rights: Work in the public domain. Arranged for flute and piano for this app from the score of the ASAP dataset (Foscarin and others, 2020), under CC BY-NC-SA 4.0, not to be sold; the arrangement has the same licence.
+licence: CC-BY-NC-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 92
+beat: 1
+key: F minor
+colours: #4a2436 #c98768 #f7e6c4
+mood: petals
+with: Piano

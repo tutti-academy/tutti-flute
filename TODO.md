@@ -18,6 +18,19 @@ Open an [issue](https://github.com/tutti-academy/tutti-flute/issues) and tell it
 - [ ] **Advice on each piece** (`notes`): one sentence before playing it. Is that what one trips over?
 - [ ] **The questions of the exams** (`exams`): is each answer the right one, and are the others clearly wrong? Would you ask it?
 
+## Arrangements to be compared with a printed edition
+
+They were made from open transcriptions, compared with each other and read twice, but some places rest on one copy or on what the parallel passage does. If you have the music at home, look at:
+
+- [ ] Chopin, nocturne in C sharp minor: bars 9, 31 and 47, where the copies differ
+- [ ] Chopin, “Raindrop” prelude: the last chord of bar 64
+- [ ] Marcello, Adagio: the piano in bars 24, 29–32 and 38–40
+- [ ] Massenet, Élégie: the piano in bars 1–2, 18 and 22–26
+- [ ] Rameau, Les Sauvages: the left hand, put together from two copies
+- [ ] Rachmaninoff, Vocalise: the harmony of bars 47–48 and 60–61
+- [ ] Monti, Csárdás: the piano, rebuilt from versions for more instruments
+- [ ] Puccini, O mio babbino caro: it is not here, because no open copy has his accompaniment
+
 ## Pictures for the lessons
 
 A drawing says in a moment what a sentence cannot. They go in `teacher/` as `lesson-….webp`:

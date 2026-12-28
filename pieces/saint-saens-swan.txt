@@ -1,0 +1,18 @@
+title: The Swan
+title.es: El cisne
+subtitle: The Carnival of the Animals · originally for cello and two pianos
+subtitle.es: El carnaval de los animales · original para violonchelo y dos pianos
+composer: Camille Saint-Saëns
+collection: Arrangements
+about: The only piece of The Carnival of the Animals that Saint-Saëns let be published while he was alive. The piano is the water and you are the swan: nobody must see how it paddles. The flute plays the tune of the cello one octave higher, in the same key. Join the notes with the air, also in the wide steps, and let the scale of the fourth bar grow all the way to the high B. The last G only has to vanish while the piano comes down in little waves.
+about.es: La única pieza de El carnaval de los animales que Saint-Saëns dejó publicar en vida. El piano es el agua y tú eres el cisne: que nadie vea cómo mueve las patas. La flauta toca la melodía del violonchelo una octava más arriba, en la misma tonalidad. Une las notas con el aire, también en los saltos grandes, y deja que la escala del cuarto compás crezca hasta el si agudo. El último sol solo tiene que desvanecerse mientras el piano baja en pequeñas olas.
+rights: Work in the public domain. Arranged for flute and piano for this app from several transcriptions of the MuseScore community in the PDMX dataset, given to the public domain (CC0).
+licence: CC0-1.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 3
+bpm: 62
+beat: 1
+key: G major
+colours: #1f4152 #8fbcc9 #f6f3ea
+mood: bubbles
+with: Piano

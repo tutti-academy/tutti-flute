@@ -1,0 +1,18 @@
+title: Waltz in B minor
+title.es: Vals en si menor
+subtitle: Op. 69 no. 2 · originally for piano
+subtitle.es: Op. 69 n.º 2 · original para piano
+composer: Frédéric Chopin
+collection: Arrangements
+about: Chopin wrote it at nineteen and never let it be printed; a friend did so after his death. The flute has the whole tune in the original key and octave, except one phrase: when the second part is repeated, it begins an octave higher. The right hand of the piano keeps its chords, and in the middle part, in B major, it sings under you in thirds and sixths. The accented notes hang over the bar line: lean on them, and then let the quavers fall without pushing. The breaths are short, so take them in time.
+about.es: Chopin lo escribió con diecinueve años y nunca dejó que se imprimiera; lo hizo un amigo después de su muerte. La flauta lleva toda la melodía en el tono y la octava originales, salvo una frase: cuando se repite la segunda parte, empieza una octava más arriba. La mano derecha del piano conserva sus acordes y, en la parte central, en si mayor, canta debajo de ti en terceras y sextas. Las notas con acento quedan suspendidas sobre la barra de compás: apóyate en ellas y luego deja caer las corcheas sin empujarlas. Las respiraciones son cortas, así que tómalas a tiempo.
+rights: Work in the public domain. Arranged for flute and piano for this app from two transcriptions of the MuseScore community in the PDMX dataset, given to the public domain (CC0).
+licence: CC0-1.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 144
+beat: 1
+key: B minor
+colours: #33304f #a58fb5 #f8e4d0
+mood: petals
+with: Piano

@@ -37,6 +37,7 @@ That is all: this library comes with the app. You can switch it off in *Settings
 | **Sonatas** | *Handel*, in C. *Marcello*, op. 2 no. 10. *Philidor*, in D minor. *Boismortier*, op. 44 no. 2. *Valentine*, op. 12 nos. 3 and 5 | 2–5 |
 | **Solo flute** | *Telemann*, the twelve fantasias. *Bach*, the partita. *Quantz*, a capriccio | 3–5 |
 | **Repertoire** | *Bach*, a sonata and a concerto; the solo from Gluck’s *Orphée*, Fauré’s *Sicilienne*, the entr’acte from *Carmen*, Mozart’s *Andante*, Gaubert, Köhler, Nielsen, Pattápio Silva… with their accompaniment | 3–5 |
+| **Arrangements** | Famous works written for the piano, the violin, the voice or the orchestra: the flute has the tune, and the piano all the rest of the original. *Chopin*, thirteen; *Bach*, *Mozart*, *Beethoven*, *Schubert*, *Schumann*, *Mendelssohn*, *Liszt*, *Brahms*, *Tchaikovsky*, *Grieg*, *Rachmaninoff*, *Debussy*, *Satie*, *Ravel*, *Fauré*, *Saint-Saëns*, *Elgar*, *Bellini*, *Donizetti* and *Mascagni* from the opera, *Joplin*’s ragtime and the Brazilian choro… Each card says what it was written for and what has changed | 3–5 |
 | **Duets** | *Devienne*, the eighteen of his method (1794). *Telemann*, the six canonic sonatas (1738). *Boismortier*, the twelve suites of op. 11 and op. 17 (1727). *La Barre*, three suites. Three from *Davidson’s* collection, to begin with. *Köhler*, *Mozart*, *Chopin* | 1–5 |
 | **The Water of Tyne** | A song with its band: the example of the guide | 1 |
 

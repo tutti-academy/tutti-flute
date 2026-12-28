@@ -1,0 +1,18 @@
+title: Notturno
+title.es: Notturno
+subtitle: Lyric Pieces op. 54 no. 4 · originally for piano
+subtitle.es: Piezas líricas, op. 54 n.º 4 · original para piano
+composer: Edvard Grieg
+collection: Arrangements
+about: One of the Lyric Pieces that Grieg published in 1891: a night in the north. The piano rocks three notes in each beat, and over them you often have two: do not force them, let them float. Then a bird calls, and on the flute it is truly a bird: begin the swinging between two notes slowly and let it turn into the trill by itself. After the great wave in the middle the song comes back, climbs to its highest point and dies away little by little.
+about.es: Una de las Piezas líricas que Grieg publicó en 1891: una noche del norte. El piano mece tres notas en cada pulso, y encima tú tienes a menudo dos: no las fuerces, deja que floten. Luego llama un pájaro, y en la flauta es un pájaro de verdad: empieza despacio el vaivén entre las dos notas y deja que se convierta solo en trino. Después de la gran ola del centro vuelve la canción, sube a su punto más alto y se va apagando poco a poco.
+rights: Work in the public domain. Arranged for flute and piano for this app from the edition of the Digital and Cognitive Musicology Lab (DCML), under CC BY-NC-SA 4.0, not to be sold; the arrangement has the same licence.
+licence: CC-BY-NC-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 48
+beat: 1.5
+key: C major
+colours: #141d3a #6d7fb8 #f3e6c4
+mood: stars
+with: Piano

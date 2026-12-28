@@ -1,0 +1,18 @@
+title: Maple Leaf Rag
+title.es: Maple Leaf Rag
+subtitle: Ragtime · originally for piano, in A♭ major
+subtitle.es: Ragtime · original para piano, en la bemol mayor
+composer: Scott Joplin
+collection: Arrangements
+about: The rag that made ragtime famous, published in Sedalia, Missouri, in 1899: Joplin was paid one cent for each copy. Every strain and every repeat is here, a semitone lower than in the piano so that your fingers find fewer flats. The left hand is his; the right one keeps the lower notes of the octaves, struck together with your accents. You have the line that a pianist plays with the top of the hand: think of three notes and then one that comes too early, and lean on that one. He asks for the time of a march: steady, never fast, and with no swing.
+about.es: El rag que hizo famoso el ragtime, publicado en Sedalia (Misuri) en 1899: a Joplin le pagaban un centavo por cada ejemplar. Aquí están todas las partes con todas sus repeticiones, medio tono más bajo que en el piano para que tus dedos encuentren menos bemoles. La mano izquierda es la suya; la derecha conserva las notas graves de las octavas, que suenan a la vez que tus acentos. Tú llevas la línea que el pianista toca con la parte alta de la mano: piensa en tres notas y luego una que llega demasiado pronto, y apóyate en esa. Él pide tiempo de marcha: firme, nunca rápido y sin swing.
+rights: Work in the public domain. Arranged for flute and piano for this app from a transcription of the MuseScore community in the PDMX dataset, given to the public domain (CC0).
+licence: CC0-1.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 80
+beat: 1
+key: G major
+colours: #4a1f1a #d0602f #fbe3b4
+mood: petals
+with: Piano
