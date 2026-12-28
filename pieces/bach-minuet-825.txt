@@ -1,0 +1,19 @@
+title: Minuet in B flat major
+title.es: Minueto en si bemol mayor
+subtitle: Minuet I from the Partita no. 1, BWV 825 · originally for harpsichord
+subtitle.es: Minueto I de la Partita n.º 1, BWV 825 · original para clave
+composer: Johann Sebastian Bach
+collection: Counterpoint
+form: two voices
+about: This was among the first music that Bach had printed, at his own expense. You play quavers from the first bar to the last, like water running, and the harpsichord only drops crotchets under them. The secret is that the quavers are not all equal: the first of every bar carries the dance, and the others follow it lightly. There are no long notes in which to rest, so take the breaths where they are marked, quickly, and always after a note that ends something. In the second part some bars go into minor and come back; let the sound darken and clear with them.
+about.es: Esta fue una de las primeras músicas que Bach hizo imprimir, y lo pagó de su bolsillo. Tocas corcheas desde el primer compás hasta el último, como agua que corre, y el clave solo deja caer negras por debajo. El secreto es que las corcheas no son todas iguales: la primera de cada compás lleva el baile y las demás la siguen con ligereza. No hay notas largas para descansar, así que respira donde está marcado, deprisa, y siempre después de una nota que termina algo. En la segunda parte algunos compases pasan al modo menor y vuelven; deja que el sonido se oscurezca y se aclare con ellos.
+rights: Work in the public domain. Arranged for flute and harpsichord for this app from transcriptions of the MuseScore community in the PDMX dataset, given to the public domain (CC0) or marked as in the public domain.
+licence: CC0-1.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 108
+beat: 1
+key: B♭ major
+colours: #1d3140 #8cc7e0 #effaff
+mood: bubbles
+with: Harpsichord

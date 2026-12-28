@@ -1,0 +1,19 @@
+title: Invention no. 1 in D major
+title.es: Invención n.º 1 en re mayor
+subtitle: BWV 772 · originally for harpsichord, in C major
+subtitle.es: BWV 772 · original para clave, en do mayor
+composer: Johann Sebastian Bach
+collection: Counterpoint
+form: two voices
+about: The first of the fifteen inventions that Bach wrote so that his pupils would learn to play two voices as if they were two people. You say an idea of seven quick notes, three steps up and a turn, and half a bar later the harp says the same an octave lower. From there everything comes out of those seven notes: listen for them going up, going down as in a mirror, in your part and in its own. When the harp has the idea, make room for it; in the long notes near the end it is the harp that speaks. Learn it slowly, with every group of four the same.
+about.es: La primera de las quince invenciones que Bach escribió para que sus alumnos aprendieran a tocar dos voces como si fueran dos personas. Tú dices una idea de siete notas rápidas, tres pasos hacia arriba y un giro, y medio compás después el arpa dice lo mismo una octava más abajo. A partir de ahí todo sale de esas siete notas: búscalas subiendo, bajando como en un espejo, en tu parte y en la suya. Cuando la idea la tiene el arpa, déjale sitio; en las notas largas, cerca del final, es ella quien habla. Apréndela despacio, con todos los grupos de cuatro iguales.
+rights: Work in the public domain. Arranged for flute and harp for this app from transcriptions of the MuseScore community in the PDMX dataset, given to the public domain (CC0) or marked as in it.
+licence: CC0-1.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 63
+beat: 1
+key: D major
+colours: #1f3b4d #6f9fae #f8e6bd
+mood: fireflies
+with: Harp

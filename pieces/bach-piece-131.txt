@@ -1,0 +1,19 @@
+title: Piece in F major
+title.es: Pieza en fa mayor
+subtitle: From the notebook for Anna Magdalena Bach, BWV Anh. 131 · originally for harpsichord
+subtitle.es: Del cuaderno de Anna Magdalena Bach, BWV Anh. 131 · original para clave
+composer: Anonymous (Bach’s circle)
+collection: Counterpoint
+form: two voices
+about: In the notebook this page has no title and no name, only the music. It walks like a gavotte: two beats in each bar, and it begins before the first one. Your first long notes stand still and the cello comes up from below to answer them; then you both walk together. In the second part your melody rests on one long note after another while the cello only marks two steps, and it grows by itself until the trill. Give the long notes their whole length, and take care that the crotchets after them stay light.
+about.es: En el cuaderno esta página no tiene título ni nombre, solo la música. Camina como una gavota: dos pulsos en cada compás, y empieza antes del primero. Tus primeras notas largas se quedan quietas y el violonchelo sube desde abajo a contestarlas; luego camináis juntos. En la segunda parte tu melodía descansa en una nota larga tras otra mientras el violonchelo solo marca dos pasos, y crece sola hasta el trino. Da a las notas largas todo su valor y cuida que las negras de después sigan ligeras.
+rights: Work in the public domain. Arranged for flute and cello for this app from transcriptions of the MuseScore community in the PDMX dataset, given to the public domain (CC0) or marked as in the public domain.
+licence: CC0-1.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 3
+bpm: 69
+beat: 2
+key: F major
+colours: #4a2f1a #e2a35b #fff3e2
+mood: petals
+with: Cellos

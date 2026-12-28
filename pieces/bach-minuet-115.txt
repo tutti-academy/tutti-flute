@@ -1,0 +1,19 @@
+title: Minuet in G minor
+title.es: Minueto en sol menor
+subtitle: From the notebook for Anna Magdalena Bach, BWV Anh. 115 · originally for harpsichord
+subtitle.es: Del cuaderno de Anna Magdalena Bach, BWV Anh. 115 · original para clave
+composer: Christian Petzold
+collection: Counterpoint
+form: two voices
+about: The sad sister of the most famous minuet of all, the one in G major: both were written by Christian Petzold, an organist in Dresden, and for a long time people believed that they were by Bach. The harp comes down one step in each bar, slowly, and you fall from the top over it. Join the first two notes, and let the third go. In the second part the music finds a major key and opens; the loudest place is the high one at the fourth bar. Then the darkness comes back, very softly, with a figure of four notes that you play twice, the second time one step higher.
+about.es: El hermano triste del minueto más famoso de todos, el de sol mayor: los dos son de Christian Petzold, un organista de Dresde, y durante mucho tiempo se creyó que eran de Bach. El arpa baja un escalón en cada compás, despacio, y tú caes desde lo alto por encima. Une las dos primeras notas y deja ir la tercera. En la segunda parte la música encuentra una tonalidad mayor y se abre; el sitio más fuerte es el agudo del cuarto compás. Después vuelve la oscuridad, muy suave, con una figura de cuatro notas que tocas dos veces, la segunda un escalón más arriba.
+rights: Work in the public domain. Arranged for flute and harp for this app from transcriptions of the MuseScore community in the PDMX dataset, given to the public domain (CC0) or marked as in the public domain.
+licence: CC0-1.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 3
+bpm: 108
+beat: 1
+key: G minor
+colours: #2a2f45 #8fa3d6 #eef2ff
+mood: fireflies
+with: Harp
