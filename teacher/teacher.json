@@ -1296,7 +1296,7 @@
           "help": [
             {
               "if": "It sounds dull",
-              "do": "Look at the right little finger: it likes to lift. It has to be curved, and pressing its key. It stays there in nearly every note, and helps to hold the flute."
+              "do": "First the lips: turn the head joint a little out or in until it clears. And then the right little finger: it likes to lift, and in nearly every note it has to be pressing its key."
             }
           ]
         },
@@ -1332,7 +1332,7 @@
           ]
         },
         {
-          "says": "And into its case, always: nearly all the broken flutes were on a bed, on a stand or on a chair. Before playing, wash your hands, for sugar makes the pads stick."
+          "says": "And into its case, always: nearly all the broken flutes were on a bed, on a stand or on a chair. Before playing, rinse your mouth and wash your hands, for sugar makes the pads stick."
         },
         {
           "says": "Do it now with yours. It takes one minute, and you will do it every day.",
@@ -1431,7 +1431,7 @@
           "clap": {"music": "C5 C5 C5 r | C5 C5 C5 r", "bpm": 76}
         },
         {
-          "says": "One of them sounds. Listen, with your feet walking.",
+          "says": "One of these rhythms sounds. Listen, with your feet walking.",
           "ask": {
             "ask": "What have you heard?",
             "say": ["Short, short, long", "Long, short, short", "Long, long"],
@@ -1527,7 +1527,7 @@
           "ask": {
             "ask": "Which note is this?",
             "say": ["A", "G", "B"],
-            "why": "It is in the space between the two lines.",
+            "why": "It is in the space between the second line and the third one.",
             "music": "A4:4"
           }
         },
@@ -1908,7 +1908,7 @@
       "title": "Low F and B flat",
       "steps": [
         {
-          "says": "That new note was F: the whole left hand, and the right index finger.",
+          "says": "That new note was F: the thumb and three fingers of the left hand, and the right index finger.",
           "show": {"press": ["t", "l1", "l2", "l3", "r1", "eb"]}
         },
         {"says": "Place G, and then F.", "find": {"notes": [67, 65]}},
@@ -2101,7 +2101,7 @@
           "says": "Listen well.",
           "ask": {
             "ask": "Which notes are these?",
-            "say": ["A low G and a high G", "Two different notes, G and D", "The same note twice"],
+            "say": ["A low G and a high G", "Two different notes, G and D", "The same G twice"],
             "why": "They have the same name because the ear hears them as twins. It is called an octave.",
             "music": "G4:2 G5:2",
             "hear": true,
@@ -2402,7 +2402,7 @@
         {
           "says": "It is done with the head: pulling it out a little, or pushing it in, always with a twist.",
           "ask": {
-            "ask": "You sound higher than the piano. What do you do?",
+            "ask": "Your flute sounds higher in pitch than the piano. What do you do?",
             "say": ["Pull the head out a little", "Push the head in", "Blow harder"],
             "why": "A longer tube sounds lower. A few millimetres are enough."
           }
@@ -2592,9 +2592,9 @@
         {
           "says": "Listen how G sharp pulls towards A.",
           "ask": {
-            "ask": "Which one sounds as if it had to go on?",
-            "say": ["It stops on G sharp, and wants to go up", "It stops on A, at home"],
-            "why": "It is half a step from home, and it is called the leading note.",
+            "ask": "How does this tune end?",
+            "say": ["On G sharp, wanting to go up to A", "On A, at rest"],
+            "why": "It is a semitone below A, and it is called the leading note.",
             "music": "A4 B4 C5 B4 | A4 B4 G#4:2",
             "hear": true,
             "bpm": 80
@@ -2659,9 +2659,9 @@
         {
           "says": "It has two names.",
           "ask": {
-            "ask": "In a piece in E minor, how is it usually written?",
-            "say": ["D sharp", "E flat", "F flat"],
-            "why": "It rises to E, so it is called D sharp. In B flat major, it is E flat."
+            "ask": "What else is E flat called?",
+            "say": ["D sharp", "D flat", "F flat"],
+            "why": "It is one key with two names: D sharp when the tune goes up to E, and E flat when the key signature has flats."
           }
         },
         {
@@ -2710,10 +2710,10 @@
           "clap": {"music": "C5 C5:0.5 C5 C5:0.5 | C5 C5:0.5 C5:1.5", "meter": [6, 8], "bpm": 100}
         },
         {
-          "says": "What goes wrong: the short one arrives too soon, and the skip becomes a march.",
+          "says": "The usual mistake: the short one arrives too soon, and then all of them come out equal. Listen to this one.",
           "ask": {
-            "ask": "In which one do you hear the skip in three?",
-            "say": ["Six-eight: long-short, long-short", "Four-four: all alike"],
+            "ask": "What are you hearing?",
+            "say": ["Long and short, as it should be", "All of them equal"],
             "why": "The long one lasts double. Think of three little ones inside each step.",
             "music": "G4 G4:0.5 A4 A4:0.5 | B4 B4:0.5 G4:1.5",
             "meter": [6, 8],
@@ -2796,7 +2796,7 @@
         {
           "says": "It is the finger that everybody forgets, also people who have played for years.",
           "ask": {
-            "ask": "In which middle notes does the left index finger lift, with the rest down?",
+            "ask": "In the second octave, in which notes does the left index finger lift while the other fingers of that hand stay down?",
             "say": ["In D and in E flat", "In E and in F", "In all of them"],
             "why": "In E it comes back. From E flat to E: index finger down, right ring finger up."
           }
@@ -2844,7 +2844,7 @@
         {
           "says": "What goes wrong: the dot is cut short, and the little note comes too soon.",
           "ask": {
-            "ask": "Is the dot here, or are they equal?",
+            "ask": "The first two notes: is there a dot, or are they equal?",
             "say": ["There is a dot: long and short", "They are equal"],
             "why": "Feel the second beat inside the long note: the short one comes after it, and not with it.",
             "music": "B4:1.5 A4:0.5 G4 A4 | B4:4",
@@ -2888,8 +2888,8 @@
         {
           "says": "That note before the bar line is an upbeat. It is like the step one takes to jump.",
           "ask": {
-            "ask": "Where is the strong note here?",
-            "say": ["The second one, after the bar line", "The one at the beginning", "The last one"],
+            "ask": "Which is the first strong note?",
+            "say": ["The second one, just after the bar line", "The very first one", "The third one"],
             "why": "The bar line is written just before what weighs.",
             "music": "D4 | G4 A4 B4 | G4:2"
           }
@@ -2965,7 +2965,7 @@
           "ask": {
             "ask": "How does it sound?",
             "say": ["In minor, darker", "In major, as always"],
-            "why": "Only one note in each bar has gone down half a step, and the whole tune has changed its face.",
+            "why": "Only the third note has gone down, half a step, and the whole tune has changed its face.",
             "music": "D4 E4 F4 D4 | D4 E4 F4 D4",
             "hear": true,
             "bpm": 80
@@ -2978,7 +2978,7 @@
         {
           "says": "The third note of the scale decides it.",
           "ask": {
-            "ask": "And this one?",
+            "ask": "And this tune, is it in major or in minor?",
             "say": ["Major", "Minor"],
             "why": "From G to B there are two whole steps: major.",
             "music": "G4 A4 B4 G4 | D5 B4 G4:2",
@@ -3028,7 +3028,7 @@
         {
           "says": "With the thumb on B flat, all the notes that use the thumb work as before, except two.",
           "ask": {
-            "ask": "Which ones does it spoil?",
+            "ask": "Which notes does it spoil?",
             "say": ["B natural and high F sharp", "G and A", "All the low ones"],
             "why": "If one of them is near, use one and one, or the lever."
           }
@@ -3036,16 +3036,16 @@
         {
           "says": "B flat major: two flats, and no B natural.",
           "ask": {
-            "ask": "Which one do you choose for the whole piece?",
-            "say": ["The thumb, and I leave it there", "A different one each time", "The lever"],
-            "why": "The thumb does not move from there, and the right hand is free."
+            "ask": "What do you play B flat with, in the whole piece?",
+            "say": ["With the thumb, and I leave it there", "With a different one each time", "With the lever"],
+            "why": "The thumb only lifts for C, and returns to that key. The right hand is free."
           }
         },
         {
           "says": "A, B flat, B, C: by half steps.",
           "ask": {
-            "ask": "And here?",
-            "say": ["The lever", "The thumb"],
+            "ask": "What do you play B flat with here?",
+            "say": ["With the lever", "With the thumb"],
             "why": "The thumb would have to slide between B flat and B, and it would be heard. The lever only lets go.",
             "music": "A4 Bb4 B4 C5"
           }
@@ -3195,7 +3195,7 @@
           "show": {"press": ["t", "l1", "l2", "l3", "r1", "r2", "r3", "c"]}
         },
         {
-          "says": "The little finger has three keys on the foot. Touch them: E flat, C sharp, C.",
+          "says": "The little finger has three keys on the foot, and one more if your flute goes down to B. Touch these three: E flat, C sharp, C.",
           "find": {"parts": ["eb", "cs", "c"]}
         },
         {
@@ -3516,7 +3516,7 @@
           "help": [
             {
               "if": "High E cracks",
-              "do": "It is not your fault: on many flutes a key is missing to help it. Try to lift the right little finger. It is safer, though a little higher; each flute is different."
+              "do": "It is not your fault: on many flutes a key is missing to help it. Try to lift the right little finger. It is safer, though a little lower in pitch; each flute is different."
             }
           ]
         },
@@ -3652,7 +3652,7 @@
           "ask": {
             "ask": "Does this one go with the beat, or off the beat?",
             "say": ["Off the beat", "With the beat"],
-            "why": "After the first note, all the others fall in the air between two steps.",
+            "why": "Between the first note and the last one, all of them fall between two steps.",
             "music": "G4:0.5 B4 B4 A4 A4:0.5 | G4:4",
             "hear": true,
             "bpm": 88
@@ -3683,21 +3683,21 @@
         {
           "says": "It is called an appoggiatura. It is written small, but it is the important one.",
           "ask": {
-            "ask": "How are the two played?",
+            "ask": "How do you play the appoggiatura and the note after it?",
             "say": [
-              "Lean on the first, and let the second go, softer and slurred",
-              "The first one, very quick and soft",
+              "Lean on the appoggiatura, and let the other go, softer and slurred",
+              "The appoggiatura, very quick and soft",
               "Both alike, with tongue"
             ],
             "why": "Like a sigh: all the weight at the beginning. The tongue only touches the first."
           }
         },
         {
-          "says": "Quantz, who taught the king of Prussia the flute, said how long it lasts.",
+          "says": "It takes its time from the note on which it leans: half of it, and two thirds if that note has a dot.",
           "ask": {
             "ask": "Before a minim, how long does the appoggiatura last?",
             "say": ["Half of it: one beat", "As little as possible", "The whole minim"],
-            "why": "It takes half of the note that follows, and two thirds if that note has a dot. In other periods it is shorter."
+            "why": "Two beats: one for the appoggiatura, and one for the note."
           }
         },
         {
@@ -3882,8 +3882,8 @@
         {
           "says": "It is the most stubborn note of the flute. If it breaks, it is not out of clumsiness.",
           "ask": {
-            "ask": "Which thumb does it need?",
-            "say": ["That of B natural, always", "That of B flat", "None"],
+            "ask": "In the highest F sharp, on which key does the left thumb go?",
+            "say": ["On the B natural one", "On the B flat one", "On neither"],
             "why": "With the thumb on the B flat key it goes flat, or does not come out. Look at it before the passage."
           }
         },
@@ -4310,13 +4310,8 @@
           "why": "Half of the air goes in and half goes out. That is why the direction matters so much."
         },
         {
-          "ask": "The flute is made of metal. Why does it belong to the woodwind?",
-          "say": ["Because it was made of wood, and because of how it sounds", "Because its case is made of wood", "Because it is lighter than a trumpet", "Because it is played with the fingers"],
-          "why": "Its sound does not come from the lips, as in the brass."
-        },
-        {
-          "ask": "What has to be done when you finish playing?",
-          "say": ["Dry it inside with a cloth", "Leave it assembled in the sun", "Wash it with soap", "Oil the keys"],
+          "ask": "What do you do with the flute when you finish playing?",
+          "say": ["Dry the three pieces inside with a cloth", "Dry only the head joint", "Put it away as it is: the case dries it", "Leave it assembled on its stand"],
           "why": "The damp swells the pads, and then the keys do not close."
         },
         {
@@ -4325,29 +4320,24 @@
           "why": "A rod that is bent a little stops several keys."
         },
         {
-          "ask": "You sound higher than the others. What do you do with the head joint?",
+          "ask": "Your flute sounds higher in pitch than the others, out of tune. What do you do with the head joint?",
           "say": ["Pull it out a little", "Push it in to the end", "Turn it outwards", "Take it off and put it on again"],
-          "why": "A longer tube sounds lower."
+          "why": "A longer tube sounds lower in pitch."
         },
         {
-          "ask": "The flute is cold. How does it sound?",
-          "say": ["Lower than it should", "Higher than it should", "Just as always"],
+          "ask": "The flute is cold. How is its tuning?",
+          "say": ["A little lower than it should", "A little higher than it should", "Just as always"],
           "why": "Warm it with your breath before tuning."
         },
         {
-          "ask": "How does one go up an octave with the same fingers?",
+          "ask": "With the same fingers, how do you go from the low E to the one an octave above?",
           "say": ["With faster air, and a smaller opening of the lips", "Blowing with the cheeks full", "Pressing the flute against the lip", "Turning the flute inwards"],
           "why": "It is the speed of the air that chooses the octave, and not its quantity."
         },
         {
           "ask": "What does the little finger of the right hand do in most notes?",
-          "say": ["It holds the key of E flat open", "It rests in the air", "It holds the weight of the flute", "It closes the foot joint"],
-          "why": "It gives air to the note. In the low D it goes up."
-        },
-        {
-          "ask": "What is a piccolo?",
-          "say": ["A small flute that sounds an octave higher", "A flute for children", "A flute without keys", "The head joint of a flute"],
-          "why": "It reads the same notes with the same fingers."
+          "say": ["It holds the key of E flat open", "It rests in the air", "It holds the weight of the flute", "It closes the key of low C"],
+          "why": "That open hole gives nearly every note a better sound, and better tuning. In low D, and in the D of the fourth line, the finger goes up."
         },
         {
           "ask": "Which is the lowest note of a flute with an ordinary foot joint?",
@@ -4355,9 +4345,82 @@
           "why": "There are longer foot joints, which reach the B under it."
         },
         {
-          "ask": "You have eaten something sweet. What do you do before playing?",
-          "say": ["Rinse the mouth before playing", "Nothing, it does not matter", "Blow harder so that it is cleaned"],
-          "why": "Sugar sticks to the pads, and the keys start to click."
+          "ask": "You have just eaten something sweet. Why should you rinse your mouth before playing?",
+          "say": ["Sugar goes in with the breath, and the pads stick", "The sound comes out lower", "The lips slip on the plate"],
+          "why": "And the keys start to click. Washing your hands helps, too."
+        }
+      ]
+    },
+    {
+      "id": "playing",
+      "title": "Playing your flute",
+      "says": "What to do with the fingers, the lips and the air when something does not come out",
+      "level": 2,
+      "questions": [
+        {
+          "ask": "The D of the fourth line sounds dull. What do you look at first?",
+          "say": ["Whether the left index finger is up", "Whether the right ring finger is up", "Whether the left thumb is up"],
+          "why": "In that D, and in the E flat beside it, the left index finger opens its key."
+        },
+        {
+          "ask": "Which finger of the right hand makes F sharp, besides the little one?",
+          "say": ["The ring finger", "The index finger", "The middle finger"],
+          "why": "The index finger makes F."
+        },
+        {
+          "ask": "You want a low note, and it jumps to the octave above. What do you do?",
+          "say": ["Slower air, and the lips a little more open", "Faster air, and the lips tighter", "Press the keys harder"],
+          "why": "The octave is chosen by the speed of the air."
+        },
+        {
+          "ask": "The key signature has two flats, B and E. On which of its two keys had the left thumb better go?",
+          "say": ["On the B flat one, for the whole piece", "On the B natural one, and every B flat with the right index finger", "On a different one each time"],
+          "why": "The thumb only lifts for C, and returns to the same key."
+        },
+        {
+          "ask": "You make a long note louder. What happens to its pitch if you do nothing?",
+          "say": ["It goes up", "It goes down", "Nothing"],
+          "why": "To keep it in its place, aim the air a little lower as you grow."
+        },
+        {
+          "ask": "You have played a G sharp, and the lower notes after it come out badly. Why, most likely?",
+          "say": ["The left little finger has stayed down", "The left thumb has stayed down", "The flute is cold"],
+          "why": "Its key opens a hole that has to be closed for the rest."
+        },
+        {
+          "ask": "You need to breathe, and there is no rest. Where does the time come from?",
+          "say": ["From the end of the long note before it", "From the first note after it", "The beat stops until you are ready"],
+          "why": "The note is a little shorter, and the next one arrives on time."
+        },
+        {
+          "ask": "The key signature has two sharps. Which notes do you play sharp?",
+          "say": ["Every F and every C", "Every B and every E", "Only the F of the top line and the C"],
+          "why": "High or low, in the whole piece."
+        },
+        {
+          "ask": "From C to D, in the middle of the staff, another note is heard for a moment. Why?",
+          "say": ["Some finger arrives later than the others", "There is too much air", "The tongue is too soft"],
+          "why": "Nearly all the fingers move at once. Slowly, until they arrive together."
+        },
+        {
+          "ask": "Low D does not sound, and the others do. What do you check first?",
+          "say": ["That each finger closes its key completely", "That the head joint is well in", "That you blow as hard as you can"],
+          "why": "One key badly closed is enough. If low E sounds and low D does not, look at the right ring finger."
+        },
+        {
+          "ask": "The C sharp of the third space nearly always sounds a little too high in pitch. How do you bring it down?",
+          "say": ["Aiming the air a little lower", "Blowing harder", "Pressing the flute against the lip"],
+          "why": "It has nearly every key open, and so the lips have to lead it."
+        },
+        {
+          "ask": "One bar goes wrong every time. What helps most?",
+          "say": ["That bar alone, slowly, and then with those beside it", "The whole piece from the beginning, again and again", "The whole piece, faster"],
+          "why": "It is repeated only where it is needed, and then it is sewn to the rest."
+        },
+        {
+          "ask": "Four notes under a slur. On which ones do you use the tongue?",
+          "say": ["Only on the first one", "On all four", "On the first and the third"],
+          "why": "The air does not stop, and the fingers do the rest."
         }
       ]
     },
@@ -4388,7 +4451,7 @@
         {
           "ask": "What tune begins like this? Read it in your head.",
           "say": ["Frère Jacques", "Mary Had a Little Lamb", "Twinkle, Twinkle, Little Star", "When the Saints Go Marching In"],
-          "why": "Each little idea is said twice: that is why it works as a canon.",
+          "why": "Each idea comes twice, and they all sound well together: that is why it is sung as a canon.",
           "music": "G4 A4 B4 G4 | G4 A4 B4 G4 | B4 C5 D5:2 | B4 C5 D5:2",
           "key": 1,
           "meter": [4, 4],
@@ -4451,7 +4514,7 @@
         {
           "ask": "What tune begins like this? Read it in your head.",
           "say": ["Mary Had a Little Lamb", "Ode to Joy", "Jingle Bells", "Twinkle, Twinkle, Little Star"],
-          "why": "Down three steps and up again, and the first note three times.",
+          "why": "Two steps down and up again, and the first note three times.",
           "music": "B4 A4 G4 A4 | B4 B4 B4:2 | A4 A4 A4:2 | B4 D5 D5:2",
           "key": 1,
           "meter": [4, 4],
@@ -4483,79 +4546,6 @@
           "key": 1,
           "meter": [4, 4],
           "bpm": 126
-        }
-      ]
-    },
-    {
-      "id": "flute-and-its-music",
-      "title": "The flute and its music",
-      "says": "Who made it as it is, who played it, and the works that you will meet",
-      "level": 3,
-      "questions": [
-        {
-          "ask": "Who designed the flute as it is played today?",
-          "say": ["Theobald Boehm", "Adolphe Sax", "Antonio Stradivari", "Bartolomeo Cristofori"],
-          "why": "In 1847, after many trials. He was a flautist and a goldsmith."
-        },
-        {
-          "ask": "What was a flute like in the time of Bach?",
-          "say": ["Of wood, with a single key", "Of silver, with many keys", "Of glass, without holes", "Of brass, with valves"],
-          "why": "It is called traverso, and many people play it again."
-        },
-        {
-          "ask": "Which king was a flautist, and composed for the flute?",
-          "say": ["Frederick the Great, of Prussia", "Louis XIV, of France", "Philip II, of Spain", "Charles III, of Spain"],
-          "why": "He played almost every evening, with the best musicians of his court."
-        },
-        {
-          "ask": "Who was his teacher, and wrote a famous book about how to play the flute?",
-          "say": ["Johann Joachim Quantz", "Johann Sebastian Bach", "Georg Philipp Telemann", "Antonio Vivaldi"],
-          "why": "It came out in 1752, and it is still read to know how music was played then."
-        },
-        {
-          "ask": "Who wrote “Syrinx”, for a flute alone?",
-          "say": ["Claude Debussy", "Gabriel Fauré", "Georges Bizet", "Maurice Ravel"],
-          "why": "In 1913. Syrinx is the nymph who was turned into reeds, and Pan made his flute with them."
-        },
-        {
-          "ask": "From which work is the Badinerie of Bach?",
-          "say": ["From his second orchestral suite", "From the Brandenburg Concertos", "From the Well-Tempered Clavier", "From the Saint Matthew Passion"],
-          "why": "It is the last movement, and its name means a joke."
-        },
-        {
-          "ask": "In which opera is the “Dance of the Blessed Spirits”?",
-          "say": ["Orpheus and Eurydice, by Gluck", "The Magic Flute, by Mozart", "Carmen, by Bizet", "The Barber of Seville, by Rossini"],
-          "why": "Orpheus reaches the place of the happy souls, and the flute sings over the strings."
-        },
-        {
-          "ask": "Mozart wrote a concerto for flute and another instrument. Which one?",
-          "say": ["The harp", "The bassoon", "The viola", "The horn"],
-          "why": "For a duke who played the flute and his daughter, who played the harp."
-        },
-        {
-          "ask": "How many fantasias for flute alone did Telemann write?",
-          "say": ["Twelve", "Six", "Three", "Twenty-four"],
-          "why": "Each one in a different key, and with several short movements."
-        },
-        {
-          "ask": "Which work begins with a flute completely alone?",
-          "say": ["Prelude to the Afternoon of a Faun, by Debussy", "The Fifth Symphony, by Beethoven", "The Four Seasons, by Vivaldi", "The Blue Danube, by Strauss"],
-          "why": "It comes down from a C sharp and goes up again, twice, without anybody under it."
-        },
-        {
-          "ask": "In which instrument does Bizet put the melody of the entr’acte before the third act of Carmen?",
-          "say": ["The flute, over the harp", "The trumpet, over the drums", "The violin, over the piano", "The oboe, over the guitar"],
-          "why": "It is one of the best known solos of the orchestra."
-        },
-        {
-          "ask": "Who is considered the father of the French school of the flute?",
-          "say": ["Paul Taffanel", "Hector Berlioz", "Camille Saint-Saëns", "Jules Massenet"],
-          "why": "He taught in Paris, and his method, finished by Gaubert, is still used everywhere."
-        },
-        {
-          "ask": "What did Bach write for a flute without anybody else?",
-          "say": ["A partita in A minor", "Twenty-four caprices", "An opera", "Nothing"],
-          "why": "Four dances where a single line is heard as if they were several."
         }
       ]
     }

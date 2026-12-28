@@ -47,7 +47,7 @@ The flute drawn with keys, where one touches the positions, has no first little 
 
 ## Not there yet
 
-- [ ] **More exams**, and more questions in the ones there are (`exams`). They need no drawing and no music, only knowing what is worth asking: the works of the course, one by one; the composers who wrote for the flute; what a piece asks for in each style
+- [ ] **More questions** in the exams (`exams`): they need no drawing and no music, only asking only what somebody needs to play or to read better, in words that are understood without having seen the lesson (“What is worth asking”, in [the design of the exams](https://github.com/tutti-academy/tutti-academy.github.io/blob/master/docs/design/exams.md)). Nothing about composers, dates or other instruments. What is asked nowhere yet: checking the cork with the mark of the rod, greasing the joints or not, leaving the flute in the sun or in a car, a pad that sticks
 - [ ] Low B, for flutes with a B foot, and the notes above high C
 - [ ] Fingerings for trills, one by one. Only the one from C to D is in a lesson
 - [ ] Curved heads and small flutes, for children
