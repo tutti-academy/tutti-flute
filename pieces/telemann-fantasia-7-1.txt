@@ -4,6 +4,7 @@ subtitle: D major · Alla francese
 subtitle.es: Re mayor · Alla francese
 composer: Georg Philipp Telemann
 collection: Solo flute
+form: fugue
 about: A whole French overture for a single flute: solemn dotted notes, a fugue that runs in 3/8, and the solemn part again. It is long and has both its repeats: spare your lips and choose your breaths.
 about.es: Una obertura francesa entera para una sola flauta: notas con puntillo solemnes, una fuga que corre en 3/8 y otra vez la parte solemne. Es larga y lleva sus dos repeticiones: cuida los labios y elige dónde respirar.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.

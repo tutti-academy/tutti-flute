@@ -4,6 +4,7 @@ subtitle: BWV 962
 subtitle.es: BWV 962
 composer: Attributed to J. S. Bach
 collection: Repertoire
+form: fugue
 about: In three voices: you take one and the piano the other two. When the theme enters in another voice, make room for it.
 about.es: A tres voces: tú llevas una y el piano, las otras dos. Cuando entra el tema en otra voz, déjale sitio.
 rights: Work in the public domain. Transcribed by Mike Magatagan.

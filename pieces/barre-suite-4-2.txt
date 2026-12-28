@@ -4,6 +4,7 @@ subtitle: B minor · Allemande
 subtitle.es: Si menor · Alemanda
 composer: Michel de La Barre
 collection: Flute duets
+form: two voices
 about: It opens in thirds and soon breaks into a conversation: where one flute has semiquavers the other waits, so hand them over without a gap. Look ahead before each repeat, because the second ending goes somewhere else.
 about.es: Empieza en terceras y enseguida se vuelve conversación: donde una flauta tiene semicorcheas la otra espera, así que pásaselas sin dejar hueco. Mira lo que viene antes de cada repetición, porque la segunda casilla va a otro sitio.
 rights: Work in the public domain, from the pieces for two flutes without bass of 1711. Edition by Franz-Rudolf Kuhnen (noten.kuhnen-musik.de), CC BY-SA 3.0, brought into this app under the same licence.

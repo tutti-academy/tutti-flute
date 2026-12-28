@@ -4,6 +4,7 @@ subtitle: A minor · Vivace
 subtitle.es: La menor · Vivace
 composer: Georg Philipp Telemann
 collection: Flute duets
+form: two voices, canon
 about: Short motifs that break off, with silences for the other flute to fill in. Play it with somebody: on your own it is full of holes, and together there is none left.
 about.es: Motivos cortos que se interrumpen, con silencios para que los llene la otra flauta. Tócalo con alguien: a solas está lleno de huecos y juntos no queda ninguno.
 rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.

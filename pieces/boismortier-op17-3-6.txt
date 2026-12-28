@@ -4,6 +4,7 @@ subtitle: C major · Gavottes
 subtitle.es: Do mayor · Gavotas
 composer: Joseph Bodin de Boismortier
 collection: Flute duets
+form: two voices, canon
 about: A tiny canon to begin with, two bars apart, then a second gavotte in C minor, and the first again. The dotted figure is the whole joke: long note long, short note late.
 about.es: Un canon diminuto para empezar, a dos compases de distancia, después una segunda gavota en Do menor, y la primera otra vez. La figura con puntillo es toda la broma: la larga bien larga y la corta, tarde.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.

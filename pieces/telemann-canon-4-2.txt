@@ -4,6 +4,7 @@ subtitle: G minor · Piacevole non largo
 subtitle.es: Sol menor · Piacevole non largo
 composer: Georg Philipp Telemann
 collection: Flute duets
+form: two voices, canon
 about: Pleasant and not too slow, in G minor. It is the most ornate of the slow movements: count in quavers at first, so that the small values fall where they should.
 about.es: Agradable y no muy lento, en Sol menor. Es el más adornado de los movimientos lentos: cuenta primero en corcheas para que los valores pequeños caigan donde deben.
 rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.

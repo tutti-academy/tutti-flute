@@ -4,6 +4,7 @@ subtitle: B minor · Fugue
 subtitle.es: Si menor · Fuga
 composer: Michel de La Barre
 collection: Flute duets
+form: two voices, fugue
 about: A fugue for only two, walking in crotchets. Whenever the opening tune appears, whoever has it should come forward a little and the other should make room.
 about.es: Una fuga para dos nada más, que camina en negras. Cuando aparezca el tema del principio, quien lo tenga que dé un paso al frente y la otra que le haga sitio.
 rights: Work in the public domain, from the pieces for two flutes without bass of 1711. Edition by Franz-Rudolf Kuhnen (noten.kuhnen-musik.de), CC BY-SA 3.0, brought into this app under the same licence.

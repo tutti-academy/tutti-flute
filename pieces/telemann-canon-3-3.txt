@@ -4,6 +4,7 @@ subtitle: D major · Allegro assai
 subtitle.es: Re mayor · Allegro assai
 composer: Georg Philipp Telemann
 collection: Flute duets
+form: two voices, canon
 about: A jig with four beats of three quavers. Only one bar separates the two flutes, so they are always treading on each other’s heels. Tongue lightly and look ahead.
 about.es: Una giga de cuatro pulsos de tres corcheas. Solo un compás separa a las dos flautas, así que van siempre pisándose los talones. Lengua ligera y la vista por delante.
 rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.

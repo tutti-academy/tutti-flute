@@ -4,6 +4,7 @@ subtitle: BWV 986 · Allegro
 subtitle.es: BWV 986 · Allegro
 composer: Johann Sebastian Bach
 collection: Repertoire
+form: two voices
 about: The first movement of the concerto Bach arranged for keyboard. Here the harp plays the guitar part of the arrangement.
 about.es: Primer movimiento del concierto que Bach arregló para teclado. Aquí el arpa hace la guitarra del arreglo.
 rights: Work in the public domain. Transcribed by Mike Magatagan.

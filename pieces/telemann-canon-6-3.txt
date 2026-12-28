@@ -4,6 +4,7 @@ subtitle: A minor · Allegro assai
 subtitle.es: La menor · Allegro assai
 composer: Georg Philipp Telemann
 collection: Flute duets
+form: two voices, canon
 about: Three quavers felt in one, and two silent bars that must be counted. The middle section goes to A major and climbs to the high notes.
 about.es: Tres corcheas que se sienten a uno, y dos compases de silencio que hay que contar. El centro pasa a La mayor y sube a los agudos.
 rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.

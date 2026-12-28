@@ -4,6 +4,7 @@ subtitle: BWV 1015 · Andante un poco
 subtitle.es: BWV 1015 · Andante un poco
 composer: Johann Sebastian Bach
 collection: Repertoire
+form: canon
 about: A canon: the pianist’s right hand repeats what you play while the left never stops.
 about.es: Un canon: la mano derecha del piano repite lo que tú tocas mientras la izquierda no para.
 rights: Work in the public domain. Transcribed by Mike Magatagan.

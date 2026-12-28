@@ -4,6 +4,7 @@ subtitle: E minor · Adagio
 subtitle.es: Mi menor · Adagio
 composer: Georg Philipp Telemann
 collection: Flute duets
+form: two voices, canon
 about: E minor. Dotted rhythms and wide leaps that sound like sighs. Make the short notes really short and late, and let the other flute finish its sentence in your silences.
 about.es: Mi menor. Puntillos y saltos amplios que suenan a suspiros. Haz las notas cortas muy cortas y tardías, y deja que la otra flauta acabe su frase en tus silencios.
 rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.

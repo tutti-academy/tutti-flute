@@ -4,6 +4,7 @@ subtitle: A minor · Grave and Vivace
 subtitle.es: La menor · Grave y Vivace
 composer: Georg Philipp Telemann
 collection: Solo flute
+form: two voices
 about: Eleven slow, free bars, like someone about to tell a story, and then a Vivace in two voices: your flute plays both the low one and the high one. Give each its own colour.
 about.es: Once compases lentos y libres, como quien empieza a contar algo, y de pronto un Vivace a dos voces: tu flauta hace la grave y la aguda. Toca cada una con su propio color.
 rights: Work in the public domain. LilyPond edition by Llorenç Lledó, CC BY-SA 4.0, brought into this app.

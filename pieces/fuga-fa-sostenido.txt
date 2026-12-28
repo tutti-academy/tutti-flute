@@ -4,6 +4,7 @@ subtitle: BWV 859
 subtitle.es: BWV 859
 composer: Johann Sebastian Bach
 collection: Repertoire
+form: fugue
 about: From the first book of The Well-Tempered Clavier, in four voices. The flute comes in last: count your rests carefully.
 about.es: Del primer libro del Clave bien temperado, a cuatro voces. La flauta entra la última: cuenta bien los compases de espera.
 rights: Work in the public domain. Transcribed by Mike Magatagan.

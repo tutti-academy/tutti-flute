@@ -4,6 +4,7 @@ subtitle: A major · Scherzando
 subtitle.es: La mayor · Scherzando
 composer: Georg Philipp Telemann
 collection: Flute duets
+form: two voices, canon
 about: A joke in 6/8: semiquavers jump around a note that keeps still, and it sounds like two flutes in one. In the middle the sharps go away, to A minor and C major, and then they come back.
 about.es: Una broma en 6/8: las semicorcheas saltan alrededor de una nota que no se mueve, y parecen dos flautas en una. En medio desaparecen los sostenidos, en La menor y Do mayor, y luego vuelven.
 rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.

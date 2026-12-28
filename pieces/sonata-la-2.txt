@@ -4,6 +4,7 @@ subtitle: BWV 1015 · Allegro assai
 subtitle.es: BWV 1015 · Allegro assai
 composer: Johann Sebastian Bach
 collection: Repertoire
+form: counterpoint
 about: Busy fingers and little rest. Begin slowly and work it up.
 about.es: Mucho dedo y poco descanso. Empieza despacio y ve subiendo.
 rights: Work in the public domain. Transcribed by Mike Magatagan.

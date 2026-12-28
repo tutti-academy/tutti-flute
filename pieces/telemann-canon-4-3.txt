@@ -4,6 +4,7 @@ subtitle: D minor · Presto
 subtitle.es: Re menor · Presto
 composer: Georg Philipp Telemann
 collection: Flute duets
+form: two voices, canon
 about: It starts in the middle of the bar, like a gavotte. Halfway through it moves to D major and the sun comes out; then the opening returns.
 about.es: Empieza en mitad del compás, como una gavota. A medio camino pasa a Re mayor y sale el sol; después vuelve el comienzo.
 rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.

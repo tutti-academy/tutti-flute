@@ -4,6 +4,7 @@ subtitle: BWV 1015 · Presto
 subtitle.es: BWV 1015 · Presto
 composer: Johann Sebastian Bach
 collection: Repertoire
+form: fugue
 about: The finale, fast and fugal. With the repeat written out.
 about.es: El final, rápido y fugado. Con la repetición escrita.
 rights: Work in the public domain. Transcribed by Mike Magatagan.

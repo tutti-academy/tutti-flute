@@ -1,0 +1,17 @@
+title: Two Voices in Love
+title.es: Dos voces enamoradas
+subtitle: In the murmur of the night
+subtitle.es: En el murmullo de la noche
+composer: José Amuedo
+collection: Repertoire
+form: two voices
+about: A flute alone that plays two people: one speaks down low, the other answers an octave higher, and at the end they say it together. Give each a colour of its own. After the long note it grows restless, with short notes that climb a step each time; then everything stops, and the tune comes back very softly. Leave a real silence before the last two notes.
+about.es: Una flauta sola que hace de dos personas: una habla abajo, la otra le contesta una octava más arriba, y al final lo dicen juntas. Dale a cada una su color. Después de la nota larga se inquieta, con notas cortas que suben un escalón cada vez; luego todo se para y la melodía vuelve muy bajito. Deja un silencio de verdad antes de las dos últimas notas.
+rights: Work by José Amuedo, under the CC BY-SA licence.
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 80
+beat: 1
+key: A minor
+colours: #1b1f4a #8a5fa8 #ffd9c4
+mood: fireflies

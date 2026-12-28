@@ -4,6 +4,7 @@ subtitle: BWV 1000
 subtitle.es: BWV 1000
 composer: Johann Sebastian Bach
 collection: Repertoire
+form: fugue
 about: Written for the lute, here played by a harp, and very demanding: many repeated notes and few places to breathe.
 about.es: Escrita para laúd, que aquí es un arpa, y muy exigente: muchas notas repetidas y pocas pausas para respirar.
 rights: Work in the public domain. Transcribed by Mike Magatagan.

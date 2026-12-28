@@ -4,6 +4,7 @@ subtitle: BWV 1015 · Andante
 subtitle.es: BWV 1015 · Andante
 composer: Johann Sebastian Bach
 collection: Repertoire
+form: counterpoint
 about: A quiet conversation between the flute and the pianist’s two hands.
 about.es: Una conversación tranquila entre la flauta y las dos manos del piano.
 rights: Work in the public domain. Transcribed by Mike Magatagan.

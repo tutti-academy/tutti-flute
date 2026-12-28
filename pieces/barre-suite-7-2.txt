@@ -4,6 +4,7 @@ subtitle: A major · Allemande
 subtitle.es: La mayor · Alemanda
 composer: Michel de La Barre
 collection: Flute duets
+form: two voices
 about: The busiest piece of the suite, full of semiquavers that pass from one flute to the other. Study it slowly with a clear tongue, and it will end up sounding like laughter.
 about.es: La pieza más atareada de la suite, llena de semicorcheas que pasan de una flauta a la otra. Estúdiala despacio y con la lengua clara, y acabará sonando a risa.
 rights: Work in the public domain, from the pieces for two flutes without bass of 1713. Edition by Franz-Rudolf Kuhnen (noten.kuhnen-musik.de), CC BY-SA 3.0, brought into this app under the same licence.

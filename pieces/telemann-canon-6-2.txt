@@ -4,6 +4,7 @@ subtitle: B♭ major · Soave
 subtitle.es: Si bemol mayor · Soave
 composer: Georg Philipp Telemann
 collection: Flute duets
+form: two voices, canon
 about: Sweetly, in B flat major. Waves of semiquavers slurred in pairs over a slow swing of four beats. It has the only p and f that Telemann wrote in the whole book.
 about.es: Con dulzura, en Si bemol mayor. Olas de semicorcheas ligadas de dos en dos sobre un balanceo lento de cuatro pulsos. Tiene los únicos p y f que Telemann escribió en todo el libro.
 rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.

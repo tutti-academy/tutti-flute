@@ -4,6 +4,7 @@ subtitle: G minor · Prélude
 subtitle.es: Sol menor · Preludio
 composer: Michel de La Barre
 collection: Flute duets
+form: two voices, canon
 about: The second flute waits two bars and then says exactly what the first has said. Later it is the second that leads. Learn one part and you nearly know both: change places the next time.
 about.es: La segunda flauta espera dos compases y dice exactamente lo que ha dicho la primera. Más adelante es la segunda la que manda. Aprende una parte y casi sabrás las dos: la próxima vez, cambiad.
 rights: Work in the public domain, from the pieces for two flutes without bass of 1711. Edition by Franz-Rudolf Kuhnen (noten.kuhnen-musik.de), CC BY-SA 3.0, brought into this app under the same licence.

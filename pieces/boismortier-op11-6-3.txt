@@ -4,6 +4,7 @@ subtitle: C major · Allemande
 subtitle.es: Do mayor · Alemanda
 composer: Joseph Bodin de Boismortier
 collection: Flute duets
+form: two voices
 about: The densest counterpoint of the book: while one flute holds, the other moves, and at once the other way round. Learn both parts, for each only makes sense with the other in your ear.
 about.es: El contrapunto más apretado del libro: mientras una flauta sostiene, la otra se mueve, y enseguida al revés. Aprende las dos voces: cada una solo se entiende con la otra en el oído.
 rights: Work in the public domain. LilyPond edition by Nicolas Sceaux (nenuvar), CC BY-SA 4.0, brought into this app and compared note by note with the engraving of 1727; the accidentals, repeats and marks are those of the edition, and this score is under the same licence.

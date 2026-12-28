@@ -4,6 +4,7 @@ subtitle: D minor · Vivace ma moderato
 subtitle.es: Re menor · Vivace ma moderato
 composer: Georg Philipp Telemann
 collection: Flute duets
+form: two voices, canon
 about: Lively, but not too much, says Telemann. The small notes before the long ones lean on the harmony, and the slurs change places all the time: read them carefully before the notes.
 about.es: Vivo, pero no demasiado, dice Telemann. Las notas pequeñas antes de las largas se apoyan en la armonía, y las ligaduras cambian de sitio todo el tiempo: léelas con cuidado antes que las notas.
 rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.

@@ -4,6 +4,7 @@ subtitle: BWV 986 · Adagio
 subtitle.es: BWV 986 · Adagio
 composer: Johann Sebastian Bach
 collection: Repertoire
+form: two voices
 about: The slow movement, very brief: time to make every note sing.
 about.es: El movimiento lento, muy breve: tiempo para cantar cada nota.
 rights: Work in the public domain. Transcribed by Mike Magatagan.

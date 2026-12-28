@@ -4,6 +4,7 @@ subtitle: B minor · Cantabile
 subtitle.es: Si menor · Cantabile
 composer: Georg Philipp Telemann
 collection: Flute duets
+form: two voices, canon
 about: To be sung, in B minor. Each phrase starts just before the bar and rests on a long note; the trills belong to the tune and should not hurry it.
 about.es: Para cantarlo, en Si menor. Cada frase empieza justo antes del compás y descansa en una nota larga; los trinos son parte de la melodía y no deben apurarla.
 rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.

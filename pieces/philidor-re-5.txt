@@ -4,6 +4,7 @@ subtitle: Fugue
 subtitle.es: Fuga
 composer: Anne Danican Philidor
 collection: Sonatas
+form: fugue
 about: The finale: a cheeky tune with a run of semiquavers in its tail, thrown from the flute to the bassoon and back. Keep the quavers short and the runs come easily.
 about.es: El final: un tema descarado con una carrera de semicorcheas en la cola, que va de la flauta al fagot y vuelve. Haz cortas las corcheas y las carreras saldrán solas.
 rights: Work in the public domain, from the first book of pieces of 1712. Flute and bass from the edition by Franz-Rudolf Kuhnen (noten.kuhnen-musik.de), CC BY-SA 3.0, compared note by note with the engraving of 1712 and corrected in four places. Our own keyboard part, after the composer’s figures, CC BY-SA 4.0.

@@ -4,6 +4,7 @@ subtitle: G major · Allegro
 subtitle.es: Sol mayor · Allegro
 composer: Georg Philipp Telemann
 collection: Flute duets
+form: two voices, canon
 about: A country dance with a tune that keeps coming back. As the second flute goes one bar behind, every accent of yours is heard twice: play them clearly.
 about.es: Una danza de pueblo con una melodía que vuelve una y otra vez. Como la segunda flauta va un compás por detrás, cada acento tuyo se oye dos veces: tócalos claros.
 rights: Old edition in the public domain: XIIX Canons mélodieux, ou VI Sonates en duo, by Telemann (Paris, 1738), copied note by note for this app and compared bar by bar with the edition by Johan Tufvesson.

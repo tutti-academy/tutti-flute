@@ -4,6 +4,7 @@ subtitle: BWV 986 · Allegro
 subtitle.es: BWV 986 · Allegro
 composer: Johann Sebastian Bach
 collection: Repertoire
+form: two voices
 about: The finale, a jig: three notes to a beat and no rushing.
 about.es: El final, a ritmo de giga: tres notas por pulso y sin correr.
 rights: Work in the public domain. Transcribed by Mike Magatagan.
