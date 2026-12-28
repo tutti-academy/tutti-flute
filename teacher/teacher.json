@@ -373,7 +373,7 @@
     {
       "id": "three-notes",
       "level": 1,
-      "title": "Three notes",
+      "title": "First sounds: B, A and G",
       "aim": "You make the flute sound, and play your first tunes with B, A and G.",
       "listen": "Listen to the beginning of each note: it comes from the tongue, and there is no puff of air before it.",
       "sound": [],
@@ -400,7 +400,7 @@
     {
       "id": "first-notes",
       "level": 1,
-      "title": "The first five notes",
+      "title": "Five notes, from G to D",
       "aim": "You play from G to D with a steady sound, and start each note with the tongue.",
       "listen": "Listen to the end of each note: it should stop, not fall.",
       "sound": ["x.long.G.major.5.tongued"],
@@ -428,7 +428,7 @@
     {
       "id": "the-break",
       "level": 1,
-      "title": "From C to D: the break",
+      "title": "From C to D: the change of fingers",
       "aim": "You go from C to D and back without a bump, although nearly every finger moves.",
       "listen": "Listen between C and D: there should be no third note in the middle.",
       "sound": ["x.long.A.major.5.tongued"],
@@ -559,7 +559,7 @@
     {
       "id": "two-flats",
       "level": 3,
-      "title": "Two flats: E flat joins in",
+      "title": "Two flats: B flat major and G minor",
       "aim": "You play in B flat major and in G minor, and E flat no longer takes you by surprise.",
       "listen": "Listen to middle E flat: if it sounds stuffy, the left first finger has not lifted.",
       "sound": ["x.long.G.minor.1.tongued"],
@@ -600,7 +600,7 @@
     {
       "id": "low-c",
       "level": 3,
-      "title": "The very bottom: low C",
+      "title": "Low C",
       "aim": "You go down to low C and it speaks at once, softly too.",
       "listen": "Listen to the start of low C: if it takes a moment to come, use slower air, not more of it.",
       "sound": ["x.long.C.major.2.tongued"],
@@ -614,7 +614,7 @@
     {
       "id": "singing-line",
       "level": 3,
-      "title": "Singing like a voice",
+      "title": "Vibrato and phrasing",
       "aim": "You play a song so that one can almost understand the words.",
       "listen": "Listen to the repeated notes: a singer would never give two of them the same weight.",
       "sound": ["x.swell.C.major.1.tongued"],
@@ -628,7 +628,7 @@
     {
       "id": "triplets",
       "level": 3,
-      "title": "Three against two",
+      "title": "Triplets",
       "aim": "You change from two notes in a beat to three and back without the beat moving.",
       "listen": "Listen to the second note of each triplet: it is the one that always runs.",
       "sound": ["x.swell.D.minor.1.tongued"],
@@ -656,7 +656,7 @@
     {
       "id": "concert-hall",
       "level": 3,
-      "title": "From the concert hall",
+      "title": "Tunes from operas and ballets",
       "aim": "You play the great tunes of the opera and the ball, and the orchestra plays with you.",
       "listen": "Listen to where each phrase is going, and arrive there with the sound still growing.",
       "sound": ["x.swell.G.minor.1.tongued"],
@@ -711,7 +711,7 @@
     {
       "id": "playing-alone",
       "level": 3,
-      "title": "Playing alone",
+      "title": "Pieces for flute alone",
       "aim": "You hold a whole piece on your own: the pulse, the harmony and the silences are yours.",
       "listen": "Listen to the pulse during the long notes: nobody else is going to keep it for you.",
       "sound": ["x.octaves.D.minor.1.legato"],
@@ -724,7 +724,7 @@
     {
       "id": "baroque-ornaments",
       "level": 4,
-      "title": "Trills and leaning notes",
+      "title": "Baroque trills and appoggiaturas",
       "aim": "You begin a baroque trill from the note above, and lean on the appoggiaturas before you let them go.",
       "listen": "Listen to the first note of the trill: it clashes with the bass, and that is the beauty of it.",
       "sound": ["x.semitones.C.chromatic.1.legato"],
@@ -738,7 +738,7 @@
     {
       "id": "trills-in-time",
       "level": 4,
-      "title": "Trills that keep time",
+      "title": "Short trills in quick music",
       "aim": "You play short trills in a quick movement without losing the beat.",
       "listen": "Listen to the note after the trill: if it is late, the trill had one turn too many.",
       "sound": ["x.semitones.Bb.chromatic.1.legato"],
@@ -804,7 +804,7 @@
     {
       "id": "the-top",
       "level": 4,
-      "title": "Singing in the high notes",
+      "title": "The highest notes, also soft",
       "aim": "You sing from high F up to A and B, and you can also do it softly.",
       "listen": "Listen to the colour of the high notes: they should be the same voice, only higher.",
       "sound": ["x.octaves.G.major.1.legato", "x.swell.G.major.2.tongued"],
@@ -817,7 +817,7 @@
     {
       "id": "slow-movements",
       "level": 4,
-      "title": "The great slow movements",
+      "title": "Slow movements",
       "aim": "You keep a slow melody alive from its first note to its last, with nothing to hide behind.",
       "listen": "Listen to the long notes: each one should be going somewhere, even when nothing moves.",
       "sound": ["x.swell.C.major.2.tongued"],
@@ -831,7 +831,7 @@
     {
       "id": "dance-tunes",
       "level": 4,
-      "title": "Quick dances without a rest",
+      "title": "Quick dances: jigs and hornpipes",
       "aim": "You play a jig or a hornpipe up to speed and still have air at the end.",
       "listen": "Listen to the pulse and not to the notes: the quavers should roll by themselves.",
       "sound": ["x.long.D.major.2.tongued"],
@@ -858,7 +858,7 @@
     {
       "id": "french-sound",
       "level": 4,
-      "title": "The French sound",
+      "title": "French music and the colours of the sound",
       "aim": "You change the colour of the sound without changing how loud it is, above all in the low notes.",
       "listen": "Listen to the vowel inside the sound: first “ah”, then “oh”, then “oo”.",
       "sound": ["x.swell.Eb.major.2.tongued"],
@@ -887,7 +887,7 @@
     {
       "id": "bach-in-company",
       "level": 5,
-      "title": "Bach, one voice among others",
+      "title": "Bach with other instruments",
       "aim": "You keep your line going for pages, and you know when the tune is yours and when it is not.",
       "listen": "Listen to the other parts: when they have the tune, give way without losing your sound.",
       "sound": ["x.swell.G.minor.2.tongued"],
@@ -900,7 +900,7 @@
     {
       "id": "alone-with-bach",
       "level": 5,
-      "title": "Alone on a stage",
+      "title": "Bach for flute alone",
       "aim": "You carry a great work for flute alone, and find in it where to breathe and where to wait.",
       "listen": "Listen to where the harmony rests: that is where the breaths are, not where the air runs out.",
       "sound": ["x.octaves.A.minor.1.legato"],
@@ -913,7 +913,7 @@
     {
       "id": "rubato",
       "level": 5,
-      "title": "Stealing time and giving it back",
+      "title": "Rubato",
       "aim": "You bend the time for the sake of the melody and still arrive together with the piano.",
       "listen": "Listen to the bass of the piano: it walks steadily, and only you go early or late.",
       "sound": ["x.octaves.Eb.major.1.legato"],
@@ -925,7 +925,7 @@
     {
       "id": "fugues-alone",
       "level": 5,
-      "title": "A fugue for one player",
+      "title": "Fugues for flute alone",
       "aim": "You play two and three voices with one flute, and whoever listens can follow each of them.",
       "listen": "Listen to the voice that is waiting: it has to be remembered while the other one speaks.",
       "sound": ["x.octaves.Fs.minor.1.legato"],
@@ -939,7 +939,7 @@
     {
       "id": "whole-flute",
       "level": 5,
-      "title": "The flute from end to end",
+      "title": "The whole range, at full speed",
       "aim": "You go from the bottom to the top at full speed, and there is no corner of the flute left to fear.",
       "listen": "Listen to the joins between the octaves: the public should not notice that there are any.",
       "sound": ["x.octaves.B.minor.1.legato"],
@@ -956,7 +956,7 @@
     {
       "id": "last-mile",
       "level": 5,
-      "title": "The last mile",
+      "title": "Studying the hardest pages on your own",
       "aim": "You study by yourself, with the hardest pages of the course, and you decide when each one is ready.",
       "listen": "Listen as if it were somebody else’s playing: what would you say to them?",
       "sound": ["x.octaves.F.minor.1.legato"],
@@ -971,7 +971,7 @@
   "lessons": [
     {
       "id": "first-sound",
-      "title": "The first sound, with the head alone",
+      "title": "The first sound, with the head joint alone",
       "steps": [
         {
           "says": "Your flute comes in three pieces. Today you need only one: the head, the one with a single hole and no keys.",
@@ -1034,7 +1034,7 @@
     },
     {
       "id": "two-sounds",
-      "title": "Two sounds in one piece",
+      "title": "Practising the sound with the head joint",
       "steps": [
         {
           "says": "Take the head again and look for yesterday’s sound. Do not hurry: some days it takes a while to come.",
@@ -1077,7 +1077,7 @@
     },
     {
       "id": "meet-the-flute",
-      "title": "Your flute, piece by piece",
+      "title": "Putting the flute together",
       "steps": [
         {
           "says": "Today the three pieces come together. Put the case on a table or on the floor, never on your knees.",
@@ -1141,7 +1141,7 @@
     },
     {
       "id": "hold-it",
-      "title": "Holding it without squeezing",
+      "title": "How to hold the flute",
       "steps": [
         {
           "says": "The flute goes to your right. Look at my shoulders: they are low. My head turns a little to the left, and the flute comes to me.",
@@ -1201,7 +1201,7 @@
     },
     {
       "id": "each-finger",
-      "title": "Each finger, its key",
+      "title": "Where each finger goes",
       "steps": [
         {
           "says": "Flute players count from the index finger: one, two, three, four. The thumb is just the thumb. Touch the ones I ask for.",
@@ -1308,7 +1308,7 @@
     },
     {
       "id": "dry-it",
-      "title": "Drying it, every time",
+      "title": "Drying the flute after playing",
       "steps": [
         {
           "says": "You have just played, and there is water inside the flute: your breath, like the mist on a cold window. Under each key there is a soft pad, and if it is left wet every day, it swells and the key no longer closes."
@@ -1350,7 +1350,7 @@
     },
     {
       "id": "b-a-g",
-      "title": "B, A and G",
+      "title": "Playing B, A and G",
       "steps": [
         {
           "says": "You know B already. Add the middle finger of the left hand, and the note goes down one step: A.",
@@ -1399,7 +1399,7 @@
     },
     {
       "id": "long-and-short",
-      "title": "Long and short",
+      "title": "Long notes and short notes",
       "steps": [
         {
           "says": "Stand up and walk on the spot, slowly. Each step is a beat. Say “ta” with each step.",
@@ -1461,7 +1461,7 @@
     },
     {
       "id": "the-tongue",
-      "title": "How a note begins",
+      "title": "Beginning the notes with the tongue",
       "steps": [
         {
           "says": "Put your hand before your mouth and whisper “too”. Do you feel a little knock of air? That is how a note begins.",
@@ -1509,7 +1509,7 @@
     },
     {
       "id": "read-b-a-g",
-      "title": "Three notes on paper",
+      "title": "Reading B, A and G",
       "steps": [
         {
           "says": "Until now you have played by ear. Now you will see where your three notes live. Touch each one.",
@@ -1552,7 +1552,7 @@
     },
     {
       "id": "my-echo",
-      "title": "The echo",
+      "title": "Playing by ear what you hear",
       "steps": [
         {
           "says": "Now I will play, and you will give it back. First, your ears. Listen, and sing it if you want.",
@@ -1596,7 +1596,7 @@
     },
     {
       "id": "steady-air",
-      "title": "Air that does not tremble",
+      "title": "A steady sound: long notes",
       "steps": [
         {
           "says": "A sound is like a line. Today we draw it straight, from the beginning to the end.",
@@ -1636,7 +1636,7 @@
     },
     {
       "id": "without-thumb",
-      "title": "C: the thumb lets go",
+      "title": "C: lifting the thumb",
       "steps": [
         {
           "says": "Play B, and lift only your left thumb. That is C: one finger on top, and the right little one.",
@@ -1673,7 +1673,7 @@
     },
     {
       "id": "c-and-d",
-      "title": "C and D",
+      "title": "Playing C and D",
       "steps": [
         {
           "says": "C had two fingers. D has nearly all of them, and only one is missing on top: the left index finger.",
@@ -1718,7 +1718,7 @@
     },
     {
       "id": "the-staff",
-      "title": "A ladder of five lines",
+      "title": "Reading from G to D on the stave",
       "steps": [
         {
           "says": "Music is written on a ladder of five lines. The higher the note, the higher it lives. Touch them, and listen.",
@@ -1770,7 +1770,7 @@
     },
     {
       "id": "quick-ones",
-      "title": "Two in one step",
+      "title": "Quavers",
       "steps": [
         {
           "says": "Walk, and say it with me: ta, ta, ti-ti, ta. The feet do not run: only the tongue does.",
@@ -1824,7 +1824,7 @@
     },
     {
       "id": "answer-me",
-      "title": "Question and answer",
+      "title": "Inventing an answer to a tune",
       "steps": [
         {
           "says": "In music too there are questions and answers. Listen to this one.",
@@ -1863,7 +1863,7 @@
     },
     {
       "id": "right-hand",
-      "title": "The right hand wakes up",
+      "title": "Placing the right hand",
       "steps": [
         {
           "says": "Until now the right hand hardly played. Say hello to its fingers.",
@@ -1959,7 +1959,7 @@
     },
     {
       "id": "only-that-bar",
-      "title": "The hard bar",
+      "title": "How to practise a hard bar",
       "steps": [
         {
           "says": "Every tune has a bar that bites. Listen to this one: it is in the second bar.",
@@ -1995,7 +1995,7 @@
     },
     {
       "id": "in-a-round",
-      "title": "Two that chase each other",
+      "title": "Playing a canon with somebody",
       "steps": [
         {
           "says": "In a round somebody begins, and somebody else begins the same tune a little later. First, learn the tune.",
@@ -2040,7 +2040,7 @@
     },
     {
       "id": "low-breath",
-      "title": "Breathing low down",
+      "title": "Breathing with the belly",
       "steps": [
         {
           "says": "Lie on the floor with a book on your belly. Breathe so that the book goes up and your chest hardly moves.",
@@ -2072,7 +2072,7 @@
     },
     {
       "id": "upstairs",
-      "title": "The same fingers, one floor up",
+      "title": "Going up an octave with the same fingers",
       "steps": [
         {
           "says": "Play your low G. Now look: this is the G above. Do you see any difference in the fingers? There is none.",
@@ -2116,7 +2116,7 @@
     },
     {
       "id": "e-f-sharp-g",
-      "title": "F sharp, and the first notes above",
+      "title": "E, F sharp and G in the second octave",
       "steps": [
         {
           "says": "F sharp lives between F and G. From G, only the right ring finger comes down, and not the middle one.",
@@ -2161,7 +2161,7 @@
     },
     {
       "id": "over-the-break",
-      "title": "From C to D without a bump",
+      "title": "From C to D without other notes in between",
       "steps": [
         {
           "says": "From C to D eight fingers move. It is the hardest door of the flute, and it opens little by little.",
@@ -2200,7 +2200,7 @@
     },
     {
       "id": "middle-c-sharp",
-      "title": "C sharp, with hardly any fingers",
+      "title": "C sharp",
       "steps": [
         {
           "says": "It is the note of the first days, when only the little finger rested. Now it has a name: C sharp.",
@@ -2288,7 +2288,7 @@
     },
     {
       "id": "find-the-leak",
-      "title": "The detective of leaks",
+      "title": "What to do when a low note does not sound",
       "steps": [
         {
           "says": "When a low note does not come, nearly always a key is a little open, and the air gets out there, as from a hose with a hole. Clue one: go down slowly from B, and stop where the sound breaks. The last finger to come down is the suspect.",
@@ -2329,7 +2329,7 @@
     },
     {
       "id": "three-in-a-bar",
-      "title": "One big, two small",
+      "title": "The waltz: bars of three beats",
       "steps": [
         {
           "says": "Some music walks, and some music turns: ONE, two, three, ONE, two, three. Clap on your knees, and tap here.",
@@ -2377,7 +2377,7 @@
     },
     {
       "id": "in-tune",
-      "title": "In tune with the others",
+      "title": "Tuning with others",
       "steps": [
         {
           "says": "Now an orchestra plays with you. To sound like one, you all start from the same note: A. Touch it and listen.",
@@ -2426,7 +2426,7 @@
     },
     {
       "id": "the-air-chooses",
-      "title": "The air chooses the octave",
+      "title": "Changing octave with the air",
       "steps": [
         {
           "says": "An octave in the lips and not in the hands. You know these two; today they have to come out joined and alike.",
@@ -2469,7 +2469,7 @@
     },
     {
       "id": "by-heart",
-      "title": "For somebody else",
+      "title": "Preparing a small concert",
       "steps": [
         {
           "says": "For your first concert, a piece you like that has come out well for days, and not the hardest one: in front of somebody everything is a little harder. To know it by heart, sing it without the flute, with the names of the notes.",
@@ -2516,7 +2516,7 @@
     },
     {
       "id": "up-to-high-c",
-      "title": "Up to high C",
+      "title": "High A, B and C",
       "steps": [
         {
           "says": "A, B and C above. You know their fingers: they are those of below. Place low A, and then the high one.",
@@ -2609,7 +2609,7 @@
     },
     {
       "id": "plan-the-breath",
-      "title": "Where to breathe",
+      "title": "Choosing where to breathe",
       "steps": [
         {
           "says": "A phrase is said in one breath, like a sentence, and music has commas too: after a long note, or where the tune begins again. Listen to this one, and lift your hand where you would take breath.",
@@ -2689,7 +2689,7 @@
     },
     {
       "id": "two-big-beats",
-      "title": "Six that are two",
+      "title": "Feeling six-eight",
       "steps": [
         {
           "says": "Six quavers, but only two steps: ONE-two-three, FOUR-five-six. Swing from one foot to the other.",
@@ -2873,7 +2873,7 @@
     },
     {
       "id": "the-upbeat",
-      "title": "Beginning before one",
+      "title": "The upbeat",
       "steps": [
         {
           "says": "Many tunes do not begin on the one, but a step before it. Listen: it leans forward.",
@@ -3007,7 +3007,7 @@
     },
     {
       "id": "three-b-flats",
-      "title": "Three B flats, and when to use each",
+      "title": "The three fingerings of B flat",
       "steps": [
         {
           "says": "One and one, the one you know. It works everywhere, and it is never a mistake.",
@@ -3070,7 +3070,7 @@
     },
     {
       "id": "steady-feet",
-      "title": "A beat that does not run",
+      "title": "Keeping the beat in a march",
       "steps": [
         {
           "says": "For somebody to march to your music, the beat cannot run or drag. Tap with the clock, exactly on it.",
@@ -3122,7 +3122,7 @@
     },
     {
       "id": "slur-or-tongue",
-      "title": "Slurred or tongued",
+      "title": "Choosing between slur and tongue",
       "steps": [
         {
           "says": "The curved line is a slur: the tongue only begins the first note, and the air carries the others.",
@@ -3229,7 +3229,7 @@
     },
     {
       "id": "low-notes-ring",
-      "title": "Low notes that ring",
+      "title": "A better sound in the low notes",
       "steps": [
         {
           "says": "A low note can be made of breath, or of metal. Today we look for the metal: dense, and not loud.",
@@ -3265,7 +3265,7 @@
     },
     {
       "id": "two-c-sharps",
-      "title": "The lowest C sharp and the highest",
+      "title": "Lowest C sharp and highest C sharp",
       "steps": [
         {
           "says": "In one everything is closed; in the other, everything is open. They are the two ends of the same tube.",
@@ -3303,7 +3303,7 @@
     },
     {
       "id": "vibrato",
-      "title": "A sound that moves",
+      "title": "Learning vibrato",
       "steps": [
         {
           "says": "Below, a sound that moves in waves; above, a straight one. First one learns the straight one: you have it already.",
@@ -3354,7 +3354,7 @@
     },
     {
       "id": "shape-a-phrase",
-      "title": "A phrase that goes somewhere",
+      "title": "Leading a phrase to its highest point",
       "steps": [
         {
           "says": "Play these notes all alike, as a machine would do it. Everything is right, and it says nothing.",
@@ -3393,7 +3393,7 @@
     },
     {
       "id": "two-or-three",
-      "title": "Two, three, and the beat still",
+      "title": "Going from two notes to three in a beat",
       "steps": [
         {
           "says": "One beat may be cut in two, or in three. The feet notice nothing.",
@@ -3455,7 +3455,7 @@
     },
     {
       "id": "overtones",
-      "title": "Several notes in one tube",
+      "title": "Harmonics: several notes with one fingering",
       "steps": [
         {
           "says": "Close the flute as for low D. Inside that tube there are several notes, one on top of another.",
@@ -3578,7 +3578,7 @@
     },
     {
       "id": "loud-and-soft",
-      "title": "Loud and soft, and always in tune",
+      "title": "Loud and soft without going out of tune",
       "steps": [
         {
           "says": "On the flute, loud goes up and soft goes down. With an orchestra beside you, it is heard at once.",
@@ -3624,7 +3624,7 @@
     },
     {
       "id": "between-the-beats",
-      "title": "Between the beats",
+      "title": "Notes between the beats",
       "steps": [
         {
           "says": "Your foot marks the beat, and you play when it goes up. The foot is the boss: do not let it follow you.",
@@ -3674,7 +3674,7 @@
     },
     {
       "id": "the-leaning-note",
-      "title": "Notes that lean, notes that tremble",
+      "title": "Appoggiatura and Baroque trill",
       "steps": [
         {
           "says": "In the baroque the most beautiful thing is often a clash: a note that does not belong, and that gives way to the one that does.",
@@ -3765,7 +3765,7 @@
     },
     {
       "id": "alone-on-stage",
-      "title": "Alone, with everybody looking",
+      "title": "Nerves, and playing alone in public",
       "steps": [
         {
           "says": "Your heart runs, and your mouth goes dry. It happens to those who play well too: the body gets ready for something important. The first thing nerves steal is the air. Let it all out slowly, and wait for it to come back by itself.",
@@ -3813,7 +3813,7 @@
     },
     {
       "id": "the-trill",
-      "title": "The finger that trills",
+      "title": "How a trill is played",
       "steps": [
         {
           "says": "A trill is two neighbours that take turns, very quickly. In most of them only one finger moves.",
@@ -3910,7 +3910,7 @@
     },
     {
       "id": "two-voices-one-flute",
-      "title": "Two voices in one flute",
+      "title": "Making two voices heard in one line",
       "steps": [
         {
           "says": "A flute plays one note at a time, and even so Bach makes two people be heard. Listen.",
@@ -4037,7 +4037,7 @@
     },
     {
       "id": "soft-and-high",
-      "title": "High, and also softly",
+      "title": "Playing high notes softly",
       "steps": [
         {
           "says": "Up there one plays softly with little air, but fast, through a tiny opening. Begin in the middle, where it is easy: a D that gets thinner until it is a thread, without breaking.",
@@ -4109,7 +4109,7 @@
     },
     {
       "id": "short-and-ringing",
-      "title": "Short, and still ringing",
+      "title": "How a light staccato is played",
       "steps": [
         {
           "says": "Staccato is not a dry note. It is a short one that goes on ringing in the room, like a bell.",
@@ -4166,7 +4166,7 @@
     },
     {
       "id": "colours",
-      "title": "Colours in the same note",
+      "title": "Changing the colour of the sound",
       "steps": [
         {
           "says": "French music does not ask only for louder or softer: it asks for another light, and the same G can be velvet or glass. Velvet: the mouth round inside, as if you said “oh”, and an open, unhurried jet.",
@@ -4202,7 +4202,7 @@
     },
     {
       "id": "too-koo",
-      "title": "Too, koo",
+      "title": "Double tongue: “too-koo”",
       "steps": [
         {
           "says": "When one tongue does not arrive in time, it shares the work: the tip says “too”, and the back says “koo”. First without the flute, whispering, on one breath. Listen whether the two weigh the same.",
@@ -4257,7 +4257,7 @@
     },
     {
       "id": "the-last-note",
-      "title": "The last note: C",
+      "title": "The highest C",
       "steps": [
         {
           "says": "The three left fingers with the little one, and the right index finger. Neither the thumb nor the right little finger.",
