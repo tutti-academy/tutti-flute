@@ -1,0 +1,14 @@
+title: Study of the two pushes
+title.es: Estudio de los dos impulsos
+subtitle: In G major
+subtitle.es: En Sol mayor
+composer: Tutti Academy
+collection: Studies
+about: A dance in 6/8 that swings in threes and skips in twos and ones. In the middle it falls asleep, with a long and a short note in each push, and then it dances again up to the high G.
+about.es: Una danza en 6/8 que se columpia de tres en tres y salta con dos y una. En el centro se queda dormida, con una nota larga y una corta en cada impulso, y luego vuelve a bailar hasta el Sol agudo.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 84
+beat: 1.5
+colours: #17394a #6fb3a8 #fff1c9

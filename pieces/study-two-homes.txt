@@ -1,0 +1,14 @@
+title: Study of two homes
+title.es: Estudio de las dos casas
+subtitle: D major and B minor
+subtitle.es: Re mayor y Si menor
+composer: Tutti Academy
+collection: Studies
+about: The same two sharps and two homes: it begins in D major, goes to B minor with its A sharp, and comes back. The changes from C sharp to D, in the middle and above, come up again and again.
+about.es: Los mismos dos sostenidos y dos casas: empieza en Re mayor, se va a Si menor con su La sostenido, y vuelve. Los cambios de Do sostenido a Re, en medio y arriba, salen una y otra vez.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 4
+bpm: 88
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

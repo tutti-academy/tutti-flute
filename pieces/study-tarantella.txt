@@ -1,0 +1,14 @@
+title: Tarantella for the tongue
+title.es: Tarantela para la lengua
+subtitle: Triple tongue
+subtitle.es: Triple picado
+composer: Tutti Academy
+collection: Studies
+about: A dance in A minor for the triple tongue: three strokes on each note, scales with a stroke for each one, and in the middle a corner of C major with slurs of two and one, where the tongue gets its breath back.
+about.es: Una danza en La menor para el triple picado: tres golpes en cada nota, escalas con un golpe para cada una, y en el centro un rincón de Do mayor con ligaduras de dos y una, donde la lengua se recupera.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 5
+bpm: 84
+beat: 1.5
+colours: #17394a #6fb3a8 #fff1c9

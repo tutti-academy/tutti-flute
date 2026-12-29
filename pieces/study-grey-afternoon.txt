@@ -1,0 +1,14 @@
+title: Study in C minor
+title.es: Estudio en Do menor
+subtitle: A flat, and two kinds of B
+subtitle.es: El La bemol, y dos clases de Si
+composer: Tutti Academy
+collection: Studies
+about: A slow waltz for the left hand: A flat goes to B flat when the tune sinks, and to B natural when it wants to go home. The middle opens into E flat major, as when it stops raining for a while.
+about.es: Un vals lento para la mano izquierda: el La bemol va al Si bemol cuando la melodía se hunde, y al Si natural cuando quiere volver a casa. El centro se abre a Mi bemol mayor, como cuando deja de llover un rato.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 92
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

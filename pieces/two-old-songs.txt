@@ -1,0 +1,14 @@
+title: Two old songs on three notes
+title.es: Dos canciones antiguas con tres notas
+subtitle: Hot cross buns, and By the light of the moon
+subtitle.es: Hot cross buns y Au clair de la lune
+composer: Traditional
+collection: Songs
+about: The cry of an English bun seller, and the beginning of a French song that has been sung for more than two hundred years. The first one comes back at the end.
+about.es: El pregón de un vendedor de bollos inglés y el principio de una canción francesa que se canta desde hace más de doscientos años. La primera vuelve al final.
+rights: Traditional tunes of England and France, in the public domain. This setting was written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 76
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

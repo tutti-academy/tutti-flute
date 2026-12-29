@@ -1,0 +1,14 @@
+title: Study for two strokes of the tongue
+title.es: Estudio para dos golpes de lengua
+subtitle: Two on each note, then one
+subtitle.es: Dos por nota, y luego una
+composer: Tutti Academy
+collection: Studies
+about: It begins with two strokes on each note, which is where the tongue learns, and little by little the fingers ask for one each. In the middle, in B minor, there are slurs to rest on.
+about.es: Empieza con dos golpes en cada nota, que es donde aprende la lengua, y poco a poco los dedos van pidiendo uno para cada uno. En el centro, en Si menor, hay ligaduras para descansar.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 5
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

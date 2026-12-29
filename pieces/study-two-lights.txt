@@ -1,0 +1,14 @@
+title: Study: two lights
+title.es: Estudio: dos luces
+subtitle: The same line, in two colours
+subtitle.es: La misma línea, en dos colores
+composer: Tutti Academy
+collection: Studies
+about: Written to look for colours. The tune appears three times: dark and low, bright an octave higher, and at the end divided between the two. In the middle, a passage by whole tones, without a home, as in the French music of around 1900.
+about.es: Escrito para buscar colores. La melodía aparece tres veces: oscura y grave, clara una octava más arriba, y al final repartida entre las dos. En medio hay un pasaje por tonos enteros, sin casa, como en la música francesa de hacia 1900.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 4
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

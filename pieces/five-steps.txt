@@ -1,0 +1,14 @@
+title: Up and down five steps
+title.es: Arriba y abajo por cinco escalones
+subtitle: Study of slurs from G to D
+subtitle.es: Estudio de ligaduras de Sol a Re
+composer: Tutti Academy
+collection: Studies
+about: Slurs of two notes, up and down from G to D. The middle part begins at the top, and the first one comes back at the end.
+about.es: Ligaduras de dos notas, arriba y abajo de Sol a Re. La parte del centro empieza por lo más alto, y la primera vuelve al final.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

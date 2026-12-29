@@ -1,0 +1,14 @@
+title: Two balconies
+title.es: Dos balcones
+subtitle: Study of leaps
+subtitle.es: Estudio de saltos
+composer: Tutti Academy
+collection: Studies
+about: One person sings from the balcony below and another from the one above, and the same flute has to be both. In the middle, the chords open like a fan; at the end the two voices meet.
+about.es: Una persona canta desde el balcón de abajo y otra desde el de arriba, y la misma flauta tiene que ser las dos. En el centro, los acordes se abren como un abanico; al final las dos voces se encuentran.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 96
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

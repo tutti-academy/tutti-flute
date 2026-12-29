@@ -1,0 +1,14 @@
+title: Fog
+title.es: Niebla
+subtitle: Slow study on the whole-tone scale
+subtitle.es: Estudio lento sobre la escala de tonos
+composer: Tutti Academy
+collection: Studies
+about: A slow piece that never quite arrives, because its scale has six equal steps and none of them is home. Play it plain first. Then it can be painted: wind in the first phrase, flutter at the top, the voice under the last notes.
+about.es: Una pieza lenta que nunca acaba de llegar, porque su escala tiene seis pasos iguales y ninguno es la casa. Tócala primero con sonido liso. Luego se puede pintar: viento en la primera frase, frullato en lo alto, la voz bajo las últimas notas.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 5
+bpm: 63
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: Study of leaning notes
+title.es: Estudio de las apoyaturas
+subtitle: In E minor
+subtitle.es: En Mi menor
+composer: Tutti Academy
+collection: Studies
+about: A slow dance in three time with an appoggiatura at the end of nearly every phrase: long ones, which take two beats, and short ones in the middle. It is learnt first without them.
+about.es: Una danza lenta en tres por cuatro, con una apoyatura al final de casi todas las frases: largas, que ocupan dos tiempos, y cortas en la parte del centro. Se aprende primero sin ellas.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 4
+bpm: 76
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

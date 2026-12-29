@@ -1,0 +1,14 @@
+title: Study in A flat major, in fourths
+title.es: Estudio en La bemol mayor, en cuartas
+subtitle: Four flats, and F minor in the middle
+subtitle.es: Cuatro bemoles, y Fa menor en el centro
+composer: Tutti Academy
+collection: Studies
+about: A waltz that sets out with a leap of a fourth. The seventh chords come down and climb between the phrases, and in the middle the light goes: F minor, with its E natural.
+about.es: Un vals que echa a andar con un salto de cuarta. Los acordes de séptima suben y bajan entre frase y frase, y en el centro se va la luz: Fa menor, con su Mi natural.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 4
+bpm: 100
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: Study of the even fingers
+title.es: Estudio de los dedos iguales
+subtitle: In G major
+subtitle.es: En Sol mayor
+composer: Tutti Academy
+collection: Studies
+about: Pairs of notes that swing back and forth, a little lower each time, as when a door is left moving. In the middle it goes down to E minor, and before coming home the pairs go by twice as fast.
+about.es: Parejas de notas que se balancean, cada vez un poco más abajo, como una puerta que se queda moviéndose. En el centro baja a Mi menor, y antes de volver a casa las parejas pasan el doble de rápido.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

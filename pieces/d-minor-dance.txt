@@ -1,0 +1,14 @@
+title: Dance in D Minor
+title.es: Danza en Re menor
+subtitle: Study in C sharp and staccato
+subtitle.es: Estudio de Do sostenido y picado
+composer: Tutti Academy
+collection: Studies
+about: A dance in three with two notes joined and one short, and a C sharp that wants to go up to D.
+about.es: Danza a tres con dos notas ligadas y una corta, y un Do sostenido que quiere subir al Re.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 100
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

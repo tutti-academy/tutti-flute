@@ -1,0 +1,14 @@
+title: One breath, many touches
+title.es: Un soplo, muchos toques
+subtitle: Study for the tongue, with G, A and B
+subtitle.es: Estudio para la lengua, con Sol, La y Si
+composer: Tutti Academy
+collection: Studies
+about: A page for the tongue with three notes. Each long note is followed by the same note, tongued, on the same air. In the last part come the quavers.
+about.es: Una página para la lengua con tres notas. A cada nota larga le sigue la misma nota, picada, en el mismo aire. En la última parte llegan las corcheas.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

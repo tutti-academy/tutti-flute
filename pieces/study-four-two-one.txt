@@ -1,0 +1,14 @@
+title: Study: four times, twice, once
+title.es: Estudio: cuatro veces, dos, una
+subtitle: The light tongue in A minor
+subtitle.es: La lengua ligera en La menor
+composer: Tutti Academy
+collection: Studies
+about: Written for this study. In the first part each note sounds four times; in the second, twice; in the third, only once, and with wide leaps. The tongue learns first, and the fingers catch up with it.
+about.es: Escrito para este estudio. En la primera parte cada nota suena cuatro veces; en la segunda, dos; en la tercera, una sola, y con saltos grandes. Primero aprende la lengua, y luego la alcanzan los dedos.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 4
+bpm: 76
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

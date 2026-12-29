@@ -1,0 +1,14 @@
+title: Evening in B Flat
+title.es: Atardecer en Si bemol
+subtitle: Study in long slurs
+subtitle.es: Estudio de ligaduras largas
+composer: Tutti Academy
+collection: Studies
+about: A slow study in B flat major that joins the notes with E flat and climbs, without haste, to the high B flat.
+about.es: Estudio lento en Si bemol mayor que une las notas con el Mi bemol y sube, sin prisa, hasta el Si bemol agudo.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

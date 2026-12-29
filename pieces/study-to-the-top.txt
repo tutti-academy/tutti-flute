@@ -1,0 +1,14 @@
+title: Study: to the top and back
+title.es: Estudio: hasta arriba y vuelta
+subtitle: High A, B flat and B
+subtitle.es: La, Si bemol y Si agudos
+composer: Tutti Academy
+collection: Studies
+about: Three climbs from the middle of the flute, one to A, another to B flat and another to B, and none of them stays there. The last page comes down softly to the lowest G.
+about.es: Tres subidas desde el centro de la flauta, una al La, otra al Si bemol y otra al Si, y ninguna se queda allí. El final baja en suave hasta el Sol más grave.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 4
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

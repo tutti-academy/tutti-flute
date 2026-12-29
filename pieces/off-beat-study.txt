@@ -1,0 +1,14 @@
+title: While the foot goes up
+title.es: Mientras el pie sube
+subtitle: In D minor
+subtitle.es: En Re menor
+composer: Tutti Academy
+collection: Studies
+about: A dance that almost never comes in with the foot. First short notes between the beats, then long ones that go over them. In the middle, in F major, the tune climbs from one syncopation to the next.
+about.es: Una danza que casi nunca entra con el pie. Primero, notas cortas entre los pulsos; luego, largas que pasan por encima. En el centro, en Fa mayor, la melodía sube de síncopa en síncopa.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 96
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

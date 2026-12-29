@@ -1,0 +1,14 @@
+title: Study: one long line
+title.es: Estudio: una línea larga
+subtitle: For the slow movement
+subtitle.es: Para el movimiento lento
+composer: Tutti Academy
+collection: Studies
+about: Slow phrases of two bars that grow from a low note, each one a little further than the one before. There are no difficulties for the fingers, and so there is nothing to hide behind.
+about.es: Frases lentas de dos compases que crecen desde una nota grave, cada una un poco más lejos que la anterior. No hay dificultades para los dedos, y por eso no hay nada detrás de lo que esconderse.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 4
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

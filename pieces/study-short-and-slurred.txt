@@ -1,0 +1,14 @@
+title: Study of the short note and the slur
+title.es: Estudio de la nota corta y la ligadura
+subtitle: In F major
+subtitle.es: En Fa mayor
+composer: Tutti Academy
+collection: Studies
+about: Two short notes and two joined ones, in nearly every bar: they stand still and they run. In the middle it goes to D minor, with its C sharp, and comes back smiling.
+about.es: Dos notas cortas y dos unidas, en casi todos los compases: se plantan y corren. En el centro pasa a Re menor, con su Do sostenido, y vuelve sonriendo.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

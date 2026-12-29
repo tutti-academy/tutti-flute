@@ -1,0 +1,14 @@
+title: Study: a jig with its breaths
+title.es: Estudio: una jig con sus respiraciones
+subtitle: Two slurred, one short
+subtitle.es: Dos ligadas, una corta
+composer: Tutti Academy
+collection: Studies
+about: A jig in D written for this study. It carries a breath every two or four bars, always after a crotchet, to learn to take air without the step noticing. The third part goes down low, softer.
+about.es: Una jig en Re escrita para este estudio. Lleva una respiración cada dos o cuatro compases, siempre después de una negra, para aprender a tomar aire sin que el paso lo note. La tercera parte baja a lo grave, más suave.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 4
+bpm: 132
+beat: 1.5
+colours: #17394a #6fb3a8 #fff1c9

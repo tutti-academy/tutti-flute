@@ -1,0 +1,14 @@
+title: Near and far
+title.es: Cerca y lejos
+subtitle: Study in D major, loud and soft
+subtitle.es: Estudio en Re mayor, fuerte y suave
+composer: Tutti Academy
+collection: Studies
+about: A little minuet in which everything is said twice: once as if you were in front of whoever listens, and once as if you played from the next room. With the two sharps of D major, F and C, all the way.
+about.es: Un pequeño minueto en el que todo se dice dos veces: una como si estuvieras delante de quien escucha y otra como si tocaras desde la habitación de al lado. Con los dos sostenidos de Re mayor, Fa y Do, de principio a fin.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 88
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

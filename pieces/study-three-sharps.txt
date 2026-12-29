@@ -1,0 +1,14 @@
+title: Study in A major, in thirds
+title.es: Estudio en La mayor, en terceras
+subtitle: C sharp, F sharp, G sharp
+subtitle.es: Do, Fa y Sol sostenidos
+composer: Tutti Academy
+collection: Studies
+about: Thirds that come down like steps and a scale that goes back up. In the middle the same three sharps turn into F sharp minor, and the light changes without the signature changing.
+about.es: Terceras que bajan como peldaños y una escala que vuelve a subir. En el centro, los mismos tres sostenidos se vuelven Fa sostenido menor, y cambia la luz sin que cambie la armadura.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

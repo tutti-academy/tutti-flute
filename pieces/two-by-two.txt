@@ -1,0 +1,14 @@
+title: Two by two
+title.es: De dos en dos
+subtitle: First study of slurs, with G, A, B and C
+subtitle.es: Primer estudio de ligaduras, con Sol, La, Si y Do
+composer: Tutti Academy
+collection: Studies
+about: One touch of the tongue for every two notes. The first part comes back at the end, and in the middle each bar of slurs is answered by a long note.
+about.es: Un toque de lengua por cada dos notas. La primera parte vuelve al final, y en el centro a cada compás de ligaduras le responde una nota larga.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

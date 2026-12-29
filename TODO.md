@@ -8,13 +8,19 @@ Open an [issue](https://github.com/tutti-academy/tutti-flute/issues) and tell it
 
 - [ ] **Fingerings** (`teacher/teacher.json`, `positions`): the thirty-seven notes from low C to the highest one. They come from the usual tables. Would you teach another one first, above all in the third octave?
 - [ ] **Advice on each note** (`says`, beside each position): is it what you would say to a student?
-- [ ] **The lessons** (`lessons`): seventy-two, written from old methods and from what teachers publish, and not yet tried with students. Is something said too early, too late or badly? Above all:
+- [ ] **The lessons** (`lessons`): three hundred and two, in five years, written from old methods, from the syllabuses of conservatoires and from what teachers publish. Each one was gone over by somebody who had not written it, and none has been tried yet with students. Is something said too early, too late or badly? Above all:
   - [ ] The first week: is the head alone enough for one lesson, or for three? Does a child of eight get through a page alone?
   - [ ] The base of the left index finger, and the right thumb below the first finger or between the first and the second: schools differ
-  - [ ] Vibrato: from the belly, from the throat, or as it is told now, from both without squeezing
-  - [ ] High E without the right little finger, and which finger works the trill key from C to D
+  - [ ] Vibrato (`vibrato-first`, year 4): the order of its steps, and whether two waves in a beat is right for the first class
+  - [ ] High E without the right little finger, how many minutes a day in the third octave, and the high B flat and B in year 4
+  - [ ] Staccato that begins from “ha”, before the tongue (`short-and-ringing`); the syllables and the speeds of double and triple tongue
+  - [ ] Trills: B–C with the thumb, D–E with the right ring finger alone, E–F sharp with the index finger, and which finger works the first trill key
+  - [ ] The long lever for B flat with small hands, and bending a note a quarter of a tone
+  - [ ] Harmonics as the way to the high F and G, and to find colours
+  - [ ] Where one breathes in the long tunes: the commas were put at the ends of phrases, on paper
+  - [ ] The marks of the exam of playing that closes each year (`trial`)
   - [ ] Turning the flute, the lips or the jaw, to put a note in tune
-- [ ] **The order of the course** (`course`): forty-one units, from B, A and G to a whole partita. Is any step too high?
+- [ ] **The order of the course** (`course`): fifty-four units, from the head joint alone to a whole partita, each one resting on the course of reading and theory of the same year (`needs`). Is any step too high?
 - [ ] **Advice on each piece** (`notes`): one sentence before playing it. Is that what one trips over?
 - [ ] **The questions of the exams** (`exams`): is each answer the right one, and are the others clearly wrong? Would you ask it?
 
@@ -62,11 +68,10 @@ The flute drawn with keys, where one touches the positions, has no first little 
 
 - [ ] **More questions** in the exams (`exams`): they need no drawing and no music, only asking only what somebody needs to play or to read better, in words that are understood without having seen the lesson (“What is worth asking”, in [the design of the exams](https://github.com/tutti-academy/tutti-academy.github.io/blob/master/docs/design/exams.md)). Nothing about composers, dates or other instruments. What is asked nowhere yet: checking the cork with the mark of the rod, greasing the joints or not, leaving the flute in the sun or in a car, a pad that sticks
 - [ ] Low B, for flutes with a B foot, and the notes above high C
-- [ ] Fingerings for trills, one by one. Only the one from C to D is in a lesson
+- [ ] The fingerings of trills and of harmonics, drawn: the lessons say them in words, and the drawing shows the everyday ones
 - [ ] Curved heads and small flutes, for children
-- [ ] More studies for the first year: there are four of Popp, and none yet for low F, E and D
-- [ ] Lessons on what comes after: extended techniques, the piccolo, playing in an orchestra, looking after one’s body
-- [ ] Triplets inside a bar of two or four, slurs and staccato dots in the tunes of the lessons: `music` cannot write them yet
+- [ ] The studies written for the course (`pieces/study-…` and others) have been checked by a program and by eye. Is each one worth playing, and does it train what it says?
+- [ ] Lessons on what comes after: the piccolo, playing in an orchestra, looking after one’s body
 - [ ] A recording of a real flute, played well and played badly, to check how the app listens
 - [ ] More languages: `teacher/es.json` is the Spanish one, and another is a file like it
 

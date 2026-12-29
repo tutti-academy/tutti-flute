@@ -1,0 +1,14 @@
+title: Light Dots
+title.es: Puntillos ligeros
+subtitle: Study in dotted quavers
+subtitle.es: Estudio de corcheas con puntillo
+composer: Tutti Academy
+collection: Studies
+about: A short march in G major in which every short note belongs to the one that comes after it: first tongued, then slurred.
+about.es: Una marcha corta en Sol mayor en la que cada nota corta pertenece a la que viene detrás: primero picada y luego ligada.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

@@ -1,0 +1,14 @@
+title: Village ball
+title.es: Baile en la aldea
+subtitle: Minuet with its trills written out
+subtitle.es: Minueto con sus trinos escritos
+composer: Tutti Academy
+collection: Studies
+about: A minuet in G major with its trills written note by note, so that they fit in their time. In the middle, in E minor, the dancers go out to the garden for a while.
+about.es: Un minueto en Sol mayor con sus trinos escritos nota a nota, para que quepan en su tiempo. En el centro, en Mi menor, la gente sale un rato al jardín.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 76
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

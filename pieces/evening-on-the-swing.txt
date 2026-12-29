@@ -1,0 +1,14 @@
+title: Evening on the swing
+title.es: Tarde en el columpio
+subtitle: Lullaby on four notes
+subtitle.es: Canción de cuna con cuatro notas
+composer: Tutti Academy
+collection: Lullabies
+about: A quiet lullaby that comes and goes with four notes. The quavers are slurred by fours, and in the middle the tune opens a little before coming home.
+about.es: Una canción de cuna tranquila que va y viene con cuatro notas. Las corcheas van ligadas de cuatro en cuatro, y en el centro la melodía se abre un poco antes de volver a casa.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 60
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

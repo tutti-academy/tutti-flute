@@ -1,0 +1,14 @@
+title: Study of the two doors
+title.es: Estudio de las dos puertas
+subtitle: B flat with the thumb, and with the lever
+subtitle.es: El Si bemol con el pulgar, y con la palanca
+composer: Tutti Academy
+collection: Studies
+about: The outer parts, in B flat major, are for the thumb: it goes to its key once and stays there. In the middle, in G minor, the B natural comes in by semitones, and there the lever takes over.
+about.es: Las partes de fuera, en Si bemol mayor, son para el pulgar: va una vez a su llave y ahí se queda. En el centro, en Sol menor, entra el Si natural por semitonos, y ahí toma el relevo la palanca.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 92
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

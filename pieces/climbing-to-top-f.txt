@@ -1,0 +1,14 @@
+title: Climbing to top F
+title.es: Subir hasta el Fa de arriba
+subtitle: In F major
+subtitle.es: En Fa mayor
+composer: Tutti Academy
+collection: Studies
+about: A slow waltz that climbs by the notes of its chord and comes home each time to the low octave, where the lips rest. The three new notes appear one by one, each beside a note that is already known.
+about.es: Un vals lento que sube por las notas de su acorde y vuelve cada vez a casa, a la octava grave, donde descansan los labios. Las tres notas nuevas aparecen de una en una, cada una al lado de otra ya conocida.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 92
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

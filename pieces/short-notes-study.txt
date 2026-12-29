@@ -1,0 +1,14 @@
+title: Marching on tiptoe
+title.es: Marcha de puntillas
+subtitle: In G major
+subtitle.es: En Sol mayor
+composer: Tutti Academy
+collection: Studies
+about: A little march for the tongue and the fingers: notes that ring and go, a gallop, semiquavers two joined and two short, and in the middle, in the minor, rests that cut the beat in half.
+about.es: Una marcha pequeña para la lengua y los dedos: notas que resuenan y se van, un galope, semicorcheas de dos ligadas y dos picadas y, en el centro, en modo menor, silencios que parten el pulso por la mitad.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

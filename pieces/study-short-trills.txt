@@ -1,0 +1,14 @@
+title: Study of short trills
+title.es: Estudio de los trinos cortos
+subtitle: In G major
+subtitle.es: En Sol mayor
+composer: Tutti Academy
+collection: Studies
+about: A lively dance with trills on crotchets and on quavers, each one with room for only one or two beats of the finger. It is learnt first without them, at its speed.
+about.es: Una danza viva con trinos en negras y en corcheas, cada uno con sitio para solo uno o dos batidos. Se aprende primero sin ellos, a su velocidad.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 4
+bpm: 112
+beat: 2
+colours: #17394a #6fb3a8 #fff1c9

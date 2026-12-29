@@ -1,0 +1,14 @@
+title: The seesaw
+title.es: El balancín
+subtitle: Study for B flat, with slurs of two
+subtitle.es: Estudio para el Si bemol, con ligaduras de dos
+composer: Tutti Academy
+collection: Studies
+about: One finger goes up as another one comes down: that is how A becomes B flat. The tune leans on that change from the first bar, goes up to D twice, and comes home to F.
+about.es: Un dedo sube mientras otro baja: así se pasa de La a Si bemol. La melodía se apoya en ese cambio desde el primer compás, sube dos veces hasta el Re y vuelve a casa, al Fa.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 1
+bpm: 66
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

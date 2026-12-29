@@ -1,0 +1,14 @@
+title: Study of loud and soft
+title.es: Estudio del fuerte y el suave
+subtitle: In E minor
+subtitle.es: En Mi menor
+composer: Tutti Academy
+collection: Studies
+about: Somebody calls from one side of a valley and the echo answers with the same notes; the second time it finds another ending. At the end nobody calls: a single line grows up to the high G and comes down fading.
+about.es: Alguien llama desde un lado del valle, y el eco contesta con las mismas notas; la segunda vez les encuentra otro final. Al final ya no llama nadie: una sola línea crece hasta el Sol agudo y baja apagándose.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 96
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

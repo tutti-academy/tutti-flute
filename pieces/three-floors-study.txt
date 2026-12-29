@@ -1,0 +1,14 @@
+title: Three floors
+title.es: Tres pisos
+subtitle: In D minor
+subtitle.es: En Re menor
+composer: Tutti Academy
+collection: Studies
+about: A slow song that goes through the whole flute. The same three notes, D, E and F, open the tune below, in the middle and above, and the one who plays tries to be the same person on every floor.
+about.es: Una canción lenta que recorre toda la flauta. Las mismas tres notas, Re, Mi y Fa, abren la melodía abajo, en medio y arriba, y quien toca intenta ser la misma persona en todos los pisos.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 72
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

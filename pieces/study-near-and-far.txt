@@ -1,0 +1,14 @@
+title: Near and far
+title.es: Cerca y lejos
+subtitle: Study of echoes and of long swells
+subtitle.es: Estudio de ecos y de notas que crecen
+composer: Tutti Academy
+collection: Studies
+about: Somebody calls from one side of the valley, and from the other they answer more softly, always at the same height. In the middle the two voices come together in long notes that open and close.
+about.es: Alguien llama desde un lado del valle, y del otro contestan más suave, siempre a la misma altura. En el centro las dos voces se juntan en notas largas que se abren y se cierran.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 3
+bpm: 84
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9

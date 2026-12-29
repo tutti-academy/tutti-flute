@@ -1,0 +1,14 @@
+title: Study in A minor, with G sharp
+title.es: Estudio en La menor, con el Sol sostenido
+subtitle: The left little finger
+subtitle.es: El meñique izquierdo
+composer: Tutti Academy
+collection: Studies
+about: A calm study in three time for the left little finger. G sharp leads to A in nearly every phrase, and in the middle the G becomes natural, so that the finger learns to lift too.
+about.es: Un estudio tranquilo en tres por cuatro para el meñique izquierdo. El Sol sostenido lleva al La en casi todas las frases, y en el centro el Sol se vuelve natural, para que el dedo aprenda también a levantarse.
+rights: Written for Tutti Academy.
+licence: CC-BY-SA-4.0
+level: 2
+bpm: 92
+beat: 1
+colours: #17394a #6fb3a8 #fff1c9
