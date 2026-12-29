@@ -7346,6 +7346,19 @@
           ]
         },
         {
+          "says": "These are your first notes: G, A and B. They will come in any order, for as long as you need. The ribbon waits for you: look which one it is, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "G4",
+              "A4",
+              "B4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8
+          }
+        },
+        {
           "says": "Two questions. Then the three notes, one by one, and I shall ask you for them without showing you the fingers.",
           "recap": [
             {
@@ -8256,6 +8269,23 @@
               4
             ],
             "bpm": 72
+          }
+        },
+        {
+          "says": "Now C, mixed with notes that you know, until it comes out at the first go. The ribbon waits for you: look, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "C5",
+              "G4",
+              "A4",
+              "B4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "C5"
+            ]
           }
         },
         {
@@ -9313,6 +9343,24 @@
           }
         },
         {
+          "says": "Practice for as long as you need: D comes often, and never where you expect it. If it does not come out, that bar will come back in a while.",
+          "practise": {
+            "notes": [
+              "C5",
+              "G4",
+              "A4",
+              "B4",
+              "D5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "D5"
+            ]
+          }
+        },
+        {
           "says": "Two questions, and then I shall ask you for D without showing you the fingers.",
           "recap": [
             {
@@ -10177,6 +10225,25 @@
           }
         },
         {
+          "says": "Let us see whether F comes out without thinking. I make up the music as you go, so it cannot be learnt by heart: it has to be read.",
+          "practise": {
+            "notes": [
+              "C5",
+              "F4",
+              "G4",
+              "A4",
+              "B4",
+              "D5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "F4"
+            ]
+          }
+        },
+        {
           "says": "And to finish, three questions. After them we go over the new note once more, with its fingers.",
           "recap": [
             {
@@ -10406,6 +10473,25 @@
             "music": "A4 A4 Bb4 C5 | C5 Bb4 A4 G4[breath] | F4 F4 G4 A4 | A4 G4 G4:2",
             "bpm": 72,
             "key": -1
+          }
+        },
+        {
+          "says": "B flat again, coming from other notes. Have your fingers down and your lips ready before you blow: here nobody is counting, and the bar waits for you.",
+          "practise": {
+            "notes": [
+              "F4",
+              "G4",
+              "A4",
+              "Bb4",
+              "C5",
+              "D5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "Bb4"
+            ]
           }
         },
         {
@@ -11283,6 +11369,25 @@
           }
         },
         {
+          "says": "Finding F sharp once is easy: what counts is finding it from any other note. Here are bars made for that. Listen to each note before you go for the next one.",
+          "practise": {
+            "notes": [
+              "G4",
+              "F#4",
+              "A4",
+              "B4",
+              "C5",
+              "D5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "F#4"
+            ]
+          }
+        },
+        {
           "says": "Two questions, and then the note again, with its fingers.",
           "recap": [
             {
@@ -11453,6 +11558,27 @@
             "music": "D4 D4 A4 A4 | B4 B4 A4:2[breath] | G4 G4 F#4 F#4 | E4 E4 D4:2",
             "bpm": 69,
             "key": 1
+          }
+        },
+        {
+          "says": "Let us see whether D and E come out without thinking. I make up the music as you go, so it cannot be learnt by heart: it has to be read.",
+          "practise": {
+            "notes": [
+              "C5",
+              "D4",
+              "E4",
+              "F4",
+              "G4",
+              "A4",
+              "B4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "D4",
+              "E4"
+            ]
           }
         },
         {
@@ -12125,6 +12251,23 @@
           }
         },
         {
+          "says": "Practice for as long as you need: G comes often, and never where you expect it. If it does not come out, that bar will come back in a while.",
+          "practise": {
+            "notes": [
+              "C5",
+              "B4",
+              "D5",
+              "G5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "G5"
+            ]
+          }
+        },
+        {
           "says": "Three questions, and then the G above, on its own.",
           "recap": [
             {
@@ -12285,6 +12428,27 @@
             "music": "G4 G4 D5 D5 | E5 E5 D5:2[breath] | C5 C5 B4 B4 | A4 A4 G4:2",
             "bpm": 84,
             "key": 1
+          }
+        },
+        {
+          "says": "Practice for as long as you need: E and F come often, and never where you expect them. If one does not come out, that bar will come back in a while.",
+          "practise": {
+            "notes": [
+              "C5",
+              "A4",
+              "B4",
+              "D5",
+              "E5",
+              "F5",
+              "G5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "E5",
+              "F5"
+            ]
           }
         },
         {
@@ -12849,6 +13013,26 @@
           }
         },
         {
+          "says": "C sharp again, coming from other notes. Have your fingers down and your lips ready before you blow: here nobody is counting, and the bar waits for you.",
+          "practise": {
+            "notes": [
+              "D5",
+              "G4",
+              "A4",
+              "B4",
+              "C#5",
+              "E5",
+              "G5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "C#5"
+            ]
+          }
+        },
+        {
           "says": "Three questions, and then the note again.",
           "recap": [
             {
@@ -13046,6 +13230,26 @@
             "meter": [
               3,
               4
+            ]
+          }
+        },
+        {
+          "says": "Finding F sharp once is easy: what counts is finding it from any other note. Here are bars made for that. Listen to each note before you go for the next one.",
+          "practise": {
+            "notes": [
+              "G5",
+              "A4",
+              "B4",
+              "C5",
+              "D5",
+              "E5",
+              "F#5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "F#5"
             ]
           }
         },
@@ -13705,6 +13909,7 @@
         {
           "says": "You know how to read the dot. What we look at today is what the flute does during it: the long note must go on living until the short one arrives. Tap the rhythm, holding your finger down for the whole of the long one.",
           "clap": {
+            "hold": true,
             "music": "C5:1.5 C5:0.5 C5 C5 | C5:1.5 C5:0.5 C5:2 | C5 C5 C5:1.5 C5:0.5 | C5:4",
             "bpm": 76
           }
@@ -15073,6 +15278,26 @@
               "do": "The right ring finger lifts and the left little one goes down: one hand lets go while the other presses. Do only those two notes, without blowing, until both make one click."
             }
           ]
+        },
+        {
+          "says": "Now G sharp, mixed with notes that you know, until it comes out at the first go. The ribbon waits for you: look, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "A4",
+              "D4",
+              "E4",
+              "F4",
+              "G#4",
+              "B4",
+              "C5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "G#4"
+            ]
+          }
         },
         {
           "says": "Three questions, and then you will play the new note on its own.",
@@ -19597,6 +19822,25 @@
           }
         },
         {
+          "says": "Practice for as long as you need: A comes often, and never where you expect it. If it does not come out, that bar will come back in a while.",
+          "practise": {
+            "notes": [
+              "C5",
+              "D5",
+              "E5",
+              "F5",
+              "G5",
+              "A5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "A5"
+            ]
+          }
+        },
+        {
           "says": "Two questions, and then you will play the A by itself.",
           "recap": [
             {
@@ -19774,6 +20018,27 @@
             "music": "C6:2 B5:1.5 A5:0.5 | G5:3 F5 | E5:2 D5:2 | C5:3[breath] G5 | A5:3[breath] A5 | B5:3[breath] B5 | C6:4",
             "bpm": 100,
             "exact": true
+          }
+        },
+        {
+          "says": "Now B and C, mixed with notes that you know, until they come out at the first go. The ribbon waits for you: look, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "C6",
+              "D5",
+              "E5",
+              "F5",
+              "G5",
+              "A5",
+              "B5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "B5",
+              "C6"
+            ]
           }
         },
         {
@@ -20007,6 +20272,26 @@
             "music": "A5 G#5 A5 E5 | G5 F5 E5:2[breath] | A5 G#5 A5 B5 | A5:4",
             "bpm": 76,
             "exact": true
+          }
+        },
+        {
+          "says": "G sharp again, coming from other notes. Have your fingers down and your lips ready before you blow: here nobody is counting, and the bar waits for you.",
+          "practise": {
+            "notes": [
+              "A5",
+              "D5",
+              "E5",
+              "F5",
+              "G#5",
+              "B5",
+              "C6"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "G#5"
+            ]
           }
         },
         {
@@ -21688,6 +21973,26 @@
           }
         },
         {
+          "says": "Finding E flat once is easy: what counts is finding it from any other note. Here are bars made for that. Listen to each note before you go for the next one.",
+          "practise": {
+            "notes": [
+              "Bb4",
+              "D4",
+              "Eb4",
+              "F4",
+              "G4",
+              "A4",
+              "C5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "Eb4"
+            ]
+          }
+        },
+        {
           "says": "Two questions before you go. If you hesitate, the button takes you back to where we saw it. After them, the new note alone.",
           "recap": [
             {
@@ -21886,6 +22191,26 @@
           }
         },
         {
+          "says": "Now E flat, mixed with notes that you know, until it comes out at the first go. The ribbon waits for you: look, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "Bb4",
+              "A4",
+              "C5",
+              "D5",
+              "Eb5",
+              "F5",
+              "G5"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "Eb5"
+            ]
+          }
+        },
+        {
           "says": "Three questions, and then the new note alone.",
           "recap": [
             {
@@ -22065,6 +22390,26 @@
               4
             ],
             "bpm": 96
+          }
+        },
+        {
+          "says": "Practice for as long as you need: B flat comes often, and never where you expect it. If it does not come out, that bar will come back in a while.",
+          "practise": {
+            "notes": [
+              "F5",
+              "D5",
+              "E5",
+              "G5",
+              "A5",
+              "Bb5",
+              "C6"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "Bb5"
+            ]
           }
         },
         {
@@ -23250,6 +23595,25 @@
           }
         },
         {
+          "says": "Let us see whether C comes out without thinking. I make up the music as you go, so it cannot be learnt by heart: it has to be read.",
+          "practise": {
+            "notes": [
+              "C4",
+              "D4",
+              "E4",
+              "F4",
+              "G4",
+              "A4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "C4"
+            ]
+          }
+        },
+        {
           "says": "Two questions, and then C alone.",
           "recap": [
             {
@@ -24251,6 +24615,25 @@
           ]
         },
         {
+          "says": "D again, coming from other notes. Have your fingers down and your lips ready before you blow: here nobody is counting, and the bar waits for you.",
+          "practise": {
+            "notes": [
+              "C6",
+              "F5",
+              "G5",
+              "A5",
+              "B5",
+              "D6"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "D6"
+            ]
+          }
+        },
+        {
           "says": "Three questions, and then the new note alone.",
           "recap": [
             {
@@ -24442,6 +24825,46 @@
             "music": "D5:0.5 C#5:0.5 D5:0.5 D4:0.5 C#4:0.5 A4:0.5 E4:0.5 F#4:0.5 | D4:0.5 D5:0.5 C#5:0.5 B4:0.5 C#5:0.5 F#5:0.5 A5:0.5 B5:0.5 | A5:4",
             "key": 2,
             "bpm": 60
+          }
+        },
+        {
+          "says": "First C sharp below, and those that live near it.",
+          "practise": {
+            "notes": [
+              "D4",
+              "C#4",
+              "E4",
+              "F4",
+              "G4",
+              "A4",
+              "Bb4"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 6,
+            "fresh": [
+              "C#4"
+            ]
+          }
+        },
+        {
+          "says": "And now C sharp above. Think first where it is, and then play.",
+          "practise": {
+            "notes": [
+              "D6",
+              "E5",
+              "F#5",
+              "G5",
+              "A5",
+              "B5",
+              "C#6"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 6,
+            "fresh": [
+              "C#6"
+            ]
           }
         },
         {
@@ -26786,6 +27209,27 @@
           ]
         },
         {
+          "says": "Practice for as long as you need: E flat and E come often, and never where you expect them. If one does not come out, that bar will come back in a while.",
+          "practise": {
+            "notes": [
+              "C6",
+              "G5",
+              "A5",
+              "B5",
+              "D6",
+              "Eb6",
+              "E6"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "Eb6",
+              "E6"
+            ]
+          }
+        },
+        {
           "says": "Three questions, without the flute.",
           "recap": [
             {
@@ -27004,6 +27448,26 @@
             "key": -1,
             "bpm": 84,
             "exact": true
+          }
+        },
+        {
+          "says": "Now F, mixed with notes that you know, until it comes out at the first go. The ribbon waits for you: look, get ready, and then play.",
+          "practise": {
+            "notes": [
+              "A5",
+              "G#5",
+              "B5",
+              "C6",
+              "D6",
+              "E6",
+              "F6"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "F6"
+            ]
           }
         },
         {
@@ -36457,6 +36921,25 @@
           }
         },
         {
+          "says": "Practice for as long as you need: G comes often, and never where you expect it. If it does not come out, that bar will come back in a while.",
+          "practise": {
+            "notes": [
+              "C6",
+              "B5",
+              "D6",
+              "E6",
+              "F6",
+              "G6"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "G6"
+            ]
+          }
+        },
+        {
           "says": "Two questions.",
           "recap": [
             {
@@ -36618,6 +37101,26 @@
               4
             ],
             "bpm": 56
+          }
+        },
+        {
+          "says": "Let us see whether F sharp comes out without thinking. I make up the music as you go, so it cannot be learnt by heart: it has to be read.",
+          "practise": {
+            "notes": [
+              "G6",
+              "A5",
+              "B5",
+              "C6",
+              "D6",
+              "E6",
+              "F#6"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "F#6"
+            ]
           }
         },
         {
@@ -42310,6 +42813,25 @@
           }
         },
         {
+          "says": "G sharp again, coming from other notes. Have your fingers down and your lips ready before you blow: here nobody is counting, and the bar waits for you.",
+          "practise": {
+            "notes": [
+              "E6",
+              "B5",
+              "C6",
+              "D6",
+              "F6",
+              "G#6"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "G#6"
+            ]
+          }
+        },
+        {
           "says": "Two questions.",
           "recap": [
             {
@@ -42868,6 +43390,25 @@
           }
         },
         {
+          "says": "Finding A once is easy: what counts is finding it from any other note. Here are bars made for that. Listen to each note before you go for the next one.",
+          "practise": {
+            "notes": [
+              "C6",
+              "D6",
+              "E6",
+              "F6",
+              "G6",
+              "A6"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "A6"
+            ]
+          }
+        },
+        {
           "says": "Three questions.",
           "recap": [
             {
@@ -43233,6 +43774,27 @@
             "music": "D6( G6) B6 r | A6( F#6 D6) A5 | B5:2 r:2 | G5([p] D5 B4 G4) | G4:4",
             "key": 1,
             "bpm": 80
+          }
+        },
+        {
+          "says": "Practice for as long as you need: B flat and B come often, and never where you expect them. If one does not come out, that bar will come back in a while.",
+          "practise": {
+            "notes": [
+              "G6",
+              "D6",
+              "E6",
+              "F#6",
+              "A6",
+              "Bb6",
+              "B6"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "Bb6",
+              "B6"
+            ]
           }
         },
         {
@@ -49283,6 +49845,25 @@
             "music": "C4 E4 G4 C5 | E5 G5 C6 E6[breath] | G6 C7:3[breath] | G6 E6 C6 G5 | E5 G4 C4:2",
             "bpm": 80,
             "exact": true
+          }
+        },
+        {
+          "says": "Practice for as long as you need: C comes often, and never where you expect it. If it does not come out, that bar will come back in a while.",
+          "practise": {
+            "notes": [
+              "C7",
+              "E6",
+              "F6",
+              "G6",
+              "A6",
+              "B6"
+            ],
+            "key": 0,
+            "on": "play",
+            "goal": 8,
+            "fresh": [
+              "C7"
+            ]
           }
         },
         {
