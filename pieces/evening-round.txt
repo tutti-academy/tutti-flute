@@ -3,7 +3,7 @@ title.es: Campanas de la tarde, canon a dos
 subtitle: The same tune, six bars later
 subtitle.es: La misma melodía, seis compases después
 composer: Traditional
-collection: Duets
+collection: Flute duets
 about: An old round about the bells at nightfall. The second flute plays exactly the same as the first one, six bars later, and the two together make harmony without meaning to. Only its last two bars change, so that both end at once.
 about.es: Un canon antiguo sobre las campanas al caer la tarde. La segunda flauta toca exactamente lo mismo que la primera, seis compases después, y las dos juntas hacen armonía sin proponérselo. Solo cambian sus dos últimos compases, para acabar a la vez.
 rights: Traditional round, in the public domain. Written out for two flutes for Tutti Academy.

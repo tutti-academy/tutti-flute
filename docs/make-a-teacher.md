@@ -79,10 +79,15 @@ This is a whole teacher:
 | `sound` | One or two exercises of sound |
 | `technique` | Two or three: scales, arpeggios, articulation |
 | `studies` | Pieces that are for studying. It may be empty |
-| `works` | To choose from: three to five is a good number, and one of them finishes the unit |
+| `works` | To choose from: three to five is a good number, and one of them finishes the unit. A unit with none is finished by its lessons: until three notes have been taught, no tune is offered and the class is made of lessons |
 | `duet` | Something to play with somebody (optional) |
 | `lessons` | Lessons about the instrument that come before the rest: see [Fingers and lessons](#7-fingers-and-lessons) (optional) |
 | `needs` | What one has to know of theory before it: see [Theory](#theory-is-not-yours-to-teach) (optional, and you should say it) |
+| `practice` | With what each part of your classes is worked on, in the place of `sound` and `technique`: see [How you share out a class](#how-you-share-out-a-class) (optional) |
+| `weeks` | How many it usually takes (optional). It is said in the syllabus, and nobody is hurried by it |
+| `week` | A week of its own, if it is not that of `plan` (optional) |
+| `tempo` | The speed of its exercises the first time, in beats a minute: 60 in a first year, 72 in a third (optional) |
+| `trial` | The exam of playing, in the last unit of a year: see [The exam of a year](#the-exam-of-a-year) (optional) |
 
 ### Theory is not yours to teach
 
@@ -92,11 +97,11 @@ His courses are five, as your levels are, and both go side by side: **a unit can
 
 | Course | Topics |
 |---|---|
-| 1 | `pulse`, `high-and-low`, `long-and-short`, `the-stave`, `up-to-d`, `bars-and-meters`, `whole-stave`, `home`, `first-signs`, `first-tunes` |
-| 2 | `ledger-lines`, `clefs`, `dot-and-tie`, `sharps-and-flats`, `major-scales`, `key-signature`, `upbeat`, `the-road`, `speed-and-force`, `leaps`, `reading-in-a-key` |
-| 3 | `semiquavers`, `compound-time`, `syncopation`, `triplets`, `interval-quality`, `minor-keys`, `signatures`, `degrees`, `phrases`, `minor-tunes` |
-| 4 | `circle-of-fifths`, `minor-scales`, `triads`, `cadences`, `articulation`, `ornaments`, `transposing` |
-| 5 | `irregular-meters`, `modes`, `other-scales`, `double-accidentals`, `seventh-chords`, `modulation`, `forms`, `sonata`, `styles`, `the-whole-score` |
+| 1 | `pulse`, `high-and-low`, `long-and-short`, `the-stave`, `bars-and-meters`, `up-to-d`, `down-to-c`, `review-1-1`, `dot-and-tie`, `bars-of-four`, `whole-stave`, `clefs`, `single-quaver`, `first-signs`, `review-1-2`, `home`, `c-major`, `leaps`, `dotted-crotchet`, `speed-and-force`, `upbeat`, `the-road`, `first-tunes` |
+| 2 | `again-2`, `semiquavers`, `major-scales`, `key-signature`, `sharps-and-flats`, `small-intervals`, `semiquaver-cells`, `review-2-1`, `compound-time`, `ledger-lines`, `ways-to-begin`, `syncopation`, `minor-keys`, `signatures`, `review-2-2`, `triplets`, `dotted-quavers`, `degrees`, `answers`, `more-signs`, `reading-in-a-key` |
+| 3 | `again-3`, `semiquaver-rests`, `three-signs`, `interval-quality`, `quaver-beat`, `review-3-1`, `more-compound`, `minor-scales`, `triads`, `duplets`, `review-3-2`, `cut-time`, `phrases`, `octave-higher`, `minor-tunes`, `own-tune`, `whole-page-3` |
+| 4 | `again-4`, `circle-of-fifths`, `small-values`, `all-intervals`, `review-4-1`, `inversions`, `cadences`, `ornaments`, `changing-meter`, `review-4-2`, `transposing`, `modulation`, `articulation`, `sixteen-bars`, `whole-page-4` |
+| 5 | `again-5`, `irregular-meters`, `double-accidentals`, `modes`, `review-5-1`, `other-scales`, `seventh-chords`, `far-and-back`, `two-rhythms`, `imitation`, `review-5-2`, `forms`, `sonata`, `styles`, `own-piece`, `the-whole-score` |
 
 The works need nothing written: the app measures the hardest rhythm and the hardest notes of each one, and offers first those that can be read. And no work is offered with a note higher or lower than the ones that your [lessons](#7-fingers-and-lessons) have taught.
 
@@ -113,6 +118,48 @@ The works need nothing written: the app measures the hardest rhythm and the hard
 | Articulation | `tongued`, `legato`, `slur2`, `slur3`, `staccato`, `three1`, `one3`, `two2`, `off`, `double`; `all`, for `turns` |
 
 Not everything goes with everything, and what does not exist is left out. [The course of Aurelia](https://github.com/tutti-academy/tutti-flute/blob/main/teacher/teacher.json) has more than a hundred and fifty that do.
+
+### How you share out a class
+
+Without saying anything, a class has an exercise of sound, one of technique, a study and a work. If you teach in some other way, say it in `plan`: which **strands** you work on all the year (the breath, the fingers, the tongue, reading…), what each one is for, and which of them each class of the week has.
+
+```json
+"plan": {
+  "strands": [
+    { "id": "sound", "title": "Sound", "why": "Long notes: each one as good as the best.", "share": 1.2 },
+    { "id": "fingers", "title": "Fingers", "why": "The change that does not come out, slowly.", "room": 15 },
+    { "id": "reading", "title": "Reading", "why": "Something you have never seen, once and without stopping.", "room": 20 }
+  ],
+  "week": [["sound", "fingers"], ["sound", "reading"]]
+}
+```
+
+And in each unit, with what:
+
+```json
+"practice": {
+  "sound": ["x.hold.new.long", "x.long.G.major.5.tongued"],
+  "fingers": ["x.change.B4-C5.legato", "x.rhythms.hard.all"],
+  "reading": ["x.tune.known.2"]
+}
+```
+
+One of each comes in a class, another one each day. Besides scales and pieces, you may ask for exercises **made with the notes you say** (`x.change.B4-C5.legato`), or with those of the day: `new` are the ones just learnt, `known` all of them, and `hard` those of the bar that the student is stuck in. The seven tools, and all that they can do, are in [design/teaching.md](design/teaching.md#the-tools-of-the-workshop).
+
+### The exam of a year
+
+What shows how one plays is playing. In the last unit of each year put a `trial`: its parts, what may come in each one, and what it is worth.
+
+```json
+"trial": [
+  { "title": "Scales", "says": "Even, and without looking at the page.", "of": ["x.scale.G.major.5.tongued", "x.scale.F.major.5.tongued", "x.arpeggio.G.major.5.legato"], "draw": 2, "marks": 25 },
+  { "title": "A study", "says": "Its slurs, and a breath where it says.", "of": ["study-1", "study-2"], "marks": 25 },
+  { "title": "A work", "says": "Whole, with the accompaniment.", "of": ["greensleeves", "minuet"], "marks": 35 },
+  { "title": "At sight", "says": "Once, and without stopping.", "of": ["x.tune.known.4"], "marks": 15, "once": true }
+]
+```
+
+The app draws the lots, listens, gives the marks and writes the certificate. The `marks` add up to a hundred, and with sixty it is passed. `draw` is how many come out of `of` (one, if you do not say). Of each thing the best of the first three times counts, and only the first where it is `once`. It is not done in one sitting: a part today and another on Friday. What is asked has to have been worked on before in that year, and nothing `hard` can be asked, because that is different for everybody.
 
 `notes` has your advice for each piece, which is said before playing it. It is worth more than anything else here, because only somebody who has taught it knows it:
 
@@ -267,7 +314,7 @@ The easiest way is to draw each one whole, all alike, and cut out what changes w
 
 With `voice.mp3` the guide plays with the sound of your instrument: a few notes held for two seconds, some four or five semitones apart, one after another with a silence in between (a minute at the most, 1 MB). It begins with a click at 0.1 seconds, because each browser adds a silence of its own. `tones` says where each one is, counting from 0.1 seconds before the click: `{"midi": 72, "at": 0.2, "loop": [0.8, 1.9], "atk": 0.04}`; between the two points of `loop` it goes round for as long as the note lasts, and `atk` is how long it takes to speak. Without it, the guide is a plain sound.
 
-With `line.mp3` as well, the guide phrases: it slurs, tongues, shortens and ends each phrase as the score asks, and its vibrato can be turned off. It is for instruments of breath, which play one note at a time. The file is in stereo and begins with the same click. On the left are the harmonics of each note from the second on, without the fundamental, which the app adds (as if it were of amplitude 1, at half its size); on the right, only the noise of the air (four times larger). Each note has to be exactly in tune and even, last a whole number of cycles, repeat for ever without a seam, and have a little of itself before and after. `line` says where they are: `{"tones": [{"midi": 74, "at": 6.4, "cycle": 75, "cycles": 1466}], "vibrato": [0, 0.9, …]}`, from the lowest to the highest, with `cycle` in samples at 44 100 a second; `vibrato` is the pitch of a real one, a hundred values a second, that begins and ends at the same point. `tools/bt/line.py`, in the project of the app, is how the ones of the flute were made.
+With `line.mp3` as well, the guide phrases: it slurs, tongues, shortens and ends each phrase as the score asks, and its vibrato can be turned off. It is for instruments of breath, which play one note at a time. The file is in stereo and begins with the same click. On the left are the harmonics of each note from the second on, without the fundamental, which the app adds (as if it were of amplitude 1, at half its size); on the right, only the noise of the air (four times larger). Each note has to be exactly in tune and even, last a whole number of cycles, repeat for ever without a seam, and have a little of itself before and after. `line` says where they are: `{"tones": [{"midi": 74, "at": 6.4, "cycle": 75, "cycles": 1466}], "vibrato": [0, 0.9, …]}`, from the lowest to the highest, with `cycle` in samples at 44 100 a second; with `first` as well if the fundamental is not to be of amplitude 1, as in a reed, where it is weak; `vibrato` is the pitch of a real one, a hundred values a second, that begins and ends at the same point. `tools/bt/line.py`, in the project of the app, is how the ones of the flute were made, and `tools/bt/breath.py` those of the recorder and the melodica, out of recordings. An empty `vibrato` is for an instrument that has none.
 
 ## 7. Fingers and lessons
 
@@ -338,13 +385,19 @@ First come the `steps`, one page for each, up to 24. Every page has `says`, one 
 | `find` | To be touched on the drawing, and it sounds: `{"notes": [83, 81]}` one after another, or `parts` for what is not a note. With `"any": true`, all of them in any order; with `"hidden": true`, the next one is not lit until it goes wrong |
 | `tune` | A tune to be heard, touched on the drawing and played: `{"music": "B5 A5 G5:2", "bpm": 60}`. `words`: a syllable or a number for each note. `ways`: which of `listen`, `touch` and `play`. `exact`: on being played, each note counts only in its octave, for lessons about jumping to another one |
 | `blow` | Air that holds, in seconds: `{"seconds": 4, "times": 3}`, and with `note`, that note, in any octave; with `exact`, only in its own. `air`: without the instrument, so the microphone is not offered |
-| `clap` | A rhythm to be tapped: `{"music": "C5 C5:0.5 C5:0.5 C5:2", "bpm": 72, "words": ["ta", "ti", "ti", "ta-a"]}`. The `words`, if there are, light up while it is heard |
+| `clap` | A rhythm to be tapped: `{"music": "C5 C5:0.5 C5:0.5 C5:2", "bpm": 72, "words": ["ta", "ti", "ti", "ta-a"]}`. The `words`, if there are, light up while it is heard. One strike for each note, when it begins, and nothing else counts; with `"hold": true` the finger also stays down for as long as each note lasts: only in the lesson that teaches just that, and which says so |
 | `ask` | A question, written as those of the exams below |
 | `order` | Cards to be put in their order, written in the right one: `[{"says": "Put the head on", "picture": "lesson-head"}, …]` |
 | `check` | What to look at in a mirror: `["My shoulders are down", …]`. Nobody answers it, so only for the body, and seldom |
 | `staff` | Music to look at, that sounds when it is touched: `{"music": "B5 A5 G5", "names": true}` |
 | `place` | Notes to be put on the stave with a finger: `{"notes": [83, 81]}`; on a drawn keyboard, with `"on": "keys"` |
 | `tell` | Music that stays on the page while you explain it, one thing after another, for what does not fit in a sentence: see [design/lessons.md](design/lessons.md) |
+| `work` | A work of the catalogue of the app, as it is recorded, with its score and the lights of its bar; or its beats, to be tapped |
+| `versus` | Two things that are nearly the same, one under the other, to be compared |
+| `sort` | The same question about several things, each with its reason: *is this bar right?*, *which time is this work in?* |
+| `write` | Bars to be filled with figures, and then a tune out of them |
+| `practise` | Practice that the app makes up on the spot, for as long as somebody needs it: `{"notes": ["G4", "A4", "B4"], "fresh": ["B4"], "on": "play"}` asks for bars with those notes (home first, as they are written), with the new ones coming often. `on` says how it is answered: `play` on the instrument, `keys`, `names`, or `drum`, for rhythm, where what is asked for is a `step` of the training of rhythm or some `figures`. `music` brings bars of your own. `whose` (`new`, `known`, `hard`) lets the app choose for whoever is there: their last notes, all that they know, or those of the place that resists. The page is over when `goal` bars have come out (8, if it is not said); one that does not come out comes back in a while |
+| `recap` | Some questions at the end, each with the way back to the page that explains it |
 | `mend` | A line without its sharps or flats, which sounds wrong until they are found: `{"music": "G5 A5 B5 C6 | D6 E6 F#6 G6:1"}` |
 | `score` | A whole page of music, to tap on a drum and touch on the drawing: `{"title": "Study", "music": "…"}` |
 | `drill` | Questions that the app writes: `{"subject": "reading", "grade": 1, "long": 5}` |
@@ -373,6 +426,15 @@ Music is written as it is **read**, and `notes` are the ones that **sound**, as 
 `size` is that of the picture; `view`, the part of it that is seen (left, top, width and height), if it is not all; `behind`, the hands whose thumb is on the other side of the instrument. All the tips have to be inside of what is seen.
 
 Without `grip`, and on a keyboard, the app draws them over the instrument. If each finger has its own hole or key, the app knows it by the `hand` and the `finger` of each part. On a keyboard say where they rest, from the thumb to the little finger, in the lesson or in one page: `"hands": {"right": ["g4", "a4", "b4", "c5", "d5"]}`. If the fingers of your instrument are not numbered from 1 to 5, `instrument.numbers` says how: `{"left": ["0", "1", "2", "3", ""], "right": ["", "4", "5", "6", "7"]}`.
+
+**Pictures of hands** for the lessons: do not draw them, and do not deform a drawing: photograph them with [pose.py](https://github.com/tutti-academy/tutti-academy.github.io/blob/master/tools/blender/pose.py), which uses the 3D hand of the app and [Blender](https://www.blender.org) 4.5. If your `model.glb` has hands, it puts them on the instrument for a note or for some parts, seen from the front, from behind or as whoever plays, or it shows only one of them, and it can light the fingers that press. Without an instrument, it makes a hand alone: open, round, or on five keys. They come out transparent, and take some tens of KB:
+
+```
+blender -b -Y --factory-startup -P tools/blender/pose.py -- lesson-first-note.webp --teacher ../tutti-flute/teacher --note B5 --mark
+blender -b -Y --factory-startup -P tools/blender/pose.py -- lesson-round-hand.webp --hand right --shape round --view side
+```
+
+All that can be asked for is at the top of the file. Look at each picture before using it: the right finger has to be on the right key.
 
 How to write a lesson that teaches something, page by page, is in [design/lessons.md](design/lessons.md): one idea in each page, and something to do in most of them.
 
@@ -441,6 +503,8 @@ Write `teacher.json` in the language of your library. For another one, add a fil
 ```
 
 All of them have to be there, and `library.py` says which are missing. The app speaks English and Spanish.
+
+A short sentence is sometimes not said alike everywhere: “The first one” may be a note in a lesson (*la primera*) and a finger in another (*el primero*). Say it as usual, and, for the lesson where it is said in another way, once more with the id of that lesson in front: `"long-and-short|The first one": "El primero"`.
 
 ## 10. Build it and try it
 

@@ -3,7 +3,7 @@ title.es: Frère Jacques, canon a dos
 subtitle: The same tune, two bars later
 subtitle.es: La misma melodía, dos compases después
 composer: Traditional, French
-collection: Duets
+collection: Flute duets
 about: Everybody knows it, and that is why it is the best one for learning not to follow the other flute: each one has to stay in their own bar.
 about.es: Lo conoce todo el mundo, y por eso es el mejor para aprender a no irse detrás de la otra flauta: cada cual tiene que quedarse en su compás.
 rights: Traditional French round, in the public domain. Written out for two flutes for Tutti Academy.

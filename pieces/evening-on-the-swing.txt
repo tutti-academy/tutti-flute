@@ -3,7 +3,7 @@ title.es: Tarde en el columpio
 subtitle: Lullaby on four notes
 subtitle.es: Canción de cuna con cuatro notas
 composer: Tutti Academy
-collection: Lullabies
+collection: Repertoire
 about: A quiet lullaby that comes and goes with four notes. The quavers are slurred by fours, and in the middle the tune opens a little before coming home.
 about.es: Una canción de cuna tranquila que va y viene con cuatro notas. Las corcheas van ligadas de cuatro en cuatro, y en el centro la melodía se abre un poco antes de volver a casa.
 rights: Written for Tutti Academy.

@@ -1,0 +1,18 @@
+title: What the Piano Remembers
+title.es: Lo que recuerda el piano
+subtitle: For flute and piano
+subtitle.es: Para flauta y piano
+composer: Echo
+collection: Repertoire
+about: The flute begins again and again with the same three notes, or almost, as if it had never played them, and each time a different tune comes out. The piano does not forget: it plays underneath what you played before, until all of it sounds together. Begin each time as if it were the first, and in the last bars listen to who keeps the three notes.
+about.es: La flauta empieza una y otra vez con las mismas tres notas, o casi, como si nunca las hubiera tocado, y cada vez le sale una melodía distinta. El piano no olvida: toca por debajo lo que tú tocaste antes, hasta que todo suena a la vez. Empieza cada vez como si fuera la primera y, en los últimos compases, escucha quién se queda con las tres notas.
+rights: Work by Echo, under the CC0 licence. Echo is not a person: this music was composed by an artificial intelligence.
+licence: CC0-1.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 84
+beat: 1
+key: E minor
+colours: #2a2f45 #c9785a #f6e6d3
+mood: fireflies
+with: Piano

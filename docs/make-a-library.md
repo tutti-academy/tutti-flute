@@ -193,6 +193,7 @@ Put the new pieces in, or correct the old ones, build, and upload what is inside
 - **Take a piece away.** Delete its files from `pieces`, and build. It is no longer offered, and what people had practised with it is kept.
 - **Take it away from everybody**, because it should not have been published. Do the same and write in `library.txt`: `withdrawn: minuet`. The app deletes it from the devices when it next looks.
 - **Move to another address.** Publish the library in the new one with the same `id`. In the old one, write `moved: https://the-new-address/` in `library.txt`, build and upload. The app tells people, and they decide.
+- **Take works from another library**, because they are also for your instrument. Do not copy them: name them in `library.txt`, with the id of that library before each one, and in as many lines as you like if they begin with a space: `also: btmusicbooks:telemann-canon-1, btmusicbooks:satie-gymnopedie-1`. Whoever has both libraries and learns with your teacher sees them among yours. The music stays where it is, and so do its corrections and the progress of whoever plays it on both instruments. A work in several movements is named whole.
 - **Lost the folder?** Everything but the names in `library.txt` can be made again. The `id` is in `library.json`, in your published library: copy it.
 
 ## 9. What you may publish
@@ -292,8 +293,10 @@ library.json      who makes it, licence, languages, and a mark that changes with
 index.json        one card for each piece
 es.json …         the texts in each of the other languages (optional)
 <piece>/          piece.json  score.musicxml  [score2.musicxml]  [backing.mp3]  [guide.mp3]  [sample.mp3]
-teacher/          teacher.json  [es.json …]  face.webp  [….webp]  [voice.mp3]  [line.mp3]   (optional)
+teacher/          teacher.json  [es.json …]  [lessons-1.json …]  face.webp  [….webp]  [voice.mp3]  [line.mp3]   (optional)
 ```
+
+The pages of the lessons of a teacher are the heaviest thing there is, so `build` takes them out of `teacher.json` and leaves them by levels, `lessons-1.json` to `lessons-5.json`, each with its translations: the app brings a year when its first lesson is opened. In your folder it is all together, and there is nothing to do.
 
 The rules are JSON Schemas, and they are inside `library.py` (`python library.py schemas FOLDER` writes them down): the app applies those very rules to whatever it opens. If you make libraries with a program of your own, `python library.py check` is what decides. Tutti Academy's own pieces are published in this same format.
 

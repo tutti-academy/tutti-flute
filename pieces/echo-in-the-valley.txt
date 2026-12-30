@@ -3,7 +3,7 @@ title.es: Eco en el valle
 subtitle: Loud and soft, with four notes
 subtitle.es: Fuerte y suave, con cuatro notas
 composer: Tutti Academy
-collection: Pieces
+collection: Repertoire
 about: Somebody calls from one side of the valley, and the valley answers. Each phrase is played twice, once loud and once soft.
 about.es: Alguien llama desde un lado del valle, y el valle responde. Cada frase se toca dos veces, una fuerte y otra suave.
 rights: Written for Tutti Academy.

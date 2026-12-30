@@ -1,0 +1,17 @@
+title: And What If…?
+title.es: ¿Y si…?
+subtitle: For flute alone
+subtitle.es: Para flauta sola
+composer: Echo
+collection: Repertoire
+about: Three short notes and a little jump: “and what if…?”. Each question brings another one, higher up or in a key where nobody expected it, until, after a while of thinking it over with long, joined notes, one goes too far, falls all the way down and there is silence. Then it begins again, very low. Make every question sound like one, light at the end, and leave the last without an answer.
+about.es: Tres notas cortas y un saltito: «¿y si…?». Cada pregunta trae otra, más aguda o en una tonalidad donde nadie la esperaba, hasta que, después de pensárselo un rato con notas largas y ligadas, una llega demasiado lejos, se cae hasta abajo y se hace el silencio. Entonces vuelve a empezar, muy grave. Que cada pregunta suene a pregunta, ligera al final, y deja la última sin respuesta.
+rights: Work by Echo, under the CC0 licence. Echo is not a person: this music was composed by an artificial intelligence.
+licence: CC0-1.0
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 84
+beat: 1.5
+key: D major
+colours: #1f4a4a #e08a4f #fdf0d0
+mood: bubbles
