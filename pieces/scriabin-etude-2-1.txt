@@ -10,7 +10,7 @@ rights: Work in the public domain. Arranged for flute and piano for this app fro
 licence: CC0-1.0
 credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
 level: 4
-bpm: 76
+bpm: 52
 beat: 1
 key: D minor
 colours: #1c1a2e #8a5a83 #ecdfe8
