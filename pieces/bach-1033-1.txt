@@ -1,0 +1,18 @@
+title: Sonata in C
+title.es: Sonata en Do
+subtitle: BWV 1033 · Andante – Presto
+subtitle.es: BWV 1033 · Andante – Presto
+composer: Johann Sebastian Bach
+collection: Sonatas
+about: It begins as an improvisation, strolling up and down the chords, and in bar 10 it breaks into a run over a single bass note that lasts sixteen bars. In the Presto the tune hides in the notes that change: let the repeated ones go by lightly.
+about.es: Empieza como una improvisación, paseando por los acordes, y en el compás 10 echa a correr sobre una sola nota del bajo que dura dieciséis compases. En el Presto la melodía se esconde en las notas que cambian: deja pasar las repetidas con ligereza.
+rights: Work in the public domain. Flute and bass from the copy of BWV 1033 in E flat, for the recorder, in the PDMX collection (CC0), put back in its own key. Our own keyboard part, CC BY-SA 4.0.
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 58
+beat: 1
+key: C major
+colours: #16324a #c9953f #f4ead0
+mood: fireflies
+with: Piano, Cellos

@@ -1,0 +1,18 @@
+title: Sonata in C
+title.es: Sonata en Do
+subtitle: BWV 1033 · Minuets I and II
+subtitle.es: BWV 1033 · Minuetos I y II
+composer: Johann Sebastian Bach
+collection: Sonatas
+about: Two minuets to close: the first sunny, the second beginning in the shade of A minor, and then the first once more, without repeats. One long step to the bar. In the second, lean a little on the first quaver of each pair.
+about.es: Dos minuetos para terminar: el primero, soleado; el segundo empieza a la sombra de La menor, y después vuelve el primero, sin repeticiones. Un paso largo por compás. En el segundo, apóyate un poco en la primera corchea de cada pareja.
+rights: Work in the public domain. Flute and bass from the copy of BWV 1033 in E flat, for the recorder, in the PDMX collection (CC0), put back in its own key. Our own keyboard part, CC BY-SA 4.0.
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 126
+beat: 1
+key: C major
+colours: #16324a #c9953f #f4ead0
+mood: fireflies
+with: Piano, Cellos

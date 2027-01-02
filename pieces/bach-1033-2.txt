@@ -1,0 +1,18 @@
+title: Sonata in C
+title.es: Sonata en Do
+subtitle: BWV 1033 · Allegro
+subtitle.es: BWV 1033 · Allegro
+composer: Johann Sebastian Bach
+collection: Sonatas
+about: Semiquavers from the first bar to the last, over a bass that swings from side to side: as good as any study, and much more fun. The turns around one note, as in the opening bar, have to come out as even as the steps. Learn it slowly, two bars at a time, up to the first note of the next one.
+about.es: Semicorcheas del primer compás al último, sobre un bajo que se balancea: sirve igual que un estudio y es mucho más divertido. Los giros alrededor de una nota, como los del primer compás, tienen que salir tan iguales como las escalas. Apréndelo despacio, de dos en dos compases, hasta la primera nota del siguiente.
+rights: Work in the public domain. Flute and bass from the copy of BWV 1033 in E flat, for the recorder, in the PDMX collection (CC0), put back in its own key. Our own keyboard part, CC BY-SA 4.0.
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 92
+beat: 1
+key: C major
+colours: #16324a #c9953f #f4ead0
+mood: fireflies
+with: Piano, Cellos
