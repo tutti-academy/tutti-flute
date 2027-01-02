@@ -1,0 +1,18 @@
+title: Sonata in E minor
+title.es: Sonata en Mi menor
+subtitle: BWV 1034 · Adagio ma non tanto
+subtitle.es: BWV 1034 · Adagio ma non tanto
+composer: Johann Sebastian Bach
+collection: Sonatas
+about: Two voices that never stop: you, and a bass that walks underneath with the same seriousness. Most notes are semiquavers, but slow ones, and each has somewhere to go: look for the one that every group leans towards. In the long notes the cello has the tune.
+about.es: Dos voces que no paran nunca: la tuya y un bajo que camina debajo con la misma seriedad. Casi todo son semicorcheas, pero lentas, y cada una va a alguna parte: busca en cada grupo la nota hacia la que se inclina. En las notas largas, la melodía la tiene el violonchelo.
+rights: Work in the public domain. Flute and bass from the copy of BWV 1034 in the PDMX collection (CC0). Our own keyboard part, CC BY-SA 4.0.
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 50
+beat: 1
+key: E minor
+colours: #2b2440 #b06a4a #f3e3cf
+mood: stars
+with: Piano, Cellos

@@ -1,0 +1,18 @@
+title: Sonata in E minor
+title.es: Sonata en Mi menor
+subtitle: BWV 1034 · Allegro
+subtitle.es: BWV 1034 · Allegro
+composer: Johann Sebastian Bach
+collection: Sonatas
+about: The flute and the bass chase each other with the same theme. From bar 16 come broken chords with one note that stays still: let it be quiet, and the others will draw the line. It is long and there is little room for air, so learn where to breathe along with the notes.
+about.es: La flauta y el bajo se persiguen con el mismo tema. En el compás 16 empiezan los acordes desplegados con una nota que no se mueve: tócala suave y las demás dibujarán la línea. Es largo y hay poco sitio para el aire: aprende dónde respirar a la vez que las notas.
+rights: Work in the public domain. Flute and bass from the copy of BWV 1034 in the PDMX collection (CC0). Our own keyboard part, CC BY-SA 4.0.
+licence: CC-BY-SA-4.0
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 92
+beat: 1
+key: E minor
+colours: #2b2440 #b06a4a #f3e3cf
+mood: stars
+with: Piano, Cellos
