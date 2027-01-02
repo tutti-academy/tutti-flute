@@ -1,0 +1,18 @@
+title: Badinerie
+title.es: Badinerie
+subtitle: Orchestral Suite no. 2, BWV 1067 · the last movement
+subtitle.es: Suite orquestal n.º 2, BWV 1067 · el último movimiento
+composer: Johann Sebastian Bach
+collection: Repertoire
+about: The joke that closes the suite for flute and strings, and perhaps the most famous piece there is for the flute. It lasts a minute and a half and has very few places for air: take it at the marks, quick and low, and never in the middle of a run. Learn it at half speed, with the semiquavers light and all alike, and only then let it fly. Each half is played twice.
+about.es: La broma que cierra la suite para flauta y cuerdas, y quizá la pieza más famosa que hay para la flauta. Dura minuto y medio y tiene muy pocos sitios para el aire: tómalo en las marcas, rápido y abajo, y nunca en mitad de una carrera. Apréndela a la mitad de velocidad, con las semicorcheas ligeras y todas iguales, y solo entonces déjala volar. Cada mitad se toca dos veces.
+rights: Work in the public domain. Flute and strings put together from copies that their authors gave to the public domain in MuseScore (PDMX: 698281, 1060576 and 5910554) and compared for this app with the arrangement for piano four hands by G. M. Schmidt, Peters, Leipzig, 1898, in the Internet Archive.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 114
+beat: 1
+key: B minor
+colours: #3b1f4a #f0a04b #fdf0dc
+mood: petals
+with: Violins, Violas, Harpsichord, Cellos, Double basses
