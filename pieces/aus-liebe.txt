@@ -8,11 +8,11 @@ about: One of the most beautiful arias with flute ever written. Very long phrase
 about.es: Una de las arias con flauta más hermosas que existen. Frases larguísimas sobre un acompañamiento que apenas pisa.
 rights: Work in the public domain. Transcribed by Mike Magatagan.
 licence: LicenseRef-Public-Domain
-credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton), VSCO 2 Community Edition and Versilian Community Sample Library (Versilian Studios, CC0), and Meta Open Sound (CC0).
 level: 4
 bpm: 48
 beat: 1
 key: A minor
 colours: #1c2b3a #5f8191 #f6e7c8
 mood: fireflies
-with: Harp
+with: Clarinet, Oboe

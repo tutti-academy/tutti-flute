@@ -7,7 +7,7 @@
   <identification>
     <creator type="composer">Georges Bizet</creator>
     <encoding>
-      <encoding-date>2026-12-26</encoding-date>
+      <encoding-date>2026-12-31</encoding-date>
       <software>music21 v.9.9.2</software>
     </encoding>
   </identification>
@@ -4827,6 +4827,9 @@
         <duration>5040</duration>
         <type>eighth</type>
       </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+      </barline>
     </measure>
     <measure implicit="no" number="51">
       <note>
@@ -6382,9 +6385,6 @@
           <slur number="2" type="stop" />
         </notations>
       </note>
-      <barline location="right">
-        <bar-style>light-light</bar-style>
-      </barline>
     </measure>
     <measure implicit="no" number="66">
       <note>
@@ -8803,7 +8803,7 @@
         <duration>20160</duration>
         <type>half</type>
         <notations>
-          <fermata type="inverted" />
+          <fermata type="upright" />
         </notations>
       </note>
       <note>

@@ -8,11 +8,11 @@ about: Flute and harp, as in the orchestra, and a cello that sings under you whe
 about.es: Flauta y arpa, como en la orquesta, y un violonchelo que canta por debajo cuando vuelve la melodía. Las ligaduras son larguísimas: toma el aire en los silencios, antes de necesitarlo, y donde la melodía sigue sin ninguno, a sorbos rápidos entre dos ligaduras. Deja que lo alto de las frases se abra solo. En el centro, fuerte y orgulloso, cada acento es un paso de baile.
 rights: Work in the public domain, copied note by note for this app from an old edition: the arrangement by Paul Wetzger (1870–1937), Zimmermann, Leipzig, 1910, in the Internet Archive.
 licence: LicenseRef-Public-Domain
-credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton), VSCO 2 Community Edition and Versilian Community Sample Library (Versilian Studios, CC0), and Meta Open Sound (CC0).
 level: 4
 bpm: 72
 beat: 1
 key: E♭ major
 colours: #6b4a2b #d8b072 #fbf0d8
 mood: petals
-with: Harp, Cellos
+with: Harp, Cellos, Violins, Clarinet, Violas, Double basses, Horn, Percussion, Timpani

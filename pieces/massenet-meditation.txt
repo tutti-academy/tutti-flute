@@ -8,11 +8,11 @@ about: The violin solo from the opera, which flautists soon made their own. Very
 about.es: El solo de violín de la ópera, que las flautas adoptaron enseguida. Frases muy largas y agudos en piano.
 rights: Work in the public domain. Transcribed by Mike Magatagan.
 licence: LicenseRef-Public-Domain
-credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton), VSCO 2 Community Edition and Versilian Community Sample Library (Versilian Studios, CC0), and Meta Open Sound (CC0).
 level: 4
 bpm: 66
 beat: 1
 key: D major
 colours: #5b2a4a #c86b7a #ffe0b0
 mood: petals
-with: Piano
+with: Harp, Violas, Cellos, Violins, Double basses, Horn, Clarinet

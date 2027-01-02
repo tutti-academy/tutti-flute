@@ -4,15 +4,15 @@ subtitle: Norma · originally for soprano, choir and orchestra
 subtitle.es: Norma · original para soprano, coro y orquesta
 composer: Vincenzo Bellini
 collection: Arrangements
-about: The priestess Norma prays to the moon that there may be peace. In the opera it is a flute that sings the tune first, before the soprano, so you begin with the notes of your own instrument. Then you are the voice, an octave lower and very soft; the choir murmurs at the piano while you float above it with your ornaments; and in the second verse the tune goes back up to the moon. The lines are very long: save the air, let the small notes go by without hurry, and keep the great crescendo of the repeated A for the end of the breath.
-about.es: La sacerdotisa Norma le pide a la luna que haya paz. En la ópera es una flauta la que canta primero la melodía, antes que la soprano, así que empiezas con las notas de tu propio instrumento. Luego eres la voz, una octava más grave y muy suave; el coro murmura en el piano mientras tú flotas por encima con los adornos; y en la segunda estrofa la melodía vuelve a subir a la luna. Las frases son larguísimas: ahorra aire, deja pasar las notas pequeñas sin prisa y guarda para el final el gran crescendo del la repetido.
-rights: Work in the public domain. Arranged for flute and piano for this app from a transcription for string quartet of the MuseScore community in the PDMX dataset, given to the public domain (CC0).
+about: The priestess Norma prays to the moon that there may be peace. In the opera it is a flute that sings the tune first, before the soprano, so you begin with the notes of your own instrument. Then you are the voice, an octave lower and very soft; a clarinet and a horn murmur what the choir sings while you float above it with your ornaments; and in the second verse the tune goes back up to the moon. The lines are very long: save the air, let the small notes go by without hurry, and keep the great crescendo of the repeated A for the end of the breath.
+about.es: La sacerdotisa Norma le pide a la luna que haya paz. En la ópera es una flauta la que canta primero la melodía, antes que la soprano, así que empiezas con las notas de tu propio instrumento. Luego eres la voz, una octava más grave y muy suave; un clarinete y una trompa murmuran lo que canta el coro mientras tú flotas por encima con los adornos; y en la segunda estrofa la melodía vuelve a subir a la luna. Las frases son larguísimas: ahorra aire, deja pasar las notas pequeñas sin prisa y guarda para el final el gran crescendo del la repetido.
+rights: Work in the public domain. Arranged for flute and a band for this app from a transcription for string quartet of the MuseScore community in the PDMX dataset, given to the public domain (CC0).
 licence: CC0-1.0
-credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton), VSCO 2 Community Edition and Versilian Community Sample Library (Versilian Studios, CC0), and Meta Open Sound (CC0).
 level: 4
 bpm: 50
 beat: 1.5
 key: F major
 colours: #16213f #9fb4d8 #f3f1e4
 mood: stars
-with: Piano
+with: Violas, Cellos, Double basses, Violins, Horn, Timpani, Clarinet

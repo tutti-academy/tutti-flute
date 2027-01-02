@@ -8,11 +8,11 @@ about: Four dancers holding hands. Short, even tonguing, and no rushing.
 about.es: Cuatro bailarinas cogidas de las manos. Picado corto, igual y sin correr.
 rights: Work in the public domain. Score from the 2017 catalogue.
 licence: LicenseRef-Public-Domain
-credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton), VSCO 2 Community Edition and Versilian Community Sample Library (Versilian Studios, CC0), and Meta Open Sound (CC0).
 level: 5
 bpm: 100
 beat: 1
 key: G minor
 colours: #2b2050 #7a8fd4 #ffe9f0
 mood: bubbles
-with: Violins, Violas
+with: Bassoon, Cellos, Double basses, Clarinet, Violins, Violas

@@ -4,15 +4,15 @@ subtitle: K. 622 · second movement · originally for clarinet and orchestra
 subtitle.es: K. 622 · segundo movimiento · original para clarinete y orquesta
 composer: Wolfgang Amadeus Mozart
 collection: Arrangements
-about: Mozart finished this concerto in October 1791, two months before he died, for his friend the clarinettist Anton Stadler. You play the part of the clarinet in its own key; what goes too low for the flute sounds an octave higher. The piano has the strings, and when the orchestra answers you, you have what Mozart gave to the first flute. The tune is very simple: each phrase is one long breath that grows towards its middle and rests on its last note, without an accent on it. In the central part, let the quick notes be as calm as the slow ones.
-about.es: Mozart terminó este concierto en octubre de 1791, dos meses antes de morir, para su amigo el clarinetista Anton Stadler. Tocas la parte del clarinete en su mismo tono; lo que es demasiado grave para la flauta suena una octava más arriba. El piano hace de cuerda y, cuando la orquesta te contesta, tocas lo que Mozart escribió para la primera flauta. La melodía es muy sencilla: cada frase es una sola respiración larga que crece hacia el centro y descansa en la última nota, sin acentuarla. En la parte central, deja que las notas rápidas sean tan tranquilas como las lentas.
-rights: Work in the public domain. Arranged for flute and piano for this app from a transcription of the full score by the MuseScore community in the PDMX dataset, given to the public domain (CC0); the reduction of the orchestra for the piano is ours.
+about: Mozart finished this concerto in October 1791, two months before he died, for his friend the clarinettist Anton Stadler. You play the part of the clarinet in its own key; what goes too low for the flute sounds an octave higher. The strings rock under you, and when the orchestra answers you, you have what Mozart gave to the first flute. The tune is very simple: each phrase is one long breath that grows towards its middle and rests on its last note, without an accent on it. In the central part, let the quick notes be as calm as the slow ones.
+about.es: Mozart terminó este concierto en octubre de 1791, dos meses antes de morir, para su amigo el clarinetista Anton Stadler. Tocas la parte del clarinete en su mismo tono; lo que es demasiado grave para la flauta suena una octava más arriba. Las cuerdas se mecen debajo de ti y, cuando la orquesta te contesta, tocas lo que Mozart escribió para la primera flauta. La melodía es muy sencilla: cada frase es una sola respiración larga que crece hacia el centro y descansa en la última nota, sin acentuarla. En la parte central, deja que las notas rápidas sean tan tranquilas como las lentas.
+rights: Work in the public domain. Arranged for flute and a band for this app from a transcription of the full score by the MuseScore community in the PDMX dataset, given to the public domain (CC0); the reduction of the orchestra for the piano is ours.
 licence: CC0-1.0
-credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton), VSCO 2 Community Edition and Versilian Community Sample Library (Versilian Studios, CC0), and Meta Open Sound (CC0).
 level: 4
 bpm: 50
 beat: 1
 key: D major
 colours: #2b3555 #93a4cf #fbe9cf
 mood: stars
-with: Piano
+with: Violins, Violas, Cellos, Double basses, Bassoon, Horn
