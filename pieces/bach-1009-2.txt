@@ -1,0 +1,17 @@
+title: Suite No. 3 in C major
+title.es: Suite n.º 3 en Do mayor
+subtitle: BWV 1009 · Allemande
+subtitle.es: BWV 1009 · Allemande
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: Good humour in very small notes. The demisemiquavers are ornaments of a simple walk: play first only the note on each half beat, and hang the others from it afterwards.
+about.es: Buen humor en notas muy pequeñas. Las fusas son adornos de un paseo sencillo: toca primero solo la nota de cada medio tiempo y cuelga después las demás.
+rights: Work in the public domain. From the edition by Stelios Samelis at Mutopia after the old Bach edition of 1879, in the public domain, compared note by note with another copy, two octaves higher for the flute; the breaths are ours.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 50
+beat: 1
+key: C major
+colours: #4a2c17 #d09a4e #fff2d8
+mood: petals

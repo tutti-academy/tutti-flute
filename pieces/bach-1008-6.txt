@@ -1,0 +1,17 @@
+title: Suite No. 2 in D minor
+title.es: Suite n.º 2 en Re menor
+subtitle: BWV 1008 · Gigue
+subtitle.es: BWV 1008 · Gigue
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: One beat to a bar, like a wheel that turns. Where a low note keeps knocking under the tune, it was another string of the cello: here it is a small note at the start of the bar, and no more than that.
+about.es: Un solo tiempo por compás, como una rueda que gira. Donde una nota grave llama bajo la melodía, en el violonchelo era otra cuerda: aquí es una nota pequeña al principio del compás, y nada más que eso.
+rights: Work in the public domain. From the edition by Hajo Dezelski at Mutopia after the old Bach edition of 1879, CC BY-SA 3.0, compared note by note with another copy, two octaves higher for the flute, under the same licence; the breaths are ours.
+licence: CC-BY-SA-3.0
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 56
+beat: 1.5
+key: D minor
+colours: #2b2440 #8b7bb0 #f3e2d2
+mood: stars

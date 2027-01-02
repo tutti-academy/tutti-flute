@@ -1,0 +1,17 @@
+title: Suite No. 3 in C major
+title.es: Suite n.º 3 en Do mayor
+subtitle: BWV 1009 · Gigue
+subtitle.es: BWV 1009 · Gigue
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: A country dance with a bagpipe inside it: when the same low note keeps returning under the others, that is its drone. Keep it light, let the moving notes shine, and finish with a smile.
+about.es: Una danza campesina con una gaita dentro: cuando la misma nota grave vuelve una y otra vez debajo de las otras, ese es su bordón. Tócalo ligero, deja brillar las que se mueven y termina con una sonrisa.
+rights: Work in the public domain. From the edition by Stelios Samelis at Mutopia after the old Bach edition of 1879, in the public domain, compared note by note with another copy, two octaves higher for the flute; the breaths are ours.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 66.6667
+beat: 1.5
+key: C major
+colours: #4a2c17 #d09a4e #fff2d8
+mood: petals

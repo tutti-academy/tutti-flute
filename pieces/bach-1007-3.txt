@@ -1,0 +1,17 @@
+title: Suite No. 1 in G major
+title.es: Suite n.º 1 en Sol mayor
+subtitle: BWV 1007 · Courante
+subtitle.es: BWV 1007 · Courante
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: It runs and it laughs: wide leaps in quavers and, right after, scales in semiquavers. Keep the quavers short and the scales smooth, and the two characters will tell each other apart by themselves.
+about.es: Corre y se ríe: saltos amplios en corcheas y, enseguida, escalas en semicorcheas. Haz cortas las corcheas y lisas las escalas, y los dos caracteres se distinguirán solos.
+rights: Work in the public domain. From the edition by Andreas Scherer at Mutopia, in the public domain, compared note by note with another copy, two octaves higher for the flute; the slurs and the breaths are ours.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 92
+beat: 1
+key: G major
+colours: #21402f #9dbb7a #fff3cf
+mood: fireflies

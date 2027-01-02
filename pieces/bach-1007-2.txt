@@ -1,0 +1,17 @@
+title: Suite No. 1 in G major
+title.es: Suite n.º 1 en Sol mayor
+subtitle: BWV 1007 · Allemande
+subtitle.es: BWV 1007 · Allemande
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: A long calm line that hardly ever stops. Look for the notes where a phrase arrives, and breathe just after them. Small notes before a big one are a chord of the cello: brush them lightly, and rest on the last.
+about.es: Una línea larga y tranquila que casi nunca se detiene. Busca las notas a las que llega cada frase y respira justo después. Las notas pequeñas delante de una grande son un acorde del violonchelo: rózalas con ligereza y descansa en la última.
+rights: Work in the public domain. From the edition by Andreas Scherer at Mutopia, in the public domain, compared note by note with another copy, two octaves higher for the flute; the slurs and the breaths are ours.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 58
+beat: 1
+key: G major
+colours: #21402f #9dbb7a #fff3cf
+mood: fireflies

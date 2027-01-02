@@ -1,0 +1,17 @@
+title: Suite No. 2 in D minor
+title.es: Suite n.º 2 en Re menor
+subtitle: BWV 1008 · Menuets I and II
+subtitle.es: BWV 1008 · Menuets I y II
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: The first, in the minor, is proud and full of chords; the second, in the major, is a single calm line. Then the first again, without repeats. Change the sound between the two as if somebody opened a window.
+about.es: El primero, en menor, es orgulloso y está lleno de acordes; el segundo, en mayor, es una sola línea tranquila. Después vuelve el primero, sin repeticiones. Cambia el sonido entre los dos como si alguien abriera una ventana.
+rights: Work in the public domain. From the edition by Hajo Dezelski at Mutopia after the old Bach edition of 1879, CC BY-SA 3.0, compared note by note with another copy, two octaves higher for the flute, under the same licence; the breaths are ours.
+licence: CC-BY-SA-3.0
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 114
+beat: 1
+key: D minor
+colours: #2b2440 #8b7bb0 #f3e2d2
+mood: stars

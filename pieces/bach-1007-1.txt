@@ -1,0 +1,17 @@
+title: Suite No. 1 in G major
+title.es: Suite n.º 1 en Sol mayor
+subtitle: BWV 1007 · Prélude
+subtitle.es: BWV 1007 · Prélude
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: The most famous page for cello alone, and it suits the flute very well. The lowest note of each group is the bass: lean on it a little and let the others float above it. Near the end one note keeps coming back between the others: hide it, and bring out the one that moves.
+about.es: La página más famosa para violonchelo solo, y a la flauta le sienta muy bien. La nota más grave de cada grupo es el bajo: apóyate un poco en ella y deja que las demás floten por encima. Cerca del final una nota vuelve una y otra vez entre las otras: escóndela y haz oír la que se mueve.
+rights: Work in the public domain. From the edition by Andreas Scherer at Mutopia, in the public domain, compared note by note with another copy, two octaves higher for the flute; the slurs and the breaths are ours.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 66
+beat: 1
+key: G major
+colours: #21402f #9dbb7a #fff3cf
+mood: fireflies

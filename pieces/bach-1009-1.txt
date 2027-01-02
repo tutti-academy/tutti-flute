@@ -1,0 +1,17 @@
+title: Suite No. 3 in C major
+title.es: Suite n.º 3 en Do mayor
+subtitle: BWV 1009 · Prélude
+subtitle.es: BWV 1009 · Prélude
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: It opens with a scale and an arpeggio of C major, two octaves down to the lowest note of the flute, and goes on with scales and arpeggios in every position. In the long passage of arpeggios the low G never moves: keep it soft, and listen to the notes that change above it. A daily study that is also great music.
+about.es: Empieza con una escala y un arpegio de Do mayor, dos octavas hacia abajo hasta la nota más grave de la flauta, y sigue con escalas y arpegios en todas las posiciones. En el largo pasaje de arpegios, el Sol grave no se mueve nunca: tócalo suave y escucha las notas que cambian por encima. Un estudio para cada día que además es gran música.
+rights: Work in the public domain. From the edition by Stelios Samelis at Mutopia after the old Bach edition of 1879, in the public domain, compared note by note with another copy, two octaves higher for the flute; the breaths are ours.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 74
+beat: 1
+key: C major
+colours: #4a2c17 #d09a4e #fff2d8
+mood: petals

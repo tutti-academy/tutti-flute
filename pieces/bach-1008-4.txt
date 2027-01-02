@@ -1,0 +1,17 @@
+title: Suite No. 2 in D minor
+title.es: Suite n.º 2 en Re menor
+subtitle: BWV 1008 · Sarabande
+subtitle.es: BWV 1008 · Sarabande
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: One of the saddest and most beautiful pages by Bach. The second beat of the bar is the heavy one: arrive there, stay, and let the trill begin slowly. Silence between two phrases is also music.
+about.es: Una de las páginas más tristes y más hermosas de Bach. El segundo tiempo del compás es el que pesa: llega hasta él, quédate y deja que el trino empiece despacio. El silencio entre dos frases también es música.
+rights: Work in the public domain. From the edition by Hajo Dezelski at Mutopia after the old Bach edition of 1879, CC BY-SA 3.0, compared note by note with another copy, two octaves higher for the flute, under the same licence; the breaths are ours.
+licence: CC-BY-SA-3.0
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 38
+beat: 1
+key: D minor
+colours: #2b2440 #8b7bb0 #f3e2d2
+mood: stars

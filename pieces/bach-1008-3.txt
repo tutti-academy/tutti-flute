@@ -1,0 +1,17 @@
+title: Suite No. 2 in D minor
+title.es: Suite n.º 2 en Re menor
+subtitle: BWV 1008 · Courante
+subtitle.es: BWV 1008 · Courante
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: Semiquavers from the first bar to the last, hardly a place to rest. Choose where to breathe before you start and write it in pencil. It asks for a light tongue and for hands that do not wait for it.
+about.es: Semicorcheas del primer compás al último, casi sin un sitio donde descansar. Elige dónde vas a respirar antes de empezar y apúntalo a lápiz. Pide una lengua ligera y unos dedos que no la hagan esperar.
+rights: Work in the public domain. From the edition by Hajo Dezelski at Mutopia after the old Bach edition of 1879, CC BY-SA 3.0, compared note by note with another copy, two octaves higher for the flute, under the same licence; the breaths are ours.
+licence: CC-BY-SA-3.0
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 88
+beat: 1
+key: D minor
+colours: #2b2440 #8b7bb0 #f3e2d2
+mood: stars

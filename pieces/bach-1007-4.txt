@@ -1,0 +1,17 @@
+title: Suite No. 1 in G major
+title.es: Suite n.º 1 en Sol mayor
+subtitle: BWV 1007 · Sarabande
+subtitle.es: BWV 1007 · Sarabande
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: A slow dance that leans on the second beat. There are few notes, and each one counts: shape the long ones, let them grow and fade, and never hurry the small ones that lead to the next.
+about.es: Una danza lenta que se apoya en el segundo tiempo. Hay pocas notas y cada una cuenta: da forma a las largas, deja que crezcan y se apaguen, y no apresures nunca las pequeñas que llevan a la siguiente.
+rights: Work in the public domain. From the edition by Andreas Scherer at Mutopia, in the public domain, compared note by note with another copy, two octaves higher for the flute; the slurs and the breaths are ours.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 40
+beat: 1
+key: G major
+colours: #21402f #9dbb7a #fff3cf
+mood: fireflies

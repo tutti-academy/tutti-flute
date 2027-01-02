@@ -1,0 +1,17 @@
+title: Suite No. 3 in C major
+title.es: Suite n.º 3 en Do mayor
+subtitle: BWV 1009 · Courante
+subtitle.es: BWV 1009 · Courante
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: Quavers that go up and down the whole flute, three beats that feel like one. Listen to the low notes: they come again and again on the same place and hold up everything else.
+about.es: Corcheas que suben y bajan por toda la flauta, tres tiempos que se sienten como uno. Escucha las notas graves: vuelven una y otra vez al mismo sitio y sostienen todo lo demás.
+rights: Work in the public domain. From the edition by Stelios Samelis at Mutopia after the old Bach edition of 1879, in the public domain, compared note by note with another copy, two octaves higher for the flute; the breaths are ours.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 144
+beat: 1
+key: C major
+colours: #4a2c17 #d09a4e #fff2d8
+mood: petals

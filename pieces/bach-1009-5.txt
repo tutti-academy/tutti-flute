@@ -1,0 +1,17 @@
+title: Suite No. 3 in C major
+title.es: Suite n.º 3 en Do mayor
+subtitle: BWV 1009 · Bourrées I and II
+subtitle.es: BWV 1009 · Bourrées I y II
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: The dance that everybody hums. Two quick notes push towards the beat, always with the same spring. The second, in the minor, is smoother and softer; then the first comes back, without repeats.
+about.es: La danza que todo el mundo tararea. Dos notas rápidas empujan hacia el tiempo, siempre con el mismo impulso. La segunda, en menor, es más lisa y más suave; después vuelve la primera, sin repeticiones.
+rights: Work in the public domain. From the edition by Stelios Samelis at Mutopia after the old Bach edition of 1879, in the public domain, compared note by note with another copy, two octaves higher for the flute; the breaths are ours.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 69
+beat: 2
+key: C major
+colours: #4a2c17 #d09a4e #fff2d8
+mood: petals

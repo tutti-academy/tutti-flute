@@ -1,0 +1,17 @@
+title: Suite No. 1 in G major
+title.es: Suite n.º 1 en Sol mayor
+subtitle: BWV 1007 · Gigue
+subtitle.es: BWV 1007 · Gigue
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: A short dance to finish, two wide beats to a bar. The first quaver of each three is the one that springs; the other two fall after it by themselves.
+about.es: Una danza corta para terminar, con dos tiempos amplios por compás. La primera corchea de cada tres es la que salta; las otras dos caen solas detrás.
+rights: Work in the public domain. From the edition by Andreas Scherer at Mutopia, in the public domain, compared note by note with another copy, two octaves higher for the flute; the slurs and the breaths are ours.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 76
+beat: 1.5
+key: G major
+colours: #21402f #9dbb7a #fff3cf
+mood: fireflies

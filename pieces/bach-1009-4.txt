@@ -1,0 +1,17 @@
+title: Suite No. 3 in C major
+title.es: Suite n.º 3 en Do mayor
+subtitle: BWV 1009 · Sarabande
+subtitle.es: BWV 1009 · Sarabande
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: Broad and noble, made of chords. The small notes come before the beat, soft and together, like an arpeggio of a harp; the top one sings. Do not be afraid of its slowness.
+about.es: Amplia y noble, hecha de acordes. Las notas pequeñas van antes del tiempo, suaves y juntas, como el arpegio de un arpa; la de arriba canta. No tengas miedo de su lentitud.
+rights: Work in the public domain. From the edition by Stelios Samelis at Mutopia after the old Bach edition of 1879, in the public domain, compared note by note with another copy, two octaves higher for the flute; the breaths are ours.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 38
+beat: 1
+key: C major
+colours: #4a2c17 #d09a4e #fff2d8
+mood: petals

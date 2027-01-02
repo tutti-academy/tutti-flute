@@ -1,0 +1,17 @@
+title: Suite No. 1 in G major
+title.es: Suite n.º 1 en Sol mayor
+subtitle: BWV 1007 · Menuets I and II
+subtitle.es: BWV 1007 · Menuets I y II
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: Two minuets, and the first one again at the end, without repeats. The first is in the major and smiles; the second, in the minor, is darker and more joined. One step to a bar, not three.
+about.es: Dos minuetos, y al final otra vez el primero, sin repeticiones. El primero está en mayor y sonríe; el segundo, en menor, es más oscuro y más ligado. Un paso por compás, no tres.
+rights: Work in the public domain. From the edition by Andreas Scherer at Mutopia, in the public domain, compared note by note with another copy, two octaves higher for the flute; the slurs and the breaths are ours.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 4
+bpm: 110
+beat: 1
+key: G major
+colours: #21402f #9dbb7a #fff3cf
+mood: fireflies

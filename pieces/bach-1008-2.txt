@@ -1,0 +1,17 @@
+title: Suite No. 2 in D minor
+title.es: Suite n.º 2 en Re menor
+subtitle: BWV 1008 · Allemande
+subtitle.es: BWV 1008 · Allemande
+composer: Johann Sebastian Bach
+collection: Solo flute
+about: Dark and talkative, with chords at the beginning of its sentences. Practise it first without the small notes, until the line goes by itself; then add them, quick and soft, before the beat.
+about.es: Oscura y habladora, con acordes al principio de sus frases. Estúdiala primero sin las notas pequeñas, hasta que la línea ande sola; después añádelas, rápidas y suaves, antes del tiempo.
+rights: Work in the public domain. From the edition by Hajo Dezelski at Mutopia after the old Bach edition of 1879, CC BY-SA 3.0, compared note by note with another copy, two octaves higher for the flute, under the same licence; the breaths are ours.
+licence: CC-BY-SA-3.0
+credits: Sounds: Cams Flute (Campbell Barton).
+level: 5
+bpm: 52
+beat: 1
+key: D minor
+colours: #2b2440 #8b7bb0 #f3e2d2
+mood: stars
