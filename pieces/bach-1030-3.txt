@@ -1,0 +1,18 @@
+title: Sonata in B minor
+title.es: Sonata en Si menor
+subtitle: BWV 1030 · Presto
+subtitle.es: BWV 1030 · Presto
+composer: Johann Sebastian Bach
+collection: Sonatas
+about: A fugue for three voices: you begin, the left hand answers and the right hand comes in eight bars later with the same subject. Two beats to a bar. Lean on each leap upwards and let it fall. It stops on a chord that asks a question, and the gigue is the answer.
+about.es: Una fuga a tres voces: empiezas tú, responde la mano izquierda y la derecha entra ocho compases después con el mismo tema. Dos pulsos por compás. Apóyate en cada salto hacia arriba y déjalo caer. Se para en un acorde que hace una pregunta, y la respuesta es la giga.
+rights: Work in the public domain. Flute and harpsichord from the edition that Urs Metzger made from the autograph and gave to the public domain (Mutopia 2005/12/28-645), converted for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 109.5
+beat: 2
+key: B minor
+colours: #2b1d3a #c48b5a #f3e7da
+mood: stars
+with: Harpsichord

@@ -1,0 +1,18 @@
+title: Sonata in B minor
+title.es: Sonata en Si menor
+subtitle: BWV 1030 · Andante
+subtitle.es: BWV 1030 · Andante
+composer: Johann Sebastian Bach
+collection: Sonatas
+about: The greatest sonata that was ever written for the flute, some say, and this is its longest movement. The tune leans on the second note, the long one, and sighs on the three quick ones. Flute and harpsichord carry the same ideas from hand to hand, so when you hear yours on the other side, play softer. A piece to live with: eight bars at a time.
+about.es: La mejor sonata que se ha escrito para la flauta, dicen algunos, y este es su movimiento más largo. La melodía se apoya en la segunda nota, la larga, y suspira en las tres rápidas. Flauta y clave se pasan las mismas ideas, así que cuando oigas la tuya en el otro lado, toca más suave. Una pieza para convivir con ella: de ocho en ocho compases.
+rights: Work in the public domain. Flute and harpsichord from the edition that Urs Metzger made from the autograph and gave to the public domain (Mutopia 2005/12/28-645), converted for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 61
+beat: 1
+key: B minor
+colours: #2b1d3a #c48b5a #f3e7da
+mood: stars
+with: Harpsichord

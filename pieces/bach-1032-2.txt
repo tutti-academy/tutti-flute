@@ -1,0 +1,18 @@
+title: Sonata in A
+title.es: Sonata en La mayor
+subtitle: BWV 1032 · Largo e dolce
+subtitle.es: BWV 1032 · Largo e dolce
+composer: Johann Sebastian Bach
+collection: Sonatas
+about: The slow movement, in A minor, and a real conversation: the right hand of the harpsichord begins with you, and then you take turns with the same sighs. Count six quavers in each bar and keep them still. The long notes are not a rest: while you hold yours, the harpsichord is saying what you have just said.
+about.es: El movimiento lento, en La menor, y una conversación de verdad: la mano derecha del clave empieza contigo y después os turnáis con los mismos suspiros. Cuenta seis corcheas por compás y mantenlas quietas. Las notas largas no son un descanso: mientras aguantas la tuya, el clave está diciendo lo que acabas de decir tú.
+rights: Work in the public domain. Flute and harpsichord copied note by note for this app from the edition of Ferdinand David (1810–1873) and Friedrich Hermann (1828–1907), Peters, Leipzig, plate 7790 (University of Toronto, in the Internet Archive).
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 3
+bpm: 72
+beat: 0.5
+key: A minor
+colours: #3a2418 #e0a95c #f8eedd
+mood: stars
+with: Harpsichord

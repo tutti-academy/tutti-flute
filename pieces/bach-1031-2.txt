@@ -1,0 +1,18 @@
+title: Sonata in E flat
+title.es: Sonata en Mi bemol mayor
+subtitle: BWV 1031 · Siciliano
+subtitle.es: BWV 1031 · Siciliano
+composer: Johann Sebastian Bach
+collection: Sonatas
+about: The famous Siciliano, one of the best-loved melodies for the flute, and it asks for no speed at all. The harpsichord rocks without stopping and you float above it: one long breath for every two bars. The dot of the first beat is a sway, never a limp.
+about.es: El famoso Siciliano, una de las melodías más queridas de la flauta, y no pide nada de velocidad. El clave se mece sin parar y tú flotas por encima: una respiración larga cada dos compases. El puntillo del primer pulso es un balanceo, nunca una cojera.
+rights: Work in the public domain. Flute and harpsichord copied note by note for this app from the edition of Ferdinand David (1810–1873) and Friedrich Hermann (1828–1907), Peters, Leipzig, plate 7790 (University of Toronto, in the Internet Archive).
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 28.6667
+beat: 1.5
+key: G minor
+colours: #123c3a #d9a441 #f6eed8
+mood: petals
+with: Harpsichord

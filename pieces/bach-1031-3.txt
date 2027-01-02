@@ -1,0 +1,18 @@
+title: Sonata in E flat
+title.es: Sonata en Mi bemol mayor
+subtitle: BWV 1031 · Allegro
+subtitle.es: BWV 1031 · Allegro
+composer: Johann Sebastian Bach
+collection: Sonatas
+about: A race between two: what the harpsichord says, you repeat, and the other way round, with one beat to a bar. In the long trills the harpsichord has the tune, so hold them softly and listen. Both halves are played twice.
+about.es: Una carrera entre dos: lo que dice el clave lo repites tú, y al revés, con un solo pulso por compás. En los trinos largos la melodía la tiene el clave, así que sostenlos suave y escucha. Las dos mitades se tocan dos veces.
+rights: Work in the public domain. Flute and harpsichord copied note by note for this app from the edition of Ferdinand David (1810–1873) and Friedrich Hermann (1828–1907), Peters, Leipzig, plate 7790 (University of Toronto, in the Internet Archive).
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 62.6667
+beat: 1.5
+key: E♭ major
+colours: #123c3a #d9a441 #f6eed8
+mood: petals
+with: Harpsichord

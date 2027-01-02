@@ -1,0 +1,18 @@
+title: Sonata in E flat
+title.es: Sonata en Mi bemol mayor
+subtitle: BWV 1031 · Allegro moderato
+subtitle.es: BWV 1031 · Allegro moderato
+composer: Johann Sebastian Bach
+collection: Sonatas
+about: The harpsichord opens alone for eight bars with a tune of its own, and you answer with a quite different one, broad and calm. Afterwards the two talk as equals: when its right hand runs, you accompany. Count the eight bars and come in as if you had been singing all the time.
+about.es: El clave empieza solo, ocho compases, con una melodía suya, y tú contestas con otra muy distinta, ancha y tranquila. Después habláis los dos de igual a igual: cuando corre su mano derecha, acompañas tú. Cuenta los ocho compases y entra como si llevaras todo el rato cantando.
+rights: Work in the public domain. Flute and harpsichord copied note by note for this app from the edition of Ferdinand David (1810–1873) and Friedrich Hermann (1828–1907), Peters, Leipzig, plate 7790 (University of Toronto, in the Internet Archive).
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 78
+beat: 1
+key: E♭ major
+colours: #123c3a #d9a441 #f6eed8
+mood: petals
+with: Harpsichord

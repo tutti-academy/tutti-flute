@@ -1,0 +1,18 @@
+title: Sonata in A
+title.es: Sonata en La mayor
+subtitle: BWV 1032 · Allegro
+subtitle.es: BWV 1032 · Allegro
+composer: Johann Sebastian Bach
+collection: Sonatas
+about: A dance with one beat to a bar that never stops to rest. The harpsichord plays the subject alone for eight bars; you answer with it a fifth higher, and from there it goes from one to the other until the two play it together, near the end. Learn the subject well and you have half of the movement.
+about.es: Una danza con un pulso por compás que no se para a descansar. El clave toca solo el tema durante ocho compases; tú le contestas con él una quinta más arriba, y desde ahí pasa de uno a otro hasta que lo tocáis los dos a la vez, cerca del final. Apréndete bien el tema y tendrás medio movimiento.
+rights: Work in the public domain. Flute and harpsichord copied note by note for this app from the edition of Ferdinand David (1810–1873) and Friedrich Hermann (1828–1907), Peters, Leipzig, plate 7790 (University of Toronto, in the Internet Archive).
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 5
+bpm: 58.6667
+beat: 1.5
+key: A major
+colours: #3a2418 #e0a95c #f8eedd
+mood: petals
+with: Harpsichord

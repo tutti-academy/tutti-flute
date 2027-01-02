@@ -1,0 +1,18 @@
+title: Sonata in B minor
+title.es: Sonata en Si menor
+subtitle: BWV 1030 · Largo e dolce
+subtitle.es: BWV 1030 · Largo e dolce
+composer: Johann Sebastian Bach
+collection: Sonatas
+about: An aria in D major, tender and full of ornaments that Bach wrote out note by note. Count in quavers, six to a bar, and keep them still, for the fast notes are decoration. The harpsichord plays full chords here, as a lute would. Each half is played twice.
+about.es: Un aria en Re mayor, tierna y llena de adornos que Bach escribió nota por nota. Cuenta en corcheas, seis por compás, y mantenlas quietas: las notas rápidas son decoración. Aquí el clave toca acordes llenos, como haría un laúd. Cada mitad se toca dos veces.
+rights: Work in the public domain. Flute and harpsichord from the edition that Urs Metzger made from the autograph and gave to the public domain (Mutopia 2005/12/28-645), converted for this app.
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 50
+beat: 0.5
+key: D major
+colours: #2b1d3a #c48b5a #f3e7da
+mood: stars
+with: Harpsichord
