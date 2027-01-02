@@ -5,15 +5,15 @@ subtitle.es: BWV 986 · Adagio
 composer: Johann Sebastian Bach
 collection: Repertoire
 form: two voices
-about: The slow movement, very brief: time to make every note sing.
-about.es: El movimiento lento, muy breve: tiempo para cantar cada nota.
+about: The slow movement, very brief, over rolled chords that the strings hold: time to make every note sing.
+about.es: El movimiento lento, muy breve, sobre acordes arpegiados que las cuerdas sostienen: tiempo para cantar cada nota.
 rights: Work in the public domain. Transcribed by Mike Magatagan.
 licence: LicenseRef-Public-Domain
-credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton), VSCO 2 Community Edition and Versilian Community Sample Library (Versilian Studios, CC0), and Meta Open Sound (CC0).
 level: 4
 bpm: 35
 beat: 1
 key: G major
 colours: #17414a #4f9a8c #fff0bf
 mood: petals
-with: Harp
+with: Harpsichord, Cellos, Violas, Violins, Double basses

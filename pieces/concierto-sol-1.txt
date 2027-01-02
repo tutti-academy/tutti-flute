@@ -5,15 +5,15 @@ subtitle.es: BWV 986 · Allegro
 composer: Johann Sebastian Bach
 collection: Repertoire
 form: two voices
-about: The first movement of the concerto Bach arranged for keyboard. Here the harp plays the guitar part of the arrangement.
-about.es: Primer movimiento del concierto que Bach arregló para teclado. Aquí el arpa hace la guitarra del arreglo.
+about: A concerto for strings that Bach arranged to play alone at the keyboard. Here it goes back to the strings: the harpsichord keeps his left hand, and everybody comes in when the tune returns. Be proud there, and light in between.
+about.es: Un concierto para cuerdas que Bach arregló para tocarlo él solo al teclado. Aquí vuelve a las cuerdas: el clave conserva su mano izquierda y todos entran cuando regresa la melodía. Ahí, con orgullo; entre medias, con ligereza.
 rights: Work in the public domain. Transcribed by Mike Magatagan.
 licence: LicenseRef-Public-Domain
-credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton), VSCO 2 Community Edition and Versilian Community Sample Library (Versilian Studios, CC0), and Meta Open Sound (CC0).
 level: 5
 bpm: 90
 beat: 1
 key: G major
 colours: #17414a #4f9a8c #fff0bf
 mood: petals
-with: Harp
+with: Harpsichord, Violins, Violas, Cellos, Double basses

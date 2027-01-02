@@ -4,15 +4,15 @@ subtitle: Scene, Act II
 subtitle.es: Escena, acto II
 composer: Pyotr Ilyich Tchaikovsky
 collection: Repertoire
-about: The oboe theme that opens the swans’ act, over the harp’s arpeggios.
-about.es: El tema del oboe que abre el acto de los cisnes, sobre los arpegios del arpa.
+about: The whole scene by the lake, with its orchestra. You have the tune of the oboe, over a harp and bows that tremble; when it comes back the horns are behind you, and after the storm you go down the stairs with everybody.
+about.es: La escena del lago entera, con su orquesta. Tienes la melodía del oboe, sobre un arpa y unos arcos que tiemblan; cuando vuelve, las trompas están detrás de ti, y después de la tormenta bajas la escalera con todos.
 rights: Work in the public domain. Score from the 2017 catalogue.
 licence: LicenseRef-Public-Domain
-credits: Sounds: Salamander Grand Piano (Alexander Holm, CC BY 3.0) and VSCO 2 Community Edition (Versilian Studios, CC0).
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton), VSCO 2 Community Edition and Versilian Community Sample Library (Versilian Studios, CC0), and Meta Open Sound (CC0).
 level: 4
 bpm: 80
 beat: 1
 key: B minor
 colours: #0b3350 #3d7fa6 #fff0c8
 mood: snow
-with: Harp
+with: Harp, Violins, Violas, Cellos, Double basses, Horn, Timpani, Bassoon, Oboe, Clarinet, Trombone, Tuba, Percussion

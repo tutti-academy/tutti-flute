@@ -7,11 +7,12 @@ collection: Songs of the world
 about: I cannot get to my love: the river keeps us apart. Make it sing.
 about.es: No puedo llegar hasta mi amor: el río nos separa. Muy cantada.
 rights: Traditional or public domain tune, taken from the Nottingham Music Database (Eric Foxley; Jukedeck edition, GPL-3.0). Our own arrangement, GPL-3.0.
-credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
+licence: GPL-3.0-only
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton), VSCO 2 Community Edition and Versilian Community Sample Library (Versilian Studios, CC0), and Meta Open Sound (CC0).
 level: 1
 bpm: 92
 beat: 1
 key: C major
 colours: #17414a #4f9a8c #fff0bf
 mood: fireflies
-with: Piano, Harp, Violas, Cellos, Violins, Double basses, Violin
+with: Harp, Cellos, Piano, Violins, Violas, Horn
