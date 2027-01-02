@@ -244,20 +244,10 @@
         <type>quarter</type>
       </note>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>20160</duration>
-        <type>half</type>
-      </note>
-    </measure>
-    <measure implicit="no" number="7">
-      <note>
         <grace slash="yes" />
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <octave>4</octave>
         </pitch>
         <type>eighth</type>
         <notations>
@@ -266,14 +256,24 @@
       </note>
       <note>
         <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <notations>
+          <slur number="1" type="stop" />
+        </notations>
+      </note>
+    </measure>
+    <measure implicit="no" number="7">
+      <note>
+        <pitch>
           <step>B</step>
           <octave>4</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notations>
-          <slur number="1" type="stop" />
-        </notations>
       </note>
       <note>
         <pitch>
@@ -533,20 +533,10 @@
         <type>quarter</type>
       </note>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>20160</duration>
-        <type>half</type>
-      </note>
-    </measure>
-    <measure implicit="no" number="15">
-      <note>
         <grace slash="yes" />
         <pitch>
-          <step>C</step>
-          <octave>5</octave>
+          <step>B</step>
+          <octave>4</octave>
         </pitch>
         <type>eighth</type>
         <notations>
@@ -555,14 +545,24 @@
       </note>
       <note>
         <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>20160</duration>
+        <type>half</type>
+        <notations>
+          <slur number="2" type="stop" />
+        </notations>
+      </note>
+    </measure>
+    <measure implicit="no" number="15">
+      <note>
+        <pitch>
           <step>B</step>
           <octave>4</octave>
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notations>
-          <slur number="2" type="stop" />
-        </notations>
       </note>
       <note>
         <pitch>
@@ -617,17 +617,6 @@
     </measure>
     <measure implicit="no" number="17">
       <note>
-        <grace slash="yes" />
-        <pitch>
-          <step>A</step>
-          <octave>4</octave>
-        </pitch>
-        <type>eighth</type>
-        <notations>
-          <slur number="3" type="start" />
-        </notations>
-      </note>
-      <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -635,9 +624,6 @@
         <duration>15120</duration>
         <type>quarter</type>
         <dot />
-        <notations>
-          <slur number="3" type="stop" />
-        </notations>
       </note>
       <note>
         <pitch>
@@ -1017,17 +1003,6 @@
         </direction-type>
       </direction>
       <note>
-        <grace slash="yes" />
-        <pitch>
-          <step>A</step>
-          <octave>4</octave>
-        </pitch>
-        <type>eighth</type>
-        <notations>
-          <slur number="4" type="start" />
-        </notations>
-      </note>
-      <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -1035,9 +1010,6 @@
         <duration>15120</duration>
         <type>quarter</type>
         <dot />
-        <notations>
-          <slur number="4" type="stop" />
-        </notations>
       </note>
       <note>
         <pitch>
@@ -2626,6 +2598,11 @@
         <duration>5040</duration>
         <type>eighth</type>
         <beam number="1">end</beam>
+        <notations>
+          <articulations>
+            <breath-mark />
+          </articulations>
+        </notations>
       </note>
     </measure>
     <measure implicit="no" number="56">
@@ -2635,8 +2612,12 @@
           <octave>5</octave>
         </pitch>
         <duration>30240</duration>
+        <tie type="start" />
         <type>half</type>
         <dot />
+        <notations>
+          <tied type="start" />
+        </notations>
       </note>
     </measure>
     <measure implicit="no" number="57">
@@ -2646,8 +2627,12 @@
           <octave>5</octave>
         </pitch>
         <duration>5040</duration>
+        <tie type="stop" />
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations>
+          <tied type="stop" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -3630,6 +3615,11 @@
         <duration>5040</duration>
         <type>eighth</type>
         <beam number="1">end</beam>
+        <notations>
+          <articulations>
+            <breath-mark />
+          </articulations>
+        </notations>
       </note>
     </measure>
     <measure implicit="no" number="76">
@@ -3639,8 +3629,12 @@
           <octave>5</octave>
         </pitch>
         <duration>30240</duration>
+        <tie type="start" />
         <type>half</type>
         <dot />
+        <notations>
+          <tied type="start" />
+        </notations>
       </note>
     </measure>
     <measure implicit="no" number="77">
@@ -3650,8 +3644,12 @@
           <octave>5</octave>
         </pitch>
         <duration>5040</duration>
+        <tie type="stop" />
         <type>eighth</type>
         <beam number="1">begin</beam>
+        <notations>
+          <tied type="stop" />
+        </notations>
       </note>
       <note>
         <pitch>
@@ -4438,26 +4436,29 @@
         <type>quarter</type>
       </note>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>20160</duration>
-        <type>half</type>
-      </note>
-    </measure>
-    <measure implicit="no" number="95">
-      <note>
         <grace slash="yes" />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <type>eighth</type>
+        <notations>
+          <slur number="3" type="start" />
+        </notations>
+      </note>
+      <note>
         <pitch>
           <step>C</step>
           <octave>5</octave>
         </pitch>
-        <type>eighth</type>
+        <duration>20160</duration>
+        <type>half</type>
         <notations>
-          <slur number="5" type="start" />
+          <slur number="3" type="stop" />
         </notations>
       </note>
+    </measure>
+    <measure implicit="no" number="95">
       <note>
         <pitch>
           <step>B</step>
@@ -4465,9 +4466,6 @@
         </pitch>
         <duration>10080</duration>
         <type>quarter</type>
-        <notations>
-          <slur number="5" type="stop" />
-        </notations>
       </note>
       <note>
         <pitch>
@@ -4519,17 +4517,6 @@
     </measure>
     <measure implicit="no" number="97">
       <note>
-        <grace slash="yes" />
-        <pitch>
-          <step>A</step>
-          <octave>4</octave>
-        </pitch>
-        <type>eighth</type>
-        <notations>
-          <slur number="6" type="start" />
-        </notations>
-      </note>
-      <note>
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -4537,9 +4524,6 @@
         <duration>15120</duration>
         <type>quarter</type>
         <dot />
-        <notations>
-          <slur number="6" type="stop" />
-        </notations>
       </note>
       <note>
         <pitch>

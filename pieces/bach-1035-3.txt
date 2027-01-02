@@ -6,13 +6,13 @@ composer: Johann Sebastian Bach
 collection: Sonatas
 about: A shepherds’ dance in C sharp minor, and a secret: the bass plays your tune one bar after you. Rock gently, long and short, and wait for the cello as if somebody were answering you from the other side of the valley.
 about.es: Una danza de pastores en Do sostenido menor, con un secreto: el bajo toca tu melodía un compás después que tú. Mécete con suavidad, larga y corta, y espera al violonchelo como si alguien te contestara desde el otro lado del valle.
-rights: Work in the public domain. Flute and bass from the copy of BWV 1035 in the PDMX collection (CC0). Our own keyboard part, CC BY-SA 4.0.
-licence: CC-BY-SA-4.0
-credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VSCO 2 Community Edition (Versilian Studios, CC0).
-level: 5
-bpm: 44
+rights: Work in the public domain. Flute, bass and the part of the harpsichord copied note by note for this app from the edition of Ferdinand David (1810–1873) and Friedrich Hermann (1828–1907), Peters, Leipzig, plate 7791 (University of Toronto, in the Internet Archive).
+licence: LicenseRef-Public-Domain
+credits: Sounds: Piano in 162 (Ivy Audio), Cams Flute (Campbell Barton) and VCSL, VSCO 2 Community Edition (Versilian Studios, CC0).
+level: 4
+bpm: 30.6667
 beat: 1.5
 key: C♯ minor
 colours: #4b2f1a #cf9a52 #fbeed6
 mood: petals
-with: Piano, Cellos
+with: Harpsichord, Cellos
